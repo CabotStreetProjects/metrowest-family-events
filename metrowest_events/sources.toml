@@ -144,6 +144,17 @@ town = "Waltham"
 venue = "Waltham Public Library"
 
 [[source]]
+id = "swellesley-report"
+name = "The Swellesley Report"
+home = "https://theswellesleyreport.com/events/"
+url = "https://theswellesleyreport.com/events/list/?ical=1"
+format = "ics"
+priority = 44
+audience = "mixed"
+wide_area = true  # some events are in other towns, and many name no place
+town = "Wellesley"
+
+[[source]]
 id = "community-kangaroo"
 name = "Community Kangaroo"
 home = "https://communitykangaroo.com/newton/calendar/"

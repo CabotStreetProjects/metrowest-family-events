@@ -119,7 +119,7 @@ _NOT_AN_EVENT = re.compile(
     re.I,
 )
 _ADULT = re.compile(
-    r"\badults? only\b|\bfor (?:older )?adults\b(?! and (?:kids|children|teens))|\b(?:18|21)\s*\+|\bages? (?:18|21)\b|\b(?:18|21) and (?:over|up|older)\b"
+    r"\badults? only\b|(?<!\d )\bfor (?:older )?adults\b(?! and (?:kids|children|teens))|\b(?:18|21)\s*\+|\bages? (?:18|21)\b|\b(?:18|21) and (?:over|up|older)\b"
     r"|\bseniors?\b(?! (?:high|center))|\bsenior citizens?\b|\bthis adult (?:workshop|class|program)\b|\bolder adults?\b|\bburlesque\b|\bwine tasting\b|\bbeer tasting\b|\bspeed dating\b",
     re.I,
 )

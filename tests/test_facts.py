@@ -71,6 +71,11 @@ def test_teen_events_are_left_out_unless_younger_children_are_included():
     assert fits("Chocolate Spoons for Tweens and Teens") == "kids"
 
 
+def test_an_adult_price_does_not_make_an_event_adults_only():
+    assert fits("Public Ice Skating", "$8.00 for adults and $6.00 for children") == "kids"
+    assert fits("Watercolors", "A class for adults") is None
+
+
 def test_late_nights_are_left_out():
     late = raw(title="Movie Masquerade", start="2027-01-15T19:30", end="2027-01-16T01:00")
     assert suitability(source(), late, None) is None

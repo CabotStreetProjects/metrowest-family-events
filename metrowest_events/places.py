@@ -27,6 +27,7 @@ KNOWN_PLACES = [
     (r"all newton music school|\b321 chestnut st", "All Newton Music School", "321 Chestnut St, Newton, MA 02465", "Newton"),
     (r"west newton cinema|\b1296 washington st", "West Newton Cinema", "1296 Washington St, Newton, MA 02465", "Newton"),
     (r"waban library center|\b1608 beacon st", "Waban Library Center", "1608 Beacon St, Newton, MA 02468", "Newton"),
+    (r"scand[ai]navian cultural center|\b206 waltham st", "Scandinavian Cultural Center", "206 Waltham St, Newton, MA 02465", "Newton"),
     (r"conte forum", "Conte Forum, Boston College", "2601 Beacon St, Chestnut Hill, MA 02467", "Newton"),
     # Library branches. Checked only for libraries, because theaters and shops share these names.
     (r"coolidge corner", None, "31 Pleasant St, Brookline, MA 02446", "Brookline"),
