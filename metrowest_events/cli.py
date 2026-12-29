@@ -52,7 +52,7 @@ def run(out: Path, state_dir: Path, now: datetime, fetcher=fetch_all, sources: l
 
     Only `out` is for publishing. `state_dir` holds copies of source text and must stay private.
     """
-    sources = sources or load_sources()
+    sources = sources or [s for s in load_sources() if not s.paused]
     out.mkdir(parents=True, exist_ok=True)
     state_dir.mkdir(parents=True, exist_ok=True)
     old = _load(state_dir / "sources.json")

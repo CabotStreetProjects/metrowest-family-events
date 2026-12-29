@@ -28,6 +28,7 @@ class Source:
     wide_area: bool = False
     delay: float = 20
     every: float = 0
+    paused: bool = False
 
 
 @dataclass

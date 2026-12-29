@@ -6,6 +6,7 @@
 #             or "timely" (a Timely calendar read through its sitemap and event pages)
 #             or the name of a site's own page reader in sites.py
 #   every     hours between visits. Left out, the source is read on every run
+#   paused    true while a site refuses us. It is not visited at all
 #   priority  when two sources list the same event, the lowest number wins
 #   audience  "kids"   everything here is for children
 #             "mixed"  outside Newton, an event must say it is for children or families
@@ -232,8 +233,10 @@ audience = "mixed"
 town = "Newton"
 venue = "Scandinavian Cultural Center, 206 Waltham St, Newton, MA 02465"
 
+# Refused our reader from GitHub's servers on 2026-12-28 (403). Its owner would have to allow it.
 [[source]]
 id = "my-gym-newton"
+paused = true
 name = "My Gym Newton"
 home = "https://www.mygym.com/newton/events"
 url = "https://www.mygym.com/newton/events"
