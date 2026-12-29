@@ -4,6 +4,8 @@
 #   id        short and permanent. Changing it makes every event from the source look new.
 #   format    "ics" (iCal calendar), "assabet" (RSS from Assabet library calendars)
 #             or "timely" (a Timely calendar read through its sitemap and event pages)
+#             or the name of a site's own page reader in sites.py
+#   every     hours between visits. Left out, the source is read on every run
 #   priority  when two sources list the same event, the lowest number wins
 #   audience  "kids"   everything here is for children
 #             "mixed"  outside Newton, an event must say it is for children or families
@@ -201,3 +203,72 @@ priority = 50
 audience = "mixed"
 town = "Newton"
 category = "sports"
+
+# The places below have no calendar feed, so their own pages are read (sites.py).
+[[source]]
+id = "coolidge-kids"
+name = "Coolidge Corner Theatre"
+home = "https://coolidge.org/programs/kids-shows"
+url = "https://coolidge.org/programs/kids-shows"
+format = "coolidge"
+every = 6
+delay = 2
+priority = 15
+audience = "kids"
+category = "arts"
+town = "Brookline"
+venue = "Coolidge Corner Theatre, 290 Harvard Street, Brookline, MA"
+
+[[source]]
+id = "scandinavian-center"
+name = "Scandinavian Cultural Center"
+home = "https://scandicenter.org/"
+url = "https://scandicenter.org/event-sitemap.xml"
+format = "scandinavian"
+every = 6
+delay = 2
+priority = 15
+audience = "mixed"
+town = "Newton"
+venue = "Scandinavian Cultural Center, 206 Waltham St, Newton, MA 02465"
+
+[[source]]
+id = "my-gym-newton"
+name = "My Gym Newton"
+home = "https://www.mygym.com/newton/events"
+url = "https://www.mygym.com/newton/events"
+format = "my-gym"
+every = 12
+delay = 2
+priority = 15
+audience = "kids"
+town = "Newton"
+venue = "My Gym, 88 Needham Street, Newton, MA"
+
+[[source]]
+id = "west-newton-cinema"
+name = "West Newton Cinema"
+home = "https://www.westnewtoncinema.com/"
+url = "https://www.westnewtoncinema.com/api/movie/playing-now"
+format = "west-newton-cinema"
+every = 6
+delay = 2
+priority = 15
+audience = "kids"
+category = "arts"
+town = "Newton"
+venue = "West Newton Cinema, 1296 Washington St, Newton, MA 02465"
+
+[[source]]
+id = "little-gym-newton"
+name = "The Little Gym of Newton Centre"
+home = "https://www.thelittlegym.com/massachusetts-newton-centre/events-more/"
+url = "https://www.thelittlegym.com/massachusetts-newton-centre/events-more/"
+format = "little-gym"
+every = 24
+delay = 2
+priority = 15
+audience = "kids"
+category = "sports"
+town = "Newton"
+venue = "The Little Gym, 1261 Centre Street, Newton, MA"

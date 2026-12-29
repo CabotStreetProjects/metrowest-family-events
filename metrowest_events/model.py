@@ -27,6 +27,7 @@ class Source:
     category: str | None = None
     wide_area: bool = False
     delay: float = 20
+    every: float = 0
 
 
 @dataclass

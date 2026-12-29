@@ -15,7 +15,7 @@ import zlib
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from . import timely
+from . import sites, timely
 from .build import build, weekends
 from .model import ZONE, Event, Source, load_sources
 from .read import fetch_all, get, parse
@@ -47,7 +47,7 @@ def as_json(event: Event, checked: dict[str, str]) -> dict:
     }
 
 
-def run(out: Path, state_dir: Path, now: datetime, fetcher=fetch_all, sources: list[Source] | None = None, get_page=get) -> dict:
+def run(out: Path, state_dir: Path, now: datetime, fetcher=fetch_all, sources: list[Source] | None = None, get_page=get, read_sites=sites.read_all) -> dict:
     """Refresh the list. Returns the status report.
 
     Only `out` is for publishing. `state_dir` holds copies of source text and must stay private.
@@ -59,11 +59,25 @@ def run(out: Path, state_dir: Path, now: datetime, fetcher=fetch_all, sources: l
     first, last = weekends(now.date())[0][0], weekends(now.date())[-1][1]
     stamp = now.isoformat(timespec="seconds")
 
-    responses = fetcher(sources)
+    # A site read a few hours ago is not asked again yet. Its last answer still counts.
+    resting = {s.id for s in sources if s.id in old and "failingSince" not in old[s.id] and now - datetime.fromisoformat(old[s.id]["readAt"]) < timedelta(hours=s.every - 0.5)}
+    due = [s for s in sources if s.id not in resting]
+    websites = [s for s in due if s.format in sites.READERS]
+    responses = fetcher([s for s in due if s not in websites])
+    if websites:
+        bundles = {s.id: _unpack(old[s.id]["body"]) for s in websites if s.id in old}
+        responses |= read_sites(websites, bundles, first, last)
     state, status, raws, checked = {}, [], [], {}
     for source in sources:
         before = old.get(source.id, {})
         problem = None
+        if source.id in resting:
+            found = _read(source, _unpack(before["body"]), first, last, state_dir, None)
+            state[source.id] = before
+            raws.append((source, found))
+            checked[source.id] = before["readAt"]
+            status.append({"id": source.id, "name": source.name, "ok": True, "readAt": before["readAt"], "found": len(found), "problem": None})
+            continue
         try:
             answer = responses[source.id]
             if isinstance(answer, Exception):
@@ -104,6 +118,8 @@ def run(out: Path, state_dir: Path, now: datetime, fetcher=fetch_all, sources: l
 
 
 def _read(source: Source, body: bytes, first, last, state_dir: Path, get_page):
+    if source.format in sites.READERS:
+        return sites.events(body, first, last)
     if source.format != "timely":
         return parse(source, body, first, last)
     store = state_dir / f"pages-{source.id}.json"
