@@ -84,6 +84,17 @@ priority = 34
 audience = "mixed"
 town = "Newton"
 
+# The site sometimes refuses automated visits. A refusal is skipped and tried again on the next run.
+[[source]]
+id = "newton-beacon"
+name = "Newton Beacon"
+home = "https://www.newtonbeacon.org/events/"
+url = "https://www.newtonbeacon.org/events/list/?ical=1"
+format = "ics"
+priority = 35
+audience = "mixed"
+town = "Newton"
+
 [[source]]
 id = "brookline-library"
 name = "Public Library of Brookline"

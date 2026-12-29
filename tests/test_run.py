@@ -53,6 +53,12 @@ def test_failed_source_keeps_its_events_for_a_day(tmp_path):
     assert titles(tmp_path) == ["Parade"]
 
 
+def test_a_source_that_never_answered_is_not_credited(tmp_path):
+    go(tmp_path, {"a": calendar("Concert"), "b": PermissionError("403")}, sources=[source("a"), source("b")])
+    feed = json.loads((tmp_path / "public/events.json").read_text())
+    assert [s["name"] for s in feed["sources"]] == [source("a").name]
+
+
 def test_nothing_is_overwritten_when_every_source_fails(tmp_path):
     go(tmp_path, {"a": calendar("Concert")})
     with pytest.raises(RuntimeError):

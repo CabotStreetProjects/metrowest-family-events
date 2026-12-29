@@ -93,7 +93,7 @@ def run(out: Path, state_dir: Path, now: datetime, fetcher=fetch_all, sources: l
         "version": FORMAT_VERSION,
         "generatedAt": stamp,
         "timeZone": "America/New_York",
-        "sources": _credits(sources),
+        "sources": _credits([source for source, found in raws if found]),
         "events": [as_json(event, checked) for event in events],
     }
     _save(out / "events.json", feed)
