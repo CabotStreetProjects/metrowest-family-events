@@ -150,3 +150,8 @@ def test_library_rooms_use_the_library_address():
     library = source(library=True, venue="Newton Free Library", audience="kids")
     assert locate(library, "Children's Program Room", "Storytime") == (
         "Newton", "Newton Free Library", "330 Homer St, Newton, MA 02459")
+
+
+@pytest.mark.parametrize("title", ["ELL Conversation Group", "Tech Time", "[CLASS FULL] Intro to Knitting"])
+def test_library_lessons_and_full_classes_are_left_out(title):
+    assert suitability(source(town="Newton", audience="mixed"), raw(title=title), None) is None

@@ -24,6 +24,20 @@ library = true
 town = "Newton"
 venue = "Newton Free Library"
 
+# The same library's whole calendar, for concerts and drop-ins it does not tag for children.
+# The children's calendar above wins when both list an event.
+[[source]]
+id = "newton-library-all"
+name = "Newton Free Library"
+home = "https://newtonfreelibrary.libcal.com/"
+url = "https://newtonfreelibrary.libcal.com/ical_subscribe.php?src=p&cid=3836"
+format = "ics"
+priority = 12
+audience = "mixed"
+library = true
+town = "Newton"
+venue = "Newton Free Library"
+
 [[source]]
 id = "ournewton"
 name = "OurNewton"

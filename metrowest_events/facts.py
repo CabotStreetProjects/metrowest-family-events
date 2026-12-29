@@ -115,7 +115,8 @@ _CANCELLED = re.compile(r"\bcancel{1,2}ed\b|\bpostponed\b", re.I)
 _NOT_AN_EVENT = re.compile(
     r"\bclosed\b|\bclosure\b|\bdeadline\b|\bapplications? due\b|\bhazardous waste\b|\brecycling (?:day|collection)\b"
     r"|\bblood drive\b|\bopen hours\b|\bmeeting\b|\bcommittee\b|\bcommission\b|\bcity council\b|\bschool board\b"
-    r"|\bboard of\b|\bpublic hearing\b|\boffice hours\b|\belection\b|\bvoting\b|\bregistration opens\b|\btoastmasters?\b|\bmemory cafe\b",
+    r"|\bboard of\b|\bpublic hearing\b|\boffice hours\b|\belection\b|\bvoting\b|\bregistration opens\b|\btoastmasters?\b|\bmemory cafe\b"
+    r"|^ell\b|^tech time\b|^\[?class full\b",
     re.I,
 )
 _ADULT = re.compile(

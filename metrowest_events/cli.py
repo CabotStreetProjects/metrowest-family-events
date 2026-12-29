@@ -42,7 +42,7 @@ def as_json(event: Event, checked: dict[str, str]) -> dict:
         "registration": event.registration,
         "url": event.url,
         "source": event.source.name,
-        "alsoListedBy": [s.name for s in event.also],
+        "alsoListedBy": [name for name in dict.fromkeys(s.name for s in event.also) if name != event.source.name],
         "checkedAt": checked[event.source.id],
     }
 
