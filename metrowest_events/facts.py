@@ -1,0 +1,244 @@
+"""Read ages, price, category and suitability from an event's words.
+
+Nobody checks events by hand, so these rules only state what the words support.
+Anything unclear stays unknown, and the app shows it as "not listed".
+"""
+
+from __future__ import annotations
+
+import re
+from datetime import datetime, timedelta
+
+from .model import RawEvent, Source
+
+CATEGORIES = ("arts", "sports", "food", "festivals", "stories")
+
+# --- ages -----------------------------------------------------------------
+
+_NUMBER = r"(\d{1,2})"
+_DASH = r"\s*(?:-|–|—|to|through|and)\s*"
+_UNIT = r"\s*(months?|mos?\.?|years?|yrs?\.?)?"
+
+
+def ages_of(text: str) -> tuple[int, int | None] | None:
+    """Return (youngest, oldest) in whole years. The oldest is None when there is no upper limit."""
+    text = text.replace("½", "")
+    match = re.search(rf"\bages?d?:?\s*{_NUMBER}{_UNIT}{_DASH}{_NUMBER}{_UNIT}\b", text, re.I) or re.search(
+        rf"\b{_NUMBER}{_UNIT}{_DASH}{_NUMBER}\s*[- ]?(months?|mos?|years?|yrs?)[- ]?olds?\b", text, re.I
+    )
+    if match:
+        low, low_unit, high, high_unit = match.groups()
+        low_months = (low_unit or high_unit or "").lower().startswith("m")
+        high_months = (high_unit or "").lower().startswith("m")
+        return _ordered(int(low) // 12 if low_months else int(low), _months_up(int(high)) if high_months else int(high))
+    if match := re.search(rf"\bages?d?:?\s*{_NUMBER}{_UNIT}\s*(?:\+|and (?:up|older|over)|or older|& up)", text, re.I):
+        return (int(match[1]) // 12 if (match[2] or "").lower().startswith("m") else int(match[1])), None
+    if match := re.search(rf"\b{_NUMBER}\s*(?:\+|and (?:up|older|over)\b)(?! (?:people|spots|years of))", text, re.I):
+        if int(match[1]) <= 21 and re.search(r"\bages?\b|\byears?\b|\byrs?\b", text, re.I):
+            return int(match[1]), None
+    if match := re.search(rf"\b(?:up to age|under(?: age)?|ages? (?:up to|under))\s*{_NUMBER}\b", text, re.I):
+        return 0, int(match[1])
+    if grades := _grades(text):
+        return grades
+    if re.search(r"\ball ages\b", text, re.I):
+        return 0, None
+    if re.search(r"\b(?:babies|infants?|newborns?|pre-?walkers)\b", text, re.I):
+        return 0, 2 if re.search(r"\btoddlers?\b", text, re.I) else 1
+    if re.search(r"\btoddlers?\b", text, re.I):
+        return 1, 5 if re.search(r"\bpre-?school", text, re.I) else 3
+    if re.search(r"\btweens?\b", text, re.I):
+        return 9, 18 if re.search(r"\bteens?\b", text, re.I) else 12
+    if re.search(r"\bpre-?school(?:ers?)?\b", text, re.I):
+        return 3, 5
+    return None
+
+
+def _months_up(months: int) -> int:
+    return max(1, (months + 11) // 12)
+
+
+def _ordered(low: int, high: int) -> tuple[int, int] | None:
+    return (low, high) if low <= high <= 99 else None
+
+
+def _grade(value: str) -> int:
+    value = value.lower()
+    if value.startswith("pre"):
+        return -1
+    if value.startswith("k"):
+        return 0
+    return int(re.match(r"\d+", value)[0])
+
+
+def _grades(text: str) -> tuple[int, int | None] | None:
+    one = r"(pre-?k|kindergarten|k|\d{1,2}(?:st|nd|rd|th)?)"
+    match = re.search(rf"\bgrades?\s*{one}\s*(?:-|–|—|to|through)\s*{one}\b", text, re.I) or re.search(
+        rf"\b{one}\s*(?:-|–|—|to|through)\s*(\d{{1,2}}(?:st|nd|rd|th))\b", text, re.I
+    )
+    if match:
+        low, high = _grade(match[1]), _grade(match[2])
+        return (low + 5, high + 6) if low <= high <= 12 else None
+    if match := re.search(rf"\bgrades?\s*{one}\s*(?:\+|and up)", text, re.I):
+        return _grade(match[1]) + 5, None
+    return None
+
+
+# --- price ----------------------------------------------------------------
+
+_FREE = re.compile(
+    r"\bfree (?:and open|admission|entry|event|program|workshop|class|concert|show|family|community|movie|film|performance|museum|of charge|to attend|to all|for (?:all|kids|children|families))"
+    r"|\b(?:admission|event|program|concert|entry|class|workshop) (?:is|are) free\b|\bno (?:charge|cost|fee)\b|\bcomplimentary\b",
+    re.I,
+)
+_PRICED = re.compile(
+    r"\$\s?(\d{1,4}(?:\.\d{2})?)\s*(?:/|per|each|a |for|suggested|donation|admission|tickets?|kids?|child|adults?|general|members|non-?members|materials|at the door|in advance)"
+    r"|(?:tickets?|admission|cost|fee|price|donation)s?\b[^.$\n]{0,40}\$\s?(\d{1,4}(?:\.\d{2})?)",
+    re.I,
+)
+
+
+def price_of(title: str, text: str, library_program: bool) -> dict:
+    amounts = [float(a or b) for a, b in _PRICED.findall(f"{title}\n{text}")]
+    paid = [amount for amount in amounts if amount > 0]
+    if paid:
+        return {"kind": "paid", "from": min(paid), "varies": len(set(paid)) > 1}
+    if _FREE.search(f"{title}\n{text}") or re.search(r"\bfree\b(?! library| public)", title, re.I):
+        return {"kind": "free"}
+    if library_program and "$" not in text:
+        return {"kind": "free"}
+    return {"kind": "unknown"}
+
+
+# --- suitability ----------------------------------------------------------
+
+_CANCELLED = re.compile(r"\bcancel{1,2}ed\b|\bpostponed\b", re.I)
+_NOT_AN_EVENT = re.compile(
+    r"\bclosed\b|\bclosure\b|\bdeadline\b|\bapplications? due\b|\bhazardous waste\b|\brecycling (?:day|collection)\b"
+    r"|\bblood drive\b|\bopen hours\b|\bmeeting\b|\bcommittee\b|\bcommission\b|\bcity council\b|\bschool board\b"
+    r"|\bboard of\b|\bpublic hearing\b|\boffice hours\b|\belection\b|\bvoting\b|\bregistration opens\b|\btoastmasters?\b|\bmemory cafe\b",
+    re.I,
+)
+_ADULT = re.compile(
+    r"\badults? only\b|\bfor (?:older )?adults\b(?! and (?:kids|children|teens))|\b(?:18|21)\s*\+|\bages? (?:18|21)\b|\b(?:18|21) and (?:over|up|older)\b"
+    r"|\bseniors?\b(?! (?:high|center))|\bsenior citizens?\b|\bthis adult (?:workshop|class|program)\b|\bolder adults?\b|\bburlesque\b|\bwine tasting\b|\bbeer tasting\b|\bspeed dating\b",
+    re.I,
+)
+_ADULT_TAGS = re.compile(r"\badults?\b|\bseniors?\b|\bbookmobile\b", re.I)
+_TEEN = re.compile(r"\bteens?\b|\byoung adult\b|\bhigh school(?:ers)?\b", re.I)
+_KIDS = re.compile(
+    r"\bkids?\b|\bchild(?:ren)?(?:['’]?s)?\b|\bfamil(?:y|ies)\b|\btoddlers?\b|\bbab(?:y|ies)\b|\binfants?\b|\bpre-?school"
+    r"|\btweens?\b|\bstory ?time\b|\ball ages\b|\bpuppets?\b|\bsing-?along\b",
+    re.I,
+)
+
+
+def is_cancelled(event: RawEvent) -> bool:
+    return bool(_CANCELLED.search(event.title) or re.search(r"\bthis (?:program|event) (?:is|has been) (?:cancel|postpon)", event.text, re.I))
+
+
+def suitability(source: Source, event: RawEvent, ages: tuple[int, int | None] | None) -> str | None:
+    """Return "kids", "general", or None when the event should not be shown."""
+    tags = ", ".join(event.tags)
+    everything = f"{event.title}\n{event.text}\n{tags}"
+    if _NOT_AN_EVENT.search(event.title) or re.search(r"not a library sponsored event", event.text, re.I):
+        return None
+    if ages and ages[0] > 12:
+        return None
+
+    states_child_age = ages is not None and ages != (0, None)
+    kids_tag = re.search(r"child|kids|famil", tags, re.I)
+    if _TEEN.search(f"{event.title}\n{tags}") and not kids_tag and not re.search(r"\btweens?\b|\bfamil", event.title, re.I):
+        return None
+    if not (kids_tag or states_child_age) and (_ADULT.search(everything) or _ADULT_TAGS.search(tags)):
+        return None
+    if source.town == "Newton" and source.audience == "mixed" and _ends_late(event) and not _KIDS.search(everything):
+        return None
+    if source.audience == "kids" or kids_tag or states_child_age or _KIDS.search(f"{event.title}\n{event.text}"):
+        return "kids"
+    return "general" if source.town == "Newton" else None
+
+
+def _ends_late(event: RawEvent) -> bool:
+    """True for a night out: it starts at 9 PM or later, or runs past 11 PM."""
+    if not isinstance(event.start, datetime):
+        return False
+    closing = event.start.replace(hour=23, minute=0)
+    return event.start.hour >= 21 or bool(event.end and closing < event.end < event.start + timedelta(hours=12))
+
+
+# --- category and description ----------------------------------------------
+
+# First match wins inside a pass. Titles are tried before the full text.
+_CATEGORY_WORDS = [
+    ("stories", r"story ?times?|stories|\bstory\b|book (?:club|swap|group)|\bauthor\b|\bread(?:ing)?\b(?! room)|\bbabytime\b|cuentos?"),
+    ("food", r"\bbak(?:ery|ing|e)\b|\bcocoa\b|\bchocolate\b|\bpizza\b|\bfood\b|\bcook(?:ing|ies|ie)?\b|\brestaurant|\bkids eat free\b|\btasting\b|\bpancakes?\b|\bcafe\b|\bdinner\b|\bbrunch\b|\bcandy\b|\bgingerbread\b"),
+    ("festivals", r"\bfestival\b|\bparade\b|\bcultur(?:e|al)\b|\bheritage\b|\bfair\b|\bcelebrat(?:e|ion)\b|\bvillage day\b|\blanterns?\b|\blunar new year\b|\bmenorah\b|\btree lighting\b|\bmuseum\b|\bhistoric\b"),
+    ("sports", r"\bsports?\b|\bsoccer\b|\bbasketball\b|\bskat(?:e|ing)\b|\bswim|\baquatics?\b|\bgym\b|\byoga\b|\bhik(?:e|ing)\b|\b(?:nature|plant|story) walk\b|\bwalk\b|\brun\b|\b5k\b|\boutdoors?\b|\bpark\b|\bnature\b|\bseed\b|\bgarden|\bsled|\bbirding\b|\bfarm\b"),
+    ("arts", r"\bart(?:s|ists?)?\b|\bmusic(?:al)?\b|\bconcert\b|\bjamboree\b|\bdanc(?:e|ing)\b|\bceilidh\b|\bmovies?\b|\bfilm\b|\bscreening\b|\bcinema\b|\btheat(?:er|re)\b|\bpuppets?\b|\bmagic\b(?!:)|\bcraft(?:s|ing|ers)?\b|\bpaint|\bdraw(?:ing)?\b|\bsew(?:ing)?\b|\bfiber\b|\bpaper flowers\b|\bsing\b|\bsongs?\b|\bmasters\b|\bstudio\b|\billustrat|\bmake(?:r|rspace)\b|\bjr\.?$"),
+    ("stories", r"\bscience\b|\bstem\b|\bsteam\b|\bcod(?:e|ing)\b|\bchess\b|\blego\b|\bblocks\b|\blearn|\blibrary\b|\bgames?\b|\bbingo\b|\bpuzzles?\b|\bmeetup\b|\bscavenger\b|\bspanish\b|\blanguage\b|\bworkshop\b|\bplay(?:dates?|groups?|time)?\b|\bstuffed animal\b"),
+]
+
+
+def category_of(source: Source, event: RawEvent) -> str | None:
+    title = re.sub(r"\b(?:free|public) library\b|library center", "", event.title, flags=re.I)
+    if source.category:
+        return source.category
+    if re.match(r"WNC:", title):
+        return "arts"
+    for text in (title, ", ".join(event.tags), event.text):
+        for category, pattern in _CATEGORY_WORDS:
+            if re.search(pattern, text, re.I):
+                return category
+    return None
+
+
+_KINDS = [
+    (r"story ?times?|babytime|cuentos", "Stories and songs"),
+    (r"scavenger hunt", "A scavenger hunt"),
+    (r"puppet", "A puppet show"),
+    (r"\bmagic\b(?!:)", "A magic show"),
+    (r"book swap", "A book swap"),
+    (r"book (?:club|group)", "A book club"),
+    (r"open house|showcase", "A chance to look around and try things out"),
+    (r"\bmuseum\b|historic", "A museum visit"),
+    (r"lantern", "A lantern-making workshop"),
+    (r"\bconcert\b|\bjamboree\b|\bchorus\b|\borchestra\b", "Live music"),
+    (r"\bdanc(?:e|ing)\b|ceilidh", "Music and dancing"),
+    (r"\bmovies?\b|\bfilm\b|\breel\b|\bWNC:|screening", "A film screening"),
+    (r"\bmusic\b", "Music"),
+    (r"\bsew(?:ing)?\b|\bfiber\b|\bcraft|\bart(?:s|ists?)?\b|\bmasters\b|\bpaint|\bdraw|\billustrat|paper flowers|\bstudio\b", "Hands-on art and crafts"),
+    (r"cocoa|chocolate|\bbak(?:e|ing|ery)\b|\bcook", "A food event"),
+    (r"\bwalk\b|\bhike\b", "A guided walk"),
+    (r"\bskat(?:e|ing)\b", "Skating"),
+    (r"\b(?:basketball|hockey|soccer|football|baseball|lacrosse)\b", "A live game or sports session"),
+    (r"\bswim", "Swimming"),
+    (r"open gym|\bgym\b|gymnastics", "Gym time"),
+    (r"\bblocks\b|\blego\b", "Building and open play"),
+    (r"\bgames?\b|\bbingo\b|\bchess\b|\bpuzzles?\b|\bgathering meetup\b", "Games"),
+    (r"\bcod(?:e|ing)\b|\bstem\b|\bscience\b", "Hands-on science and technology"),
+    (r"\bfestival\b|\bfair\b|\bparade\b|\bcelebration\b", "A community celebration"),
+    (r"\bplay\b|\bfamily fun\b", "Open play"),
+    (r"workshop", "A workshop"),
+]
+
+
+def summary_of(event: RawEvent, category: str | None) -> str:
+    """Write our own one-line description. Source wording is never copied."""
+    for pattern, kind in _KINDS:
+        if re.search(pattern, event.title, re.I):
+            return kind + "."
+    return {
+        "arts": "An arts and music event.",
+        "sports": "Something active.",
+        "food": "A food event.",
+        "festivals": "A community and culture event.",
+        "stories": "A stories and learning event.",
+    }.get(category or "", "See the original listing for what to expect.")
+
+
+def registration_of(text: str) -> str:
+    if re.search(r"\bno (?:tickets? or )?(?:pre-?)?(?:registration|sign[- ]?up|ticket|rsvp)s?\b[^.]{0,30}(?:required|needed|necessary)|\bregistration (?:is )?not (?:required|needed)|\bdrop[- ]?ins?\b|\bdrop into\b", text, re.I):
+        return "none"
+    if re.search(r"\bregist(?:er|ration)\b|\bsign up\b|\brsvp\b|\btickets? (?:is |are )?required\b|\breserve\b", text, re.I):
+        return "required"
+    return "unknown"

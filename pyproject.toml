@@ -1,0 +1,22 @@
+[project]
+name = "metrowest-events"
+version = "0.1.0"
+description = "Reads local calendars and publishes one family event list for MetroWest Family Activities"
+requires-python = ">=3.12"
+dependencies = ["icalendar>=6,<8", "recurring-ical-events>=3,<5"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+metrowest-events = "metrowest_events.cli:main"
+
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["metrowest_events"]
+
+[tool.setuptools.package-data]
+metrowest_events = ["*.toml"]

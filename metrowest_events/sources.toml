@@ -1,0 +1,167 @@
+# Every place the app may read events from. Nothing outside this list is ever loaded.
+#
+# To add a calendar, copy a block. Fields:
+#   id        short and permanent. Changing it makes every event from the source look new.
+#   format    "ics" (iCal calendar), "assabet" (RSS from Assabet library calendars)
+#             or "timely" (a Timely calendar read through its sitemap and event pages)
+#   priority  when two sources list the same event, the lowest number wins
+#   audience  "kids"   everything here is for children
+#             "mixed"  outside Newton, an event must say it is for children or families
+#   library   true if children's programs count as free unless a fee is mentioned
+#   town      used when an event gives no town of its own
+#   wide_area true if the calendar covers many towns, so an event must name one of the five
+#   delay     seconds between requests to the same site. Follow its robots.txt
+
+[[source]]
+id = "newton-library"
+name = "Newton Free Library"
+home = "https://newtonfreelibrary.libcal.com/"
+url = "https://newtonfreelibrary.libcal.com/ical_subscribe.php?src=p&cid=3836&aud=1093"
+format = "ics"
+priority = 10
+audience = "kids"
+library = true
+town = "Newton"
+venue = "Newton Free Library"
+
+[[source]]
+id = "ournewton"
+name = "OurNewton"
+home = "https://ournewton.org/ourcalendar/"
+url = "https://ournewton.org/?post_type=tribe_events&ical=1&eventDisplay=list"
+format = "ics"
+priority = 20
+audience = "mixed"
+town = "Newton"
+
+[[source]]
+id = "figcity"
+name = "Fig City News"
+home = "https://www.figcitynews.com/newton-community-calendar/"
+url = "https://calendar.google.com/calendar/ical/announcements%40figcitynews.com/public/basic.ics"
+format = "ics"
+priority = 30
+audience = "mixed"
+town = "Newton"
+
+[[source]]
+id = "figcity-hummingbird"
+name = "Fig City News"
+home = "https://www.figcitynews.com/fig-city-business-events-calendar/"
+url = "https://calendar.google.com/calendar/ical/c_5aa251ee43828796d7f73b986b9f6d1b71c18ed50219a91c77ed5c2495c10cc8%40group.calendar.google.com/public/basic.ics"
+format = "ics"
+priority = 31
+audience = "mixed"
+town = "Newton"
+
+[[source]]
+id = "figcity-newtonville-books"
+name = "Fig City News"
+home = "https://www.figcitynews.com/fig-city-business-events-calendar/"
+url = "https://calendar.google.com/calendar/ical/c_cd8f7098617831c795bba9209cc55ca245dc622b875e5a5fdcc9ab133e349c63%40group.calendar.google.com/public/basic.ics"
+format = "ics"
+priority = 32
+audience = "mixed"
+town = "Newton"
+
+[[source]]
+id = "figcity-west-newton-cinema"
+name = "Fig City News"
+home = "https://www.figcitynews.com/fig-city-business-events-calendar/"
+url = "https://calendar.google.com/calendar/ical/c_ae99df942ab45aea360e292d2e4144faeb85b9ccd2e6e55a477199dd1d7c0591%40group.calendar.google.com/public/basic.ics"
+format = "ics"
+priority = 33
+audience = "mixed"
+town = "Newton"
+
+[[source]]
+id = "figcity-other-business"
+name = "Fig City News"
+home = "https://www.figcitynews.com/fig-city-business-events-calendar/"
+url = "https://calendar.google.com/calendar/ical/c_ca621ae4bd2354f37528f73f6411843375157c10e82f4afb74ccdbfd85aee203%40group.calendar.google.com/public/basic.ics"
+format = "ics"
+priority = 34
+audience = "mixed"
+town = "Newton"
+
+[[source]]
+id = "brookline-library"
+name = "Public Library of Brookline"
+home = "https://brooklinelibrary.libcal.com/"
+url = "https://brooklinelibrary.libcal.com/ical_subscribe.php?src=p&cid=20102&aud=7659"
+format = "ics"
+priority = 40
+audience = "kids"
+library = true
+town = "Brookline"
+venue = "Public Library of Brookline"
+
+[[source]]
+id = "wellesley-library"
+name = "Wellesley Free Library"
+home = "https://wellesleyfreelibrary.libcal.com/"
+url = "https://wellesleyfreelibrary.libcal.com/ical_subscribe.php?src=p&cid=15041"
+format = "ics"
+priority = 41
+audience = "kids"
+library = true
+town = "Wellesley"
+venue = "Wellesley Free Library"
+
+[[source]]
+id = "needham-library"
+name = "Needham Free Public Library"
+home = "https://needhamma.assabetinteractive.com/calendar/"
+url = "https://needhamma.assabetinteractive.com/calendar/upcoming-events.rss"
+format = "assabet"
+priority = 42
+audience = "mixed"
+library = true
+town = "Needham"
+venue = "Needham Free Public Library"
+
+[[source]]
+id = "waltham-library"
+name = "Waltham Public Library"
+home = "https://waltham.assabetinteractive.com/calendar/"
+url = "https://waltham.assabetinteractive.com/calendar/upcoming-events.rss"
+format = "assabet"
+priority = 43
+audience = "mixed"
+library = true
+town = "Waltham"
+venue = "Waltham Public Library"
+
+[[source]]
+id = "community-kangaroo"
+name = "Community Kangaroo"
+home = "https://communitykangaroo.com/newton/calendar/"
+url = "https://events.communitykangaroo.com/sitemap.xml"
+format = "timely"
+priority = 45  # after the organizers' own calendars, which state ages more often
+audience = "kids"
+wide_area = true
+town = "Newton"
+delay = 1.5
+
+[[source]]
+id = "newton-arts"
+name = "Newton Arts Calendar"
+home = "https://newtonartscalendar.org/"
+url = "https://calendar.time.ly/6hdshlaa/sitemap.xml"
+format = "timely"
+priority = 24
+audience = "mixed"
+town = "Newton"
+delay = 1.5
+
+[[source]]
+id = "bc-athletics"
+name = "Boston College Athletics"
+home = "https://events.bc.edu/group/boston_college_athletics/calendar"
+url = "https://events.bc.edu/group/boston_college_athletics/calendar/ics"
+format = "ics"
+priority = 50
+audience = "mixed"
+town = "Newton"
+category = "sports"
