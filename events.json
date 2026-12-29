@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-28T19:53:44-05:00",
+ "generatedAt": "2026-12-28T20:08:49-05:00",
  "timeZone": "America/New_York",
  "sources": [
   {
@@ -50,6 +50,14 @@
   {
    "name": "Boston College Athletics",
    "home": "https://events.bc.edu/group/boston_college_athletics/calendar"
+  },
+  {
+   "name": "Coolidge Corner Theatre",
+   "home": "https://coolidge.org/programs/kids-shows"
+  },
+  {
+   "name": "Scandinavian Cultural Center",
+   "home": "https://scandicenter.org/"
   }
  ],
  "events": [
@@ -73,7 +81,7 @@
    "url": "https://events.communitykangaroo.com/event/78547684/20270101103000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "1116ae3ec22ebd06",
@@ -95,7 +103,7 @@
    "url": "https://events.communitykangaroo.com/event/78445411/20270101110000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "dc849c7bdaf4abe8",
@@ -117,7 +125,7 @@
    "url": "https://events.communitykangaroo.com/event/77849405/20270101124500",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "ac81cfffa546facb",
@@ -139,7 +147,7 @@
    "url": "https://events.bc.edu/event/boston-college-womens-hockey-vs-bemidji-state-university-3497",
    "source": "Boston College Athletics",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "1746172c9ab4c072",
@@ -166,7 +174,7 @@
    "url": "https://newtonfreelibrary.libcal.com/event/18309417",
    "source": "Newton Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "810d9cd9f8d42844",
@@ -195,7 +203,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "5faece518275d4a7",
@@ -217,7 +225,7 @@
    "url": "https://events.communitykangaroo.com/event/71263943/20270102100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "1acf0914bae7f07d",
@@ -239,7 +247,7 @@
    "url": "https://events.communitykangaroo.com/event/78257144/20270102100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "dd7589f148575281",
@@ -261,7 +269,7 @@
    "url": "https://events.communitykangaroo.com/event/77940940/20270102100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "5667d49c9e9a64eb",
@@ -287,7 +295,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "e8e558d40f11b5bd",
@@ -312,7 +320,7 @@
    "url": "https://events.communitykangaroo.com/event/78218344/20270102100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "01d67805e325e0e9",
@@ -342,7 +350,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "cd4dc54041b1f691",
@@ -364,7 +372,7 @@
    "url": "https://events.communitykangaroo.com/event/78547679/20270102103000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "bb76628b6a1e9ef7",
@@ -386,7 +394,7 @@
    "url": "https://events.communitykangaroo.com/event/78547684/20270102103000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "7da0f2a399903a8f",
@@ -408,7 +416,7 @@
    "url": "https://events.communitykangaroo.com/event/78445411/20270102110000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "4380ef5ff63764d2",
@@ -430,7 +438,7 @@
    "url": "https://ournewton.org/event/insider-hot-cocoa-pop-up-at-the-street/",
    "source": "OurNewton",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "ed590d159809f268",
@@ -456,7 +464,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "5efe15038ae4e72d",
@@ -478,7 +486,7 @@
    "url": "https://events.communitykangaroo.com/event/78388452/20270102120000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "a9ab766cc0504c8e",
@@ -500,7 +508,7 @@
    "url": "https://wellesleyfreelibrary.libcal.com/event/17043246",
    "source": "Wellesley Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "26205e846f05c520",
@@ -522,7 +530,7 @@
    "url": "https://events.communitykangaroo.com/event/77358856/20270102120000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "7878c6989ed213b6",
@@ -544,7 +552,7 @@
    "url": "https://newtonfreelibrary.libcal.com/event/17537175",
    "source": "Newton Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "44cd1c5ab97371ed",
@@ -566,7 +574,7 @@
    "url": "https://events.communitykangaroo.com/event/77781147/20270102140000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "d0b88b5e7780e9a4",
@@ -597,7 +605,7 @@
     "OurNewton",
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "aa61fe6d9cea4cc3",
@@ -629,7 +637,7 @@
     "OurNewton",
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "ad769196104f6bcc",
@@ -651,7 +659,7 @@
    "url": "https://events.bc.edu/event/boston-college-mens-basketball-vs-north-carolina",
    "source": "Boston College Athletics",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "d5d98b9164c3148d",
@@ -675,7 +683,7 @@
    "url": "https://events.communitykangaroo.com/event/78234827/20270102190000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "9f5dfb41e39f5a56",
@@ -697,7 +705,7 @@
    "url": "https://ournewton.org/event/jcamps-and-aquatics-showcase-at-the-jcc/",
    "source": "OurNewton",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "4e135525dcfe71a0",
@@ -723,7 +731,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "717c0ef4cd6fee20",
@@ -745,7 +753,7 @@
    "url": "https://events.communitykangaroo.com/event/78257144/20270103100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "6425a5a4f509f967",
@@ -767,12 +775,14 @@
    "url": "https://events.communitykangaroo.com/event/77940940/20270103100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
-   "id": "c8a6eb1a4c48481a",
-   "aliases": [],
-   "title": "Magic & Beyond feat. Illusionist David Garrity",
+   "id": "8cd1251d33d083e6",
+   "aliases": [
+    "c8a6eb1a4c48481a"
+   ],
+   "title": "Magic & Beyond featuring Illusionist David Garrity",
    "summary": "A magic show.",
    "category": "arts",
    "start": "2027-01-03T10:30:00-05:00",
@@ -781,15 +791,22 @@
    "town": "Brookline",
    "venue": "Coolidge Corner Theatre",
    "address": "290 Harvard Street, Brookline, MA",
-   "ages": null,
+   "ages": {
+    "min": 2,
+    "max": null
+   },
    "price": {
-    "kind": "unknown"
+    "kind": "paid",
+    "from": 12.5,
+    "varies": true
    },
    "registration": "required",
-   "url": "https://events.communitykangaroo.com/event/78261043/20270103103000",
-   "source": "Community Kangaroo",
-   "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "url": "https://coolidge.org/events/magic-beyond-featuring-illusionist-david-garrity",
+   "source": "Coolidge Corner Theatre",
+   "alsoListedBy": [
+    "Community Kangaroo"
+   ],
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "99054cb5778b06e8",
@@ -811,7 +828,7 @@
    "url": "https://events.communitykangaroo.com/event/78547684/20270103103000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "8dbe4025dee3c321",
@@ -833,7 +850,7 @@
    "url": "https://events.communitykangaroo.com/event/78445411/20270103110000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "58854bd7412f0f10",
@@ -855,7 +872,7 @@
    "url": "https://events.communitykangaroo.com/event/78216796/20270103120000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "6dd146954cb63254",
@@ -881,7 +898,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "63f31baf536c1ace",
@@ -903,7 +920,7 @@
    "url": "https://events.bc.edu/event/boston-college-womens-basketball-vs-florida-state-3632",
    "source": "Boston College Athletics",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "c335e0c1117a4bbd",
@@ -925,7 +942,7 @@
    "url": "https://events.communitykangaroo.com/event/77781147/20270103140000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "42fc2042d044439f",
@@ -954,7 +971,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "1dc539df97c4091b",
@@ -978,7 +995,7 @@
    "url": "https://events.communitykangaroo.com/event/78469963/20270103150000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "951dd4249e167894",
@@ -1000,7 +1017,7 @@
    "url": "https://events.communitykangaroo.com/event/78545191/20270103163000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "7e1cb7dc552bdfc6",
@@ -1026,7 +1043,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "367f81650795edb7",
@@ -1051,7 +1068,7 @@
    "url": "https://events.communitykangaroo.com/event/74555503/20270108083000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "2deb55cb361c19b8",
@@ -1073,7 +1090,7 @@
    "url": "https://events.communitykangaroo.com/event/78106650/20270108093000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "8ced1a987653a82c",
@@ -1102,7 +1119,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "26dc1ab7bb361bfd",
@@ -1131,7 +1148,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "1978c01928790364",
@@ -1153,7 +1170,7 @@
    "url": "https://events.communitykangaroo.com/event/77951847/20270108100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "9b5af90d329b69e5",
@@ -1183,7 +1200,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "6f25e3d80243e14c",
@@ -1208,7 +1225,7 @@
    "url": "https://events.communitykangaroo.com/event/76467106/20270108103000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "5c7e26034f2e9b10",
@@ -1237,7 +1254,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "abcc882f0605e0c5",
@@ -1266,7 +1283,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "52752a98805f54f8",
@@ -1288,7 +1305,7 @@
    "url": "https://events.communitykangaroo.com/event/78127766/20270108104500",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "46c1d044bda8e071",
@@ -1310,7 +1327,7 @@
    "url": "https://events.communitykangaroo.com/event/74869892/20270108110000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "a6c2a8ca0f6e0122",
@@ -1335,7 +1352,7 @@
    "url": "https://events.communitykangaroo.com/event/69340690/20270108110000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "89c9f7d35bbd0b21",
@@ -1357,7 +1374,7 @@
    "url": "https://events.communitykangaroo.com/event/78175864/20270108111500",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "11f58d0231f1773a",
@@ -1382,7 +1399,7 @@
    "url": "https://events.communitykangaroo.com/event/78257146/20270108153000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "a7ba1486872c30f2",
@@ -1411,7 +1428,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "192cc52698e1a02e",
@@ -1441,7 +1458,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "5d5febf0e625c8c0",
@@ -1466,7 +1483,7 @@
    "url": "https://newtonfreelibrary.libcal.com/event/18322658",
    "source": "Newton Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "0da8a34e1d50d96f",
@@ -1488,7 +1505,7 @@
    "url": "https://events.communitykangaroo.com/event/78109787/20270108163000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "42761adc2e60d8cf",
@@ -1512,7 +1529,7 @@
    "url": "https://events.communitykangaroo.com/event/78544236/20270108170000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "f8f069a621a08674",
@@ -1534,7 +1551,7 @@
    "url": "https://events.bc.edu/event/boston-college-womens-hockey-vs-holy-cross-4221",
    "source": "Boston College Athletics",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "454a6ae6a2f03dea",
@@ -1556,7 +1573,7 @@
    "url": "https://events.communitykangaroo.com/event/78469883/20270108180000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "f506d6642a148e48",
@@ -1578,7 +1595,7 @@
    "url": "https://www.figcitynews.com/2026/11/newton-conservators-guided-plant-walk-in-kennard-park-jan-9/",
    "source": "Fig City News",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "2c0d615ce4b8a7da",
@@ -1600,7 +1617,7 @@
    "url": "https://calendar.time.ly/6hdshlaa/event/78544600/20270109100000",
    "source": "Newton Arts Calendar",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "0006fdf4903f6467",
@@ -1626,7 +1643,7 @@
    "alsoListedBy": [
     "Fig City News"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "a0fc8b1119107e6d",
@@ -1648,7 +1665,7 @@
    "url": "https://events.communitykangaroo.com/event/77849459/20270109100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "22060700bd053a0c",
@@ -1670,7 +1687,7 @@
    "url": "https://events.communitykangaroo.com/event/77940940/20270109100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "3adca20c45167fe8",
@@ -1699,7 +1716,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "bfcba38e9dddccdd",
@@ -1724,7 +1741,7 @@
    "url": "https://events.communitykangaroo.com/event/78218344/20270109100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "2984edcca514bc6d",
@@ -1750,7 +1767,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "6fd5ce2f29257a70",
@@ -1772,7 +1789,7 @@
    "url": "https://events.communitykangaroo.com/event/78497187/20270109101500",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "6318f99538d96fa2",
@@ -1802,29 +1819,38 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
-   "id": "f39a0c526db23243",
-   "aliases": [],
-   "title": "Frozen Movie",
-   "summary": "A film screening.",
+   "id": "6f9c652de904e493",
+   "aliases": [
+    "f39a0c526db23243"
+   ],
+   "title": "Frozen",
+   "summary": "An arts and music event.",
    "category": "arts",
    "start": "2027-01-09T10:30:00-05:00",
-   "end": "2027-01-09T12:15:00-05:00",
+   "end": "2027-01-09T12:12:00-05:00",
    "allDay": false,
    "town": "Brookline",
    "venue": "Coolidge Corner Theatre",
    "address": "290 Harvard Street, Brookline, MA",
-   "ages": null,
+   "ages": {
+    "min": 3,
+    "max": 10
+   },
    "price": {
-    "kind": "unknown"
+    "kind": "paid",
+    "from": 9.5,
+    "varies": true
    },
    "registration": "required",
-   "url": "https://events.communitykangaroo.com/event/78547676/20270109103000",
-   "source": "Community Kangaroo",
-   "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "url": "https://coolidge.org/films/frozen",
+   "source": "Coolidge Corner Theatre",
+   "alsoListedBy": [
+    "Community Kangaroo"
+   ],
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "3a2ac978f127d2a6",
@@ -1849,7 +1875,32 @@
    "url": "https://brooklinelibrary.libcal.com/event/18335893",
    "source": "Public Library of Brookline",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
+  },
+  {
+   "id": "86a453105734ec20",
+   "aliases": [],
+   "title": "Bilingual Storytime",
+   "summary": "Stories and songs.",
+   "category": "stories",
+   "start": "2027-01-09T11:00:00-05:00",
+   "end": "2027-01-09T12:00:00-05:00",
+   "allDay": false,
+   "town": "Newton",
+   "venue": "Scandinavian Cultural Center",
+   "address": "206 Waltham St, Newton, MA 02465",
+   "ages": {
+    "min": 0,
+    "max": null
+   },
+   "price": {
+    "kind": "free"
+   },
+   "registration": "required",
+   "url": "https://scandicenter.org/event/bilingual-storytime-danish/",
+   "source": "Scandinavian Cultural Center",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "e05b7d34a76949a5",
@@ -1875,7 +1926,7 @@
    "alsoListedBy": [
     "Fig City News"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "977f9f2567999236",
@@ -1904,7 +1955,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "3a2b6a9b5e73336f",
@@ -1932,7 +1983,7 @@
     "Fig City News",
     "Newton Beacon"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "f1a0f144cbaa3e64",
@@ -1954,7 +2005,7 @@
    "url": "https://events.communitykangaroo.com/event/77358856/20270109120000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "04645355ea6f5f7c",
@@ -1976,7 +2027,7 @@
    "url": "https://www.figcitynews.com/2026/11/the-book-ladies-book-swap-monthly-at-west-newton-cinema-next-on-jan-9/",
    "source": "Fig City News",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "c15cc4a0078dab11",
@@ -1998,7 +2049,7 @@
    "url": "https://figcitynews.com/2024/12/waban-library-center-family-game-day-and-studio-saturday-feb-8/",
    "source": "Fig City News",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "21dc332035b30483",
@@ -2027,7 +2078,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "34511a1e1878ca79",
@@ -2049,7 +2100,7 @@
    "url": "https://events.communitykangaroo.com/event/78495714/20270109130000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "ab2309f8232d9943",
@@ -2075,7 +2126,7 @@
    "alsoListedBy": [
     "Fig City News"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "a6f120420ae5c766",
@@ -2100,7 +2151,7 @@
    "url": "https://events.communitykangaroo.com/event/78523660/20270109133000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "6d9c25b98ba236b7",
@@ -2122,7 +2173,7 @@
    "url": "https://wellesleyfreelibrary.libcal.com/event/17043820",
    "source": "Wellesley Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "a9b9cd02b7d1766a",
@@ -2144,7 +2195,7 @@
    "url": "https://events.communitykangaroo.com/event/77781147/20270109140000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "585ea31c6775b9e7",
@@ -2166,7 +2217,7 @@
    "url": "https://www.westnewtoncinema.com/movie/metropolis-1927-extended-centenary-edition",
    "source": "Fig City News",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "e13cbe59e2e821dd",
@@ -2197,7 +2248,7 @@
     "Fig City News",
     "Newton Beacon"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "f502c3b42c15cfe5",
@@ -2221,7 +2272,7 @@
    "url": "https://events.communitykangaroo.com/event/78234827/20270109190000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "507d55d3bc0b8cbd",
@@ -2243,7 +2294,7 @@
    "url": "https://events.communitykangaroo.com/event/77555511/20270110083000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "2a5102cc4e190764",
@@ -2265,7 +2316,7 @@
    "url": "https://events.communitykangaroo.com/event/78544355/20270110100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "6cbb86846d7f9ddf",
@@ -2287,7 +2338,7 @@
    "url": "https://events.communitykangaroo.com/event/78257144/20270110100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "bfe56561c651dd11",
@@ -2312,7 +2363,7 @@
    "url": "https://events.communitykangaroo.com/event/78547689/20270110100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "8209e266a95454dd",
@@ -2334,7 +2385,7 @@
    "url": "https://events.communitykangaroo.com/event/77940940/20270110100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "367353d3dcff4deb",
@@ -2360,7 +2411,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "cf01bf1c40c63436",
@@ -2382,7 +2433,7 @@
    "url": "https://events.communitykangaroo.com/event/78216796/20270110120000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "0400087e739eec44",
@@ -2408,7 +2459,7 @@
    "alsoListedBy": [
     "Fig City News"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "c10d2b8806ed7cce",
@@ -2434,7 +2485,7 @@
    "alsoListedBy": [
     "Fig City News"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "60bb4d1fab19b3e1",
@@ -2460,7 +2511,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "ab03a05197d782dd",
@@ -2482,7 +2533,7 @@
    "url": "https://events.communitykangaroo.com/event/78540301/20270110130000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "e4e0294d7f6b8692",
@@ -2504,7 +2555,7 @@
    "url": "https://events.communitykangaroo.com/event/78495714/20270110130000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "c1787b12a5d1dd3d",
@@ -2533,7 +2584,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "063df314c9f5bc7c",
@@ -2564,7 +2615,7 @@
     "Newton Arts Calendar",
     "Fig City News"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "84d892c36120098a",
@@ -2593,7 +2644,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "49891219e1fd83be",
@@ -2615,7 +2666,7 @@
    "url": "https://events.communitykangaroo.com/event/77781147/20270110140000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "e119dca96b8aa976",
@@ -2637,7 +2688,7 @@
    "url": "https://events.communitykangaroo.com/event/69355653/20270110143000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "c678d31708b2802a",
@@ -2661,7 +2712,7 @@
    "url": "https://events.communitykangaroo.com/event/78469963/20270110150000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "a6629610d3847a1e",
@@ -2686,7 +2737,7 @@
    "url": "https://wellesleyfreelibrary.libcal.com/event/13600050",
    "source": "Wellesley Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "2da7ff4b74eede5d",
@@ -2708,7 +2759,7 @@
    "url": "https://www.figcitynews.com/2026/11/musical-journeys-academy-winter-voices-concert-jan-10/",
    "source": "Fig City News",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "1df21a4adce0d241",
@@ -2734,7 +2785,7 @@
    "alsoListedBy": [
     "Newton Beacon"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "5bb3c96ea6da7699",
@@ -2759,7 +2810,7 @@
    "url": "https://events.communitykangaroo.com/event/74555503/20270115083000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "def49e1012893895",
@@ -2781,7 +2832,7 @@
    "url": "https://events.communitykangaroo.com/event/78106650/20270115093000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "82a38047edcf59bb",
@@ -2810,7 +2861,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "97b82db4fd156389",
@@ -2839,7 +2890,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "68ae0dd89dfda84a",
@@ -2861,7 +2912,7 @@
    "url": "https://events.communitykangaroo.com/event/77951847/20270115100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "371f74a716b78d68",
@@ -2886,7 +2937,7 @@
    "url": "https://events.communitykangaroo.com/event/76467106/20270115103000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "7b882c83642ca3a5",
@@ -2913,7 +2964,7 @@
    "url": "https://newtonfreelibrary.libcal.com/event/18315942",
    "source": "Newton Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "f917c256302c8984",
@@ -2942,7 +2993,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "8d8ff30d2c57fc90",
@@ -2971,7 +3022,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "3edf6b9f15e940b3",
@@ -2993,7 +3044,7 @@
    "url": "https://events.communitykangaroo.com/event/78127766/20270115104500",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "652bd5d7029e8112",
@@ -3015,7 +3066,7 @@
    "url": "https://events.communitykangaroo.com/event/74869892/20270115110000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "129d44abbddaefdc",
@@ -3040,7 +3091,7 @@
    "url": "https://events.communitykangaroo.com/event/69340690/20270115110000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "ec84e8e60998ebd3",
@@ -3062,7 +3113,7 @@
    "url": "https://events.communitykangaroo.com/event/78175864/20270115111500",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "a16d00a26dc316b3",
@@ -3087,7 +3138,7 @@
    "url": "https://wellesleyfreelibrary.libcal.com/event/16929602",
    "source": "Wellesley Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "0e5ecd87ee5cee63",
@@ -3114,7 +3165,7 @@
    "url": "https://newtonfreelibrary.libcal.com/event/18316011",
    "source": "Newton Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "f93b4a826b9994ce",
@@ -3139,7 +3190,7 @@
    "url": "https://events.communitykangaroo.com/event/78257146/20270115153000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "ea7adf0bd2c93b09",
@@ -3161,7 +3212,7 @@
    "url": "https://events.communitykangaroo.com/event/78109787/20270115163000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "2e1b8e814e52c5ed",
@@ -3186,7 +3237,7 @@
    "url": "https://events.communitykangaroo.com/event/78547690/20270115173000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "846eb498172abfc8",
@@ -3212,7 +3263,7 @@
    "alsoListedBy": [
     "Fig City News"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "0c90d29f7950efa1",
@@ -3234,7 +3285,7 @@
    "url": "https://events.bc.edu/event/boston-college-mens-hockey-at-providence-761",
    "source": "Boston College Athletics",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "a2e2fb0da9c5f19f",
@@ -3256,7 +3307,7 @@
    "url": "https://www.figcitynews.com/2026/11/newton-theatre-company-amadeus-jan-15-16-22-23-29-30/",
    "source": "Fig City News",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "494f679fc1f84d51",
@@ -3281,7 +3332,7 @@
    "url": "https://wellesleyfreelibrary.libcal.com/event/16973737",
    "source": "Wellesley Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "41eef838eacdf0ac",
@@ -3303,7 +3354,7 @@
    "url": "https://wellesleyfreelibrary.libcal.com/event/17043248",
    "source": "Wellesley Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "238cfd19eebf7125",
@@ -3330,7 +3381,7 @@
    "url": "https://newtonfreelibrary.libcal.com/event/18316056",
    "source": "Newton Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "7fcdea18c1b29ef0",
@@ -3356,7 +3407,7 @@
    "alsoListedBy": [
     "Fig City News"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "ee4ef4d65fca1d36",
@@ -3378,7 +3429,7 @@
    "url": "https://wellesleyfreelibrary.libcal.com/event/18306146",
    "source": "Wellesley Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "0079fa51e691e46f",
@@ -3407,7 +3458,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "8b8926e239cd6d8d",
@@ -3432,7 +3483,7 @@
    "url": "https://events.communitykangaroo.com/event/78218344/20270116100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "56b6060fcef14d0c",
@@ -3465,7 +3516,7 @@
     "Newton Beacon",
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "5491dc62911a7d53",
@@ -3490,7 +3541,7 @@
    "url": "https://events.communitykangaroo.com/event/77856405/20270116103000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "bac1a208c88e5bd0",
@@ -3519,7 +3570,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "6e243115ad748d35",
@@ -3544,7 +3595,7 @@
    "url": "https://wellesleyfreelibrary.libcal.com/event/16313864",
    "source": "Wellesley Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "88dc4ff85e1c29ac",
@@ -3566,7 +3617,7 @@
    "url": "https://events.communitykangaroo.com/event/77358856/20270116120000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "7d745691f6a19767",
@@ -3588,7 +3639,7 @@
    "url": "https://www.figcitynews.com/2026/11/newton-theatre-company-amadeus-jan-15-16-22-23-29-30/",
    "source": "Fig City News",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "ad4820e78a9bcb8c",
@@ -3610,7 +3661,7 @@
    "url": "https://events.communitykangaroo.com/event/77781147/20270116140000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "cb45b4bbc3a3e2f9",
@@ -3635,7 +3686,7 @@
    "url": "https://newtonfreelibrary.libcal.com/event/17613602",
    "source": "Newton Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "4f8ab7538886ffd0",
@@ -3657,7 +3708,7 @@
    "url": "https://events.bc.edu/event/boston-college-mens-basketball-vs-duke-2797",
    "source": "Boston College Athletics",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "01bce8397bf6b8de",
@@ -3681,7 +3732,7 @@
    "url": "https://events.communitykangaroo.com/event/78234827/20270116190000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "8e273af492d71f17",
@@ -3703,7 +3754,7 @@
    "url": "https://www.figcitynews.com/2026/11/newton-theatre-company-amadeus-jan-15-16-22-23-29-30/",
    "source": "Fig City News",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "1f053a14870fe13d",
@@ -3725,7 +3776,7 @@
    "url": "https://events.communitykangaroo.com/event/77555511/20270117083000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "c6f1a7b7d06dbc47",
@@ -3747,7 +3798,7 @@
    "url": "https://events.communitykangaroo.com/event/78544355/20270117100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "64abb7f16fca8c9f",
@@ -3769,7 +3820,7 @@
    "url": "https://events.communitykangaroo.com/event/78257144/20270117100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "813b1a8f62494a06",
@@ -3798,29 +3849,38 @@
    "alsoListedBy": [
     "Fig City News"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
-   "id": "1a1b9231f2e5e44e",
-   "aliases": [],
-   "title": "Cool Runnings Movie",
-   "summary": "A film screening.",
+   "id": "12f4ca051a48d78c",
+   "aliases": [
+    "1a1b9231f2e5e44e"
+   ],
+   "title": "Cool Runnings",
+   "summary": "An arts and music event.",
    "category": "arts",
    "start": "2027-01-17T10:30:00-05:00",
-   "end": "2027-01-17T12:00:00-05:00",
+   "end": "2027-01-17T12:08:00-05:00",
    "allDay": false,
    "town": "Brookline",
    "venue": "Coolidge Corner Theatre",
    "address": "290 Harvard Street, Brookline, MA",
-   "ages": null,
+   "ages": {
+    "min": 8,
+    "max": null
+   },
    "price": {
-    "kind": "unknown"
+    "kind": "paid",
+    "from": 9.5,
+    "varies": true
    },
    "registration": "required",
-   "url": "https://events.communitykangaroo.com/event/78547677/20270117103000",
-   "source": "Community Kangaroo",
-   "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "url": "https://coolidge.org/films/cool-runnings",
+   "source": "Coolidge Corner Theatre",
+   "alsoListedBy": [
+    "Community Kangaroo"
+   ],
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "26d205da9f719c22",
@@ -3842,7 +3902,7 @@
    "url": "https://events.communitykangaroo.com/event/78198980/20270117103000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "dadacf04204e3109",
@@ -3870,7 +3930,7 @@
     "Newton Beacon",
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "ce002ce08a690f4b",
@@ -3896,7 +3956,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "e902cd01ce76c730",
@@ -3918,7 +3978,7 @@
    "url": "https://events.communitykangaroo.com/event/78216796/20270117120000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "d368a8c68d2c413a",
@@ -3944,7 +4004,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "855fe7681adae318",
@@ -3966,7 +4026,7 @@
    "url": "https://events.communitykangaroo.com/event/77781147/20270117140000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "a1b8e2e3858b8161",
@@ -3988,7 +4048,7 @@
    "url": "https://events.communitykangaroo.com/event/69355653/20270117143000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "3ad293740ed12f19",
@@ -4010,7 +4070,7 @@
    "url": "https://calendar.time.ly/6hdshlaa/event/78543207/20270117150000",
    "source": "Newton Arts Calendar",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "5458ef4199cda6aa",
@@ -4034,7 +4094,7 @@
    "url": "https://events.communitykangaroo.com/event/78469963/20270117150000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   },
   {
    "id": "0559f4d26f297054",
@@ -4064,7 +4124,7 @@
     "Newton Beacon",
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:53:44-05:00"
+   "checkedAt": "2026-12-28T20:08:49-05:00"
   }
  ]
 }
