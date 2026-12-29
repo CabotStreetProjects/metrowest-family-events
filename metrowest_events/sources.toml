@@ -125,6 +125,19 @@ town = "Brookline"
 venue = "Public Library of Brookline"
 
 [[source]]
+id = "turtle-books"
+name = "Turtle Books"
+home = "https://turtlebooks.store/"
+url = "https://turtlebooks.store/events.ics"
+format = "ics"
+every = 6
+priority = 42
+audience = "kids"
+category = "stories"
+town = "Brookline"
+venue = "Turtle Books"
+
+[[source]]
 id = "wellesley-library"
 name = "Wellesley Free Library"
 home = "https://wellesleyfreelibrary.libcal.com/"
