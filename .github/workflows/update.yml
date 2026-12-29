@@ -17,37 +17,71 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    # One bad hour is not a failure: the last good list stays published and the next run
+    # tries again. The last step fails the run only once the published list is 6 hours old.
     steps:
       - uses: actions/checkout@v5
+        continue-on-error: true
         with:
           ref: main
       - uses: actions/setup-python@v6
+        continue-on-error: true
         with:
           python-version: "3.13"
-      - run: pip install .
+      - name: Install
+        id: install
+        continue-on-error: true
+        run: pip install --retries 5 .
       - uses: actions/cache/restore@v4
+        continue-on-error: true
         with:
           path: state
           key: state-${{ github.run_id }}
           restore-keys: state-
       # Exit code 2 means some calendars could not be read. Their last good copy is used for a day.
       - name: Read the calendars
+        id: read
+        if: steps.install.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 14
         run: metrowest-events --out public --state state || test $? -eq 2
       - uses: actions/cache/save@v4
+        if: steps.read.outcome == 'success'
+        continue-on-error: true
         with:
           path: state
           key: state-${{ github.run_id }}
       - name: Publish the list
+        id: publish
+        if: steps.read.outcome == 'success'
+        continue-on-error: true
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # Others may have pushed since this run began, so commit onto the newest version.
-          for attempt in 1 2 3; do
-            git fetch -q origin main
-            git checkout -qf -B main origin/main
-            cp public/events.json events.json
-            git add events.json
-            git commit -qm "Update the event list"
-            git push -q origin main && exit 0
+          publish() {
+            git fetch -q origin main &&
+              git checkout -qf -B main origin/main &&
+              cp public/events.json events.json &&
+              git add events.json &&
+              git commit -qm "Update the event list" &&
+              git push -q origin main
+          }
+          for wait in 5 15 30 60 0; do
+            if publish; then exit 0; fi
+            sleep "$wait"
           done
           exit 1
+      - name: Fail only if the published list is old
+        if: steps.publish.outcome != 'success'
+        run: |
+          echo "::warning::This update did not finish. The last good list is still published."
+          curl -sSf --retry 5 --retry-all-errors -o /tmp/live.json \
+            "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/main/events.json"
+          python3 - <<'PY'
+          import datetime, json, sys
+          made = datetime.datetime.fromisoformat(json.load(open("/tmp/live.json"))["generatedAt"])
+          hours = (datetime.datetime.now(datetime.timezone.utc) - made).total_seconds() / 3600
+          print(f"The published list is {hours:.1f} hours old.")
+          sys.exit(hours > 6)
+          PY
