@@ -17,6 +17,7 @@ from pathlib import Path
 
 from . import sites, timely
 from .build import build, weekends
+from .facts import group_of
 from .model import ZONE, Event, Source, load_sources
 from .read import fetch_all, get, parse
 
@@ -31,6 +32,7 @@ def as_json(event: Event, checked: dict[str, str]) -> dict:
         "title": event.title,
         "summary": event.summary,
         "category": event.category,
+        "group": group_of(event.category, event.title, event.summary),
         "start": event.start.isoformat(),
         "end": event.end.isoformat() if event.end else None,
         "allDay": event.all_day,

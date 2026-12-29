@@ -177,7 +177,7 @@ _CATEGORY_WORDS = [
     ("food", r"\bbak(?:ery|ing|e)\b|\bcocoa\b|\bchocolate\b|\bpizza\b|\bfood\b|\bcook(?:ing|ies|ie)?\b|\brestaurant|\bkids eat free\b|\btasting\b|\bpancakes?\b|\bcafe\b|\bdinner\b|\bbrunch\b|\bcandy\b|\bgingerbread\b"),
     ("festivals", r"\bfestival\b|\bparade\b|\bcultur(?:e|al)\b|\bheritage\b|\bfair\b|\bcelebrat(?:e|ion)\b|\bvillage day\b|\blanterns?\b|\blunar new year\b|\bmenorah\b|\btree lighting\b|\bmuseum\b|\bhistoric\b"),
     ("sports", r"\bsports?\b|\bsoccer\b|\bbasketball\b|\bskat(?:e|ing)\b|\bswim|\baquatics?\b|\bgym\b|\byoga\b|\bhik(?:e|ing)\b|\b(?:nature|plant|story) walk\b|\bwalk\b|\brun\b|\b5k\b|\boutdoors?\b|\bpark\b|\bnature\b|\bseed\b|\bgarden|\bsled|\bbirding\b|\bfarm\b"),
-    ("arts", r"\bart(?:s|ists?)?\b|\bmusic(?:al)?\b|\bconcert\b|\bjamboree\b|\bdanc(?:e|ing)\b|\bceilidh\b|\bmovies?\b|\bfilm\b|\bscreening\b|\bcinema\b|\btheat(?:er|re)\b|\bpuppets?\b|\bmagic\b(?!:)|\bcraft(?:s|ing|ers)?\b|\bpaint|\bdraw(?:ing)?\b|\bsew(?:ing)?\b|\bfiber\b|\bpaper flowers\b|\bsing\b|\bsongs?\b|\bmasters\b|\bstudio\b|\billustrat|\bmake(?:r|rspace)\b|\bjr\.?$"),
+    ("arts", r"\bart(?:s|ists?)?\b|\bmusic(?:al)?\b|\bconcert\b|\bjamboree\b|\bdanc(?:e|ing)\b|\bceilidh\b|\bmovies?\b|\bfilm\b|\bscreening\b|\bcinema\b|\btheat(?:er|re)\b|\bpuppets?\b|\bmagic\b(?!:)|\bcraft(?:s|ing|ers)?\b|\bpaint|\bdraw(?:ing)?\b|\bsew(?:ing)?\b|\bfiber\b|\bpaper flowers\b|\bsing\b|\bsongs?\b|\bmasters\b|\bstudio\b|\billustrat|\bmake(?:r|rspace)\b|\bjr\b"),
     ("stories", r"\bscience\b|\bstem\b|\bsteam\b|\bcod(?:e|ing)\b|\bchess\b|\blego\b|\bblocks\b|\blearn|\blibrary\b|\bgames?\b|\bbingo\b|\bpuzzles?\b|\bmeetup\b|\bscavenger\b|\bspanish\b|\blanguage\b|\bworkshop\b|\bplay(?:dates?|groups?|time)?\b|\bstuffed animal\b"),
 ]
 
@@ -237,6 +237,18 @@ def summary_of(event: RawEvent, category: str | None) -> str:
         "festivals": "A community and culture event.",
         "stories": "A stories and learning event.",
     }.get(category or "", "See the original listing for what to expect.")
+
+
+def group_of(category: str | None, title: str, summary: str) -> str | None:
+    """The kind of outing a parent browses by. Finer than the category, which older app versions still read."""
+    if category == "arts":
+        if "crafts" in summary:
+            return "crafts"
+        return "music" if re.search(r"\bmusic\b(?! event)|\bdancing\b", summary, re.I) else "shows"
+    if category == "stories":
+        is_story = re.search(r"\bstor(?:y|ies)\b|\bbook\b", summary, re.I) and "learning event" not in summary
+        return "stories" if is_story or re.search(r"\bstor(?:y|ies|ytime)\b|\bbooks?\b|\bstuffed animal\b|\bcuentos?\b", title, re.I) else "play"
+    return {"festivals": "culture"}.get(category or "", category)
 
 
 def registration_of(text: str) -> str:

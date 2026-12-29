@@ -1,6 +1,6 @@
 import pytest
 
-from metrowest_events.facts import ages_of, category_of, is_cancelled, price_of, registration_of, suitability
+from metrowest_events.facts import ages_of, category_of, group_of, is_cancelled, price_of, registration_of, suitability
 from metrowest_events.places import locate
 
 from .helpers import raw, source
@@ -158,3 +158,24 @@ def test_library_rooms_use_the_library_address():
 @pytest.mark.parametrize("title", ["ELL Conversation Group", "Tech Time", "[CLASS FULL] Intro to Knitting"])
 def test_library_lessons_and_full_classes_are_left_out(title):
     assert suitability(source(town="Newton", audience="mixed"), raw(title=title), None) is None
+
+
+@pytest.mark.parametrize(
+    "category, title, summary, expected",
+    [
+        ("arts", "Family Open Crafting", "Hands-on art and crafts.", "crafts"),
+        ("arts", "Winter Jamboree", "Live music.", "music"),
+        ("arts", "Ceilidh", "Music and dancing.", "music"),
+        ("arts", "Frozen", "An arts and music event.", "shows"),
+        ("arts", "Reel Fun Fridays", "A film screening.", "shows"),
+        ("stories", "Baby Storytime", "Stories and songs.", "stories"),
+        ("stories", "Story Starters", "A stories and learning event.", "stories"),
+        ("stories", "Spanish Fun Program", "A stories and learning event.", "play"),
+        ("stories", "Board Game Club", "Games.", "play"),
+        ("festivals", "Free Museum Day", "A museum visit.", "culture"),
+        ("sports", "Family Swim", "Swimming.", "sports"),
+        (None, "Something", "See the original listing for what to expect.", None),
+    ],
+)
+def test_group(category, title, summary, expected):
+    assert group_of(category, title, summary) == expected
