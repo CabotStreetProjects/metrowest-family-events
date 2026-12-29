@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-28T21:00:42-05:00",
+ "generatedAt": "2026-12-28T22:34:59-05:00",
  "timeZone": "America/New_York",
  "sources": [
   {
@@ -71,6 +71,7 @@
    "title": "Vacation Week Palooza: Rapunzel (10:30AM, 1PM & 3PM)",
    "summary": "An arts and music event.",
    "category": "arts",
+   "group": "shows",
    "start": "2027-01-01T10:30:00-05:00",
    "end": "2027-01-01T16:30:00-05:00",
    "allDay": false,
@@ -85,7 +86,7 @@
    "url": "https://events.communitykangaroo.com/event/78547684/20270101103000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "1116ae3ec22ebd06",
@@ -93,6 +94,7 @@
    "title": "Family Open Crafting",
    "summary": "Hands-on art and crafts.",
    "category": "arts",
+   "group": "crafts",
    "start": "2027-01-01T11:00:00-05:00",
    "end": "2027-01-01T16:00:00-05:00",
    "allDay": false,
@@ -107,7 +109,7 @@
    "url": "https://events.communitykangaroo.com/event/78445411/20270101110000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "dc849c7bdaf4abe8",
@@ -115,6 +117,7 @@
    "title": "20th Annual New Year's Hike",
    "summary": "A guided walk.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-01T12:45:00-05:00",
    "end": "2027-01-01T15:00:00-05:00",
    "allDay": false,
@@ -129,7 +132,7 @@
    "url": "https://events.communitykangaroo.com/event/77849405/20270101124500",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "ac81cfffa546facb",
@@ -137,6 +140,7 @@
    "title": "Boston College Women's Hockey vs Bemidji State University",
    "summary": "A live game or sports session.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-01T14:00:00-05:00",
    "end": "2027-01-01T17:00:00-05:00",
    "allDay": false,
@@ -151,7 +155,7 @@
    "url": "https://events.bc.edu/event/boston-college-womens-hockey-vs-bemidji-state-university-3497",
    "source": "Boston College Athletics",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "1746172c9ab4c072",
@@ -161,6 +165,7 @@
    "title": "January Scavenger Hunt: Library Cats!",
    "summary": "A scavenger hunt.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-02T09:00:00-05:00",
    "end": "2027-01-02T09:15:00-05:00",
    "allDay": false,
@@ -178,7 +183,7 @@
    "url": "https://newtonfreelibrary.libcal.com/event/18309417",
    "source": "Newton Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "810d9cd9f8d42844",
@@ -188,6 +193,7 @@
    "title": "Baby Storytime",
    "summary": "Stories and songs.",
    "category": "stories",
+   "group": "stories",
    "start": "2027-01-02T09:30:00-05:00",
    "end": "2027-01-02T10:30:00-05:00",
    "allDay": false,
@@ -207,7 +213,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "5faece518275d4a7",
@@ -215,6 +221,7 @@
    "title": "Free Admission to Durant-Kenrick House and Grounds",
    "summary": "A community and culture event.",
    "category": "festivals",
+   "group": "culture",
    "start": "2027-01-02T10:00:00-05:00",
    "end": "2027-01-02T17:00:00-05:00",
    "allDay": false,
@@ -229,7 +236,7 @@
    "url": "https://events.communitykangaroo.com/event/71263943/20270102100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "1acf0914bae7f07d",
@@ -237,6 +244,7 @@
    "title": "Action Wellesley Family Open Gym",
    "summary": "Gym time.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-02T10:00:00-05:00",
    "end": "2027-01-02T12:00:00-05:00",
    "allDay": false,
@@ -251,7 +259,7 @@
    "url": "https://events.communitykangaroo.com/event/78257144/20270102100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "dd7589f148575281",
@@ -259,6 +267,7 @@
    "title": "Parent and Child Sewing Class (Multiple times)",
    "summary": "Hands-on art and crafts.",
    "category": "arts",
+   "group": "crafts",
    "start": "2027-01-02T10:00:00-05:00",
    "end": "2027-01-02T17:30:00-05:00",
    "allDay": false,
@@ -273,7 +282,7 @@
    "url": "https://events.communitykangaroo.com/event/77940940/20270102100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "5667d49c9e9a64eb",
@@ -283,6 +292,7 @@
    "title": "Sensory Storytime",
    "summary": "Stories and songs.",
    "category": "stories",
+   "group": "stories",
    "start": "2027-01-02T10:00:00-05:00",
    "end": "2027-01-02T10:45:00-05:00",
    "allDay": false,
@@ -299,7 +309,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "88562ab8cf62db81",
@@ -309,6 +319,7 @@
    "title": "Storytime Play Group",
    "summary": "Stories and songs.",
    "category": "stories",
+   "group": "stories",
    "start": "2027-01-02T10:00:00-05:00",
    "end": "2027-01-02T10:45:00-05:00",
    "allDay": false,
@@ -339,6 +350,7 @@
    "title": "Family Fun",
    "summary": "Open play.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-02T10:30:00-05:00",
    "end": "2027-01-02T11:30:00-05:00",
    "allDay": false,
@@ -358,7 +370,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "cd4dc54041b1f691",
@@ -366,6 +378,7 @@
    "title": "Relaxed Screenings: Pee-wee's Big Adventure",
    "summary": "A film screening.",
    "category": "arts",
+   "group": "shows",
    "start": "2027-01-02T10:30:00-05:00",
    "end": "2027-01-02T12:00:00-05:00",
    "allDay": false,
@@ -380,7 +393,7 @@
    "url": "https://events.communitykangaroo.com/event/78547679/20270102103000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "bb76628b6a1e9ef7",
@@ -388,6 +401,7 @@
    "title": "Vacation Week Palooza: Rapunzel (10:30AM, 1PM & 3PM)",
    "summary": "An arts and music event.",
    "category": "arts",
+   "group": "shows",
    "start": "2027-01-02T10:30:00-05:00",
    "end": "2027-01-02T16:30:00-05:00",
    "allDay": false,
@@ -402,7 +416,7 @@
    "url": "https://events.communitykangaroo.com/event/78547684/20270102103000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "7da0f2a399903a8f",
@@ -410,6 +424,7 @@
    "title": "Family Open Crafting",
    "summary": "Hands-on art and crafts.",
    "category": "arts",
+   "group": "crafts",
    "start": "2027-01-02T11:00:00-05:00",
    "end": "2027-01-02T16:00:00-05:00",
    "allDay": false,
@@ -424,7 +439,7 @@
    "url": "https://events.communitykangaroo.com/event/78445411/20270102110000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "4380ef5ff63764d2",
@@ -432,6 +447,7 @@
    "title": "Insider Hot Cocoa Pop-Up at The Street",
    "summary": "A food event.",
    "category": "food",
+   "group": "food",
    "start": "2027-01-02T11:00:00-05:00",
    "end": "2027-01-02T14:00:00-05:00",
    "allDay": false,
@@ -446,7 +462,7 @@
    "url": "https://ournewton.org/event/insider-hot-cocoa-pop-up-at-the-street/",
    "source": "OurNewton",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T20:21:29-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "ed590d159809f268",
@@ -456,6 +472,7 @@
    "title": "Taiwanese Storytime - 台語講古時間",
    "summary": "Stories and songs.",
    "category": "stories",
+   "group": "stories",
    "start": "2027-01-02T11:00:00-05:00",
    "end": "2027-01-02T11:30:00-05:00",
    "allDay": false,
@@ -472,7 +489,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "5efe15038ae4e72d",
@@ -480,6 +497,7 @@
    "title": "Parent and Child Sewing Class (Two Sessions)",
    "summary": "Hands-on art and crafts.",
    "category": "arts",
+   "group": "crafts",
    "start": "2027-01-02T12:00:00-05:00",
    "end": "2027-01-02T15:30:00-05:00",
    "allDay": false,
@@ -494,7 +512,7 @@
    "url": "https://events.communitykangaroo.com/event/78388452/20270102120000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "a9ab766cc0504c8e",
@@ -502,6 +520,7 @@
    "title": "Big Blue Blocks",
    "summary": "Building and open play.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-02T12:00:00-05:00",
    "end": "2027-01-02T17:00:00-05:00",
    "allDay": false,
@@ -516,7 +535,7 @@
    "url": "https://wellesleyfreelibrary.libcal.com/event/17043246",
    "source": "Wellesley Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "26205e846f05c520",
@@ -524,6 +543,7 @@
    "title": "Open-Air Public Skate (12PM & 2:30PM)",
    "summary": "Skating.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-02T12:00:00-05:00",
    "end": "2027-01-02T16:30:00-05:00",
    "allDay": false,
@@ -538,7 +558,7 @@
    "url": "https://events.communitykangaroo.com/event/77358856/20270102120000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "7878c6989ed213b6",
@@ -546,6 +566,7 @@
    "title": "Board Game Club",
    "summary": "Games.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-02T13:00:00-05:00",
    "end": "2027-01-02T16:30:00-05:00",
    "allDay": false,
@@ -560,7 +581,7 @@
    "url": "https://newtonfreelibrary.libcal.com/event/17537175",
    "source": "Newton Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "44cd1c5ab97371ed",
@@ -568,6 +589,7 @@
    "title": "Public Skating",
    "summary": "Skating.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-02T14:00:00-05:00",
    "end": "2027-01-02T15:50:00-05:00",
    "allDay": false,
@@ -582,7 +604,7 @@
    "url": "https://events.communitykangaroo.com/event/77781147/20270102140000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "d0b88b5e7780e9a4",
@@ -593,6 +615,7 @@
    "title": "Chocolate Dipping Spoons",
    "summary": "A food event.",
    "category": "food",
+   "group": "food",
    "start": "2027-01-02T14:30:00-05:00",
    "end": "2027-01-02T15:30:00-05:00",
    "allDay": false,
@@ -613,7 +636,7 @@
     "OurNewton",
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "aa61fe6d9cea4cc3",
@@ -625,6 +648,7 @@
    "title": "Mini Masters: Exploring Famous Artists - Piet Mondrian",
    "summary": "Hands-on art and crafts.",
    "category": "arts",
+   "group": "crafts",
    "start": "2027-01-02T15:30:00-05:00",
    "end": "2027-01-02T16:30:00-05:00",
    "allDay": false,
@@ -645,7 +669,7 @@
     "OurNewton",
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "ad769196104f6bcc",
@@ -653,6 +677,7 @@
    "title": "Boston College Men's Basketball vs North Carolina",
    "summary": "A live game or sports session.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-02T16:00:00-05:00",
    "end": "2027-01-02T18:00:00-05:00",
    "allDay": false,
@@ -667,7 +692,7 @@
    "url": "https://events.bc.edu/event/boston-college-mens-basketball-vs-north-carolina",
    "source": "Boston College Athletics",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "d5d98b9164c3148d",
@@ -675,6 +700,7 @@
    "title": "Night Public Ice Skating",
    "summary": "Skating.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-02T19:00:00-05:00",
    "end": "2027-01-02T20:45:00-05:00",
    "allDay": false,
@@ -691,7 +717,7 @@
    "url": "https://events.communitykangaroo.com/event/78234827/20270102190000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "9f5dfb41e39f5a56",
@@ -699,6 +725,7 @@
    "title": "JCamps and Aquatics Showcase at the JCC",
    "summary": "A chance to look around and try things out.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-03T09:00:00-05:00",
    "end": "2027-01-03T14:00:00-05:00",
    "allDay": false,
@@ -713,7 +740,7 @@
    "url": "https://ournewton.org/event/jcamps-and-aquatics-showcase-at-the-jcc/",
    "source": "OurNewton",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T20:21:29-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "4e135525dcfe71a0",
@@ -723,6 +750,7 @@
    "title": "Free Museum Day",
    "summary": "A museum visit.",
    "category": "festivals",
+   "group": "culture",
    "start": "2027-01-03T10:00:00-05:00",
    "end": "2027-01-03T17:00:00-05:00",
    "allDay": false,
@@ -739,7 +767,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T20:21:29-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "717c0ef4cd6fee20",
@@ -747,6 +775,7 @@
    "title": "Action Wellesley Family Open Gym",
    "summary": "Gym time.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-03T10:00:00-05:00",
    "end": "2027-01-03T12:00:00-05:00",
    "allDay": false,
@@ -761,7 +790,7 @@
    "url": "https://events.communitykangaroo.com/event/78257144/20270103100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "6425a5a4f509f967",
@@ -769,6 +798,7 @@
    "title": "Parent and Child Sewing Class (Multiple times)",
    "summary": "Hands-on art and crafts.",
    "category": "arts",
+   "group": "crafts",
    "start": "2027-01-03T10:00:00-05:00",
    "end": "2027-01-03T17:30:00-05:00",
    "allDay": false,
@@ -783,7 +813,7 @@
    "url": "https://events.communitykangaroo.com/event/77940940/20270103100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "8cd1251d33d083e6",
@@ -793,6 +823,7 @@
    "title": "Magic & Beyond featuring Illusionist David Garrity",
    "summary": "A magic show.",
    "category": "arts",
+   "group": "shows",
    "start": "2027-01-03T10:30:00-05:00",
    "end": "2027-01-03T11:30:00-05:00",
    "allDay": false,
@@ -822,6 +853,7 @@
    "title": "Vacation Week Palooza: Rapunzel (10:30AM, 1PM & 3PM)",
    "summary": "An arts and music event.",
    "category": "arts",
+   "group": "shows",
    "start": "2027-01-03T10:30:00-05:00",
    "end": "2027-01-03T16:30:00-05:00",
    "allDay": false,
@@ -836,7 +868,7 @@
    "url": "https://events.communitykangaroo.com/event/78547684/20270103103000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "8dbe4025dee3c321",
@@ -844,6 +876,7 @@
    "title": "Family Open Crafting",
    "summary": "Hands-on art and crafts.",
    "category": "arts",
+   "group": "crafts",
    "start": "2027-01-03T11:00:00-05:00",
    "end": "2027-01-03T16:00:00-05:00",
    "allDay": false,
@@ -858,7 +891,7 @@
    "url": "https://events.communitykangaroo.com/event/78445411/20270103110000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "58854bd7412f0f10",
@@ -866,6 +899,7 @@
    "title": "Open Air Public Skate (Multiple times)",
    "summary": "Skating.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-03T12:00:00-05:00",
    "end": "2027-01-03T18:45:00-05:00",
    "allDay": false,
@@ -880,7 +914,7 @@
    "url": "https://events.communitykangaroo.com/event/78216796/20270103120000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "6dd146954cb63254",
@@ -890,6 +924,7 @@
    "title": "Big Blue Blocks",
    "summary": "Building and open play.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-03T13:00:00-05:00",
    "end": "2027-01-03T17:00:00-05:00",
    "allDay": false,
@@ -906,7 +941,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "63f31baf536c1ace",
@@ -914,6 +949,7 @@
    "title": "Boston College Women's Basketball vs Florida State",
    "summary": "A live game or sports session.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-03T14:00:00-05:00",
    "end": "2027-01-03T16:00:00-05:00",
    "allDay": false,
@@ -928,7 +964,7 @@
    "url": "https://events.bc.edu/event/boston-college-womens-basketball-vs-florida-state-3632",
    "source": "Boston College Athletics",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "c335e0c1117a4bbd",
@@ -936,6 +972,7 @@
    "title": "Public Skating",
    "summary": "Skating.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-03T14:00:00-05:00",
    "end": "2027-01-03T15:50:00-05:00",
    "allDay": false,
@@ -950,7 +987,7 @@
    "url": "https://events.communitykangaroo.com/event/77781147/20270103140000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "42fc2042d044439f",
@@ -960,6 +997,7 @@
    "title": "Magic: The Gathering Meetup",
    "summary": "Games.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-03T15:00:00-05:00",
    "end": "2027-01-03T16:30:00-05:00",
    "allDay": false,
@@ -979,7 +1017,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "1dc539df97c4091b",
@@ -987,6 +1025,7 @@
    "title": "Public Ice Skating",
    "summary": "Skating.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-03T15:00:00-05:00",
    "end": "2027-01-03T17:45:00-05:00",
    "allDay": false,
@@ -1003,7 +1042,7 @@
    "url": "https://events.communitykangaroo.com/event/78469963/20270103150000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "951dd4249e167894",
@@ -1011,6 +1050,7 @@
    "title": "Puzzle Night",
    "summary": "Games.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-03T16:30:00-05:00",
    "end": "2027-01-03T18:00:00-05:00",
    "allDay": false,
@@ -1025,7 +1065,7 @@
    "url": "https://events.communitykangaroo.com/event/78545191/20270103163000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "7e1cb7dc552bdfc6",
@@ -1035,6 +1075,7 @@
    "title": "Stuffed Animal Sleepover!/Entrega de Peluches!",
    "summary": "A stories and learning event.",
    "category": "stories",
+   "group": "stories",
    "start": "2027-01-08T00:00:00-05:00",
    "end": "2027-01-08T23:59:00-05:00",
    "allDay": true,
@@ -1051,7 +1092,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "367f81650795edb7",
@@ -1059,6 +1100,7 @@
    "title": "Kids Music Class",
    "summary": "Music.",
    "category": "arts",
+   "group": "music",
    "start": "2027-01-08T08:30:00-05:00",
    "end": "2027-01-08T09:00:00-05:00",
    "allDay": false,
@@ -1076,7 +1118,7 @@
    "url": "https://events.communitykangaroo.com/event/74555503/20270108083000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "2deb55cb361c19b8",
@@ -1084,6 +1126,7 @@
    "title": "PJ Library Playgroup",
    "summary": "A stories and learning event.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-08T09:30:00-05:00",
    "end": "2027-01-08T10:30:00-05:00",
    "allDay": false,
@@ -1098,7 +1141,7 @@
    "url": "https://events.communitykangaroo.com/event/78106650/20270108093000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "8ced1a987653a82c",
@@ -1108,6 +1151,7 @@
    "title": "Baby Storytime",
    "summary": "Stories and songs.",
    "category": "stories",
+   "group": "stories",
    "start": "2027-01-08T10:00:00-05:00",
    "end": "2027-01-08T10:30:00-05:00",
    "allDay": false,
@@ -1127,7 +1171,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "26dc1ab7bb361bfd",
@@ -1137,6 +1181,7 @@
    "title": "Creative Dance with Needham Dance Theatre",
    "summary": "Music and dancing.",
    "category": "arts",
+   "group": "music",
    "start": "2027-01-08T10:00:00-05:00",
    "end": "2027-01-08T10:30:00-05:00",
    "allDay": false,
@@ -1156,7 +1201,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "1978c01928790364",
@@ -1164,6 +1209,7 @@
    "title": "Skate, Scoot, and Silly Activities",
    "summary": "Skating.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-08T10:00:00-05:00",
    "end": "2027-01-08T11:30:00-05:00",
    "allDay": false,
@@ -1178,7 +1224,7 @@
    "url": "https://events.communitykangaroo.com/event/77951847/20270108100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "9b5af90d329b69e5",
@@ -1189,6 +1235,7 @@
    "title": "Maker Morning Storytime",
    "summary": "Stories and songs.",
    "category": "stories",
+   "group": "stories",
    "start": "2027-01-08T10:30:00-05:00",
    "end": "2027-01-08T11:15:00-05:00",
    "allDay": false,
@@ -1208,7 +1255,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "6f25e3d80243e14c",
@@ -1216,6 +1263,7 @@
    "title": "Musical Tot Shabbat & Challah Bake",
    "summary": "A food event.",
    "category": "food",
+   "group": "food",
    "start": "2027-01-08T10:30:00-05:00",
    "end": "2027-01-08T11:30:00-05:00",
    "allDay": false,
@@ -1233,7 +1281,7 @@
    "url": "https://events.communitykangaroo.com/event/76467106/20270108103000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "5c7e26034f2e9b10",
@@ -1243,6 +1291,7 @@
    "title": "Japanese Storytime – 日本語おはなし会",
    "summary": "Stories and songs.",
    "category": "stories",
+   "group": "stories",
    "start": "2027-01-08T10:30:00-05:00",
    "end": "2027-01-08T11:00:00-05:00",
    "allDay": false,
@@ -1262,7 +1311,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "abcc882f0605e0c5",
@@ -1272,6 +1321,7 @@
    "title": "Spanish Fun Program",
    "summary": "A stories and learning event.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-08T10:30:00-05:00",
    "end": "2027-01-08T11:15:00-05:00",
    "allDay": false,
@@ -1291,7 +1341,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "52752a98805f54f8",
@@ -1299,6 +1349,7 @@
    "title": "Baby and Me Meetup",
    "summary": "A stories and learning event.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-08T10:45:00-05:00",
    "end": "2027-01-08T11:45:00-05:00",
    "allDay": false,
@@ -1313,7 +1364,7 @@
    "url": "https://events.communitykangaroo.com/event/78127766/20270108104500",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "46c1d044bda8e071",
@@ -1321,6 +1372,7 @@
    "title": "Play Time",
    "summary": "Open play.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-08T11:00:00-05:00",
    "end": "2027-01-08T12:00:00-05:00",
    "allDay": false,
@@ -1335,7 +1387,7 @@
    "url": "https://events.communitykangaroo.com/event/74869892/20270108110000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "a6c2a8ca0f6e0122",
@@ -1343,6 +1395,7 @@
    "title": "Waban Library Storytime",
    "summary": "Stories and songs.",
    "category": "stories",
+   "group": "stories",
    "start": "2027-01-08T11:00:00-05:00",
    "end": "2027-01-08T11:30:00-05:00",
    "allDay": false,
@@ -1360,7 +1413,7 @@
    "url": "https://events.communitykangaroo.com/event/69340690/20270108110000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "89c9f7d35bbd0b21",
@@ -1368,6 +1421,7 @@
    "title": "JLDC PLAYdates",
    "summary": "A stories and learning event.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-08T11:15:00-05:00",
    "end": "2027-01-08T12:00:00-05:00",
    "allDay": false,
@@ -1382,7 +1436,7 @@
    "url": "https://events.communitykangaroo.com/event/78175864/20270108111500",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "11f58d0231f1773a",
@@ -1390,6 +1444,7 @@
    "title": "Action Wellesley Kids Open Gym",
    "summary": "Gym time.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-08T15:30:00-05:00",
    "end": "2027-01-08T17:00:00-05:00",
    "allDay": false,
@@ -1407,7 +1462,7 @@
    "url": "https://events.communitykangaroo.com/event/78257146/20270108153000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "a7ba1486872c30f2",
@@ -1417,6 +1472,7 @@
    "title": "Reel Fun Fridays",
    "summary": "A film screening.",
    "category": "arts",
+   "group": "shows",
    "start": "2027-01-08T15:30:00-05:00",
    "end": "2027-01-08T17:30:00-05:00",
    "allDay": false,
@@ -1436,7 +1492,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "192cc52698e1a02e",
@@ -1447,6 +1503,7 @@
    "title": "Imagination Station: Crafting for kids ages 6-9",
    "summary": "Hands-on art and crafts.",
    "category": "arts",
+   "group": "crafts",
    "start": "2027-01-08T16:00:00-05:00",
    "end": "2027-01-08T16:45:00-05:00",
    "allDay": false,
@@ -1466,7 +1523,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "5d5febf0e625c8c0",
@@ -1474,6 +1531,7 @@
    "title": "Food Friday: Peppermint",
    "summary": "A food event.",
    "category": "food",
+   "group": "food",
    "start": "2027-01-08T16:30:00-05:00",
    "end": "2027-01-08T17:00:00-05:00",
    "allDay": false,
@@ -1491,7 +1549,7 @@
    "url": "https://newtonfreelibrary.libcal.com/event/18322658",
    "source": "Newton Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "0da8a34e1d50d96f",
@@ -1499,6 +1557,7 @@
    "title": "Family Swim",
    "summary": "Swimming.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-08T16:30:00-05:00",
    "end": "2027-01-08T17:30:00-05:00",
    "allDay": false,
@@ -1513,7 +1572,7 @@
    "url": "https://events.communitykangaroo.com/event/78109787/20270108163000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "42761adc2e60d8cf",
@@ -1521,6 +1580,7 @@
    "title": "Glow Up Party",
    "summary": "A community and culture event.",
    "category": "festivals",
+   "group": "culture",
    "start": "2027-01-08T17:00:00-05:00",
    "end": "2027-01-08T18:00:00-05:00",
    "allDay": false,
@@ -1537,7 +1597,7 @@
    "url": "https://events.communitykangaroo.com/event/78544236/20270108170000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "f8f069a621a08674",
@@ -1545,6 +1605,7 @@
    "title": "Boston College Women's Hockey vs Holy Cross - Red Bandanna",
    "summary": "A live game or sports session.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-08T18:00:00-05:00",
    "end": "2027-01-08T21:00:00-05:00",
    "allDay": false,
@@ -1559,7 +1620,7 @@
    "url": "https://events.bc.edu/event/boston-college-womens-hockey-vs-holy-cross-4221",
    "source": "Boston College Athletics",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "454a6ae6a2f03dea",
@@ -1567,6 +1628,7 @@
    "title": "Kids Night Out",
    "summary": "A food event.",
    "category": "food",
+   "group": "food",
    "start": "2027-01-08T18:00:00-05:00",
    "end": "2027-01-08T20:45:00-05:00",
    "allDay": false,
@@ -1581,7 +1643,7 @@
    "url": "https://events.communitykangaroo.com/event/78469883/20270108180000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "f506d6642a148e48",
@@ -1589,6 +1651,7 @@
    "title": "Newton Conservators: Guided Plant Walk in Kennard Park",
    "summary": "A guided walk.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-09T10:00:00-05:00",
    "end": "2027-01-09T11:30:00-05:00",
    "allDay": false,
@@ -1603,7 +1666,7 @@
    "url": "https://www.figcitynews.com/2026/11/newton-conservators-guided-plant-walk-in-kennard-park-jan-9/",
    "source": "Fig City News",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "2c0d615ce4b8a7da",
@@ -1611,6 +1674,7 @@
    "title": "Nordic Knit & Craft Gathering + Materials Swap!",
    "summary": "Hands-on art and crafts.",
    "category": "arts",
+   "group": "crafts",
    "start": "2027-01-09T10:00:00-05:00",
    "end": "2027-01-09T12:00:00-05:00",
    "allDay": false,
@@ -1625,7 +1689,7 @@
    "url": "https://calendar.time.ly/6hdshlaa/event/78544600/20270109100000",
    "source": "Newton Arts Calendar",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "0006fdf4903f6467",
@@ -1635,6 +1699,7 @@
    "title": "Shine A Light Lantern Workshop",
    "summary": "A lantern-making workshop.",
    "category": "festivals",
+   "group": "culture",
    "start": "2027-01-09T10:00:00-05:00",
    "end": "2027-01-09T13:30:00-05:00",
    "allDay": false,
@@ -1651,7 +1716,7 @@
    "alsoListedBy": [
     "Fig City News"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "a0fc8b1119107e6d",
@@ -1659,6 +1724,7 @@
    "title": "Family Fun Day",
    "summary": "Open play.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-09T10:00:00-05:00",
    "end": "2027-01-09T14:00:00-05:00",
    "allDay": false,
@@ -1673,7 +1739,7 @@
    "url": "https://events.communitykangaroo.com/event/77849459/20270109100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "22060700bd053a0c",
@@ -1681,6 +1747,7 @@
    "title": "Parent and Child Sewing Class (Multiple times)",
    "summary": "Hands-on art and crafts.",
    "category": "arts",
+   "group": "crafts",
    "start": "2027-01-09T10:00:00-05:00",
    "end": "2027-01-09T17:30:00-05:00",
    "allDay": false,
@@ -1695,7 +1762,7 @@
    "url": "https://events.communitykangaroo.com/event/77940940/20270109100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "3adca20c45167fe8",
@@ -1705,6 +1772,7 @@
    "title": "Sewing Squad",
    "summary": "Hands-on art and crafts.",
    "category": "arts",
+   "group": "crafts",
    "start": "2027-01-09T10:00:00-05:00",
    "end": "2027-01-09T13:00:00-05:00",
    "allDay": false,
@@ -1724,7 +1792,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "6a62b7f8913a80e3",
@@ -1734,6 +1802,7 @@
    "title": "Storytime Play Group",
    "summary": "Stories and songs.",
    "category": "stories",
+   "group": "stories",
    "start": "2027-01-09T10:00:00-05:00",
    "end": "2027-01-09T10:45:00-05:00",
    "allDay": false,
@@ -1763,6 +1832,7 @@
    "title": "Stuffed Animal Storytime/Cuentos para Peluches",
    "summary": "Stories and songs.",
    "category": "stories",
+   "group": "stories",
    "start": "2027-01-09T10:00:00-05:00",
    "end": "2027-01-09T10:30:00-05:00",
    "allDay": false,
@@ -1779,7 +1849,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "6fd5ce2f29257a70",
@@ -1787,6 +1857,7 @@
    "title": "Family Game Day",
    "summary": "Games.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-09T10:15:00-05:00",
    "end": "2027-01-09T11:45:00-05:00",
    "allDay": false,
@@ -1801,7 +1872,7 @@
    "url": "https://events.communitykangaroo.com/event/78497187/20270109101500",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "6318f99538d96fa2",
@@ -1812,6 +1883,7 @@
    "title": "Story Starters Welcome & Wonder: Where curiosity and kindness begin",
    "summary": "A stories and learning event.",
    "category": "stories",
+   "group": "stories",
    "start": "2027-01-09T10:30:00-05:00",
    "end": "2027-01-09T11:00:00-05:00",
    "allDay": false,
@@ -1831,7 +1903,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "6f9c652de904e493",
@@ -1841,6 +1913,7 @@
    "title": "Frozen",
    "summary": "An arts and music event.",
    "category": "arts",
+   "group": "shows",
    "start": "2027-01-09T10:30:00-05:00",
    "end": "2027-01-09T12:12:00-05:00",
    "allDay": false,
@@ -1870,6 +1943,7 @@
    "title": "Mandarin Storytime – 普通话的故事时间",
    "summary": "Stories and songs.",
    "category": "stories",
+   "group": "stories",
    "start": "2027-01-09T10:30:00-05:00",
    "end": "2027-01-09T11:00:00-05:00",
    "allDay": false,
@@ -1887,7 +1961,7 @@
    "url": "https://brooklinelibrary.libcal.com/event/18335893",
    "source": "Public Library of Brookline",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "86a453105734ec20",
@@ -1895,6 +1969,7 @@
    "title": "Bilingual Storytime",
    "summary": "Stories and songs.",
    "category": "stories",
+   "group": "stories",
    "start": "2027-01-09T11:00:00-05:00",
    "end": "2027-01-09T12:00:00-05:00",
    "allDay": false,
@@ -1922,6 +1997,7 @@
    "title": "Native Seed Sowing Workshop",
    "summary": "A workshop.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-09T11:00:00-05:00",
    "end": "2027-01-09T12:30:00-05:00",
    "allDay": false,
@@ -1938,7 +2014,7 @@
    "alsoListedBy": [
     "Fig City News"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "977f9f2567999236",
@@ -1948,6 +2024,7 @@
    "title": "Illustrator's Workshop",
    "summary": "Hands-on art and crafts.",
    "category": "arts",
+   "group": "crafts",
    "start": "2027-01-09T11:00:00-05:00",
    "end": "2027-01-09T12:00:00-05:00",
    "allDay": false,
@@ -1967,7 +2044,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "3a2b6a9b5e73336f",
@@ -1978,6 +2055,7 @@
    "title": "Winter Jamboree at All Newton Music School",
    "summary": "Live music.",
    "category": "arts",
+   "group": "music",
    "start": "2027-01-09T11:30:00-05:00",
    "end": "2027-01-09T13:30:00-05:00",
    "allDay": false,
@@ -1995,7 +2073,7 @@
     "Fig City News",
     "Newton Beacon"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "f1a0f144cbaa3e64",
@@ -2003,6 +2081,7 @@
    "title": "Open-Air Public Skate (12PM & 2:30PM)",
    "summary": "Skating.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-09T12:00:00-05:00",
    "end": "2027-01-09T16:30:00-05:00",
    "allDay": false,
@@ -2017,7 +2096,7 @@
    "url": "https://events.communitykangaroo.com/event/77358856/20270109120000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "04645355ea6f5f7c",
@@ -2025,6 +2104,7 @@
    "title": "Book Ladies Book Swap",
    "summary": "A book swap.",
    "category": "stories",
+   "group": "stories",
    "start": "2027-01-09T12:30:00-05:00",
    "end": "2027-01-09T15:00:00-05:00",
    "allDay": false,
@@ -2039,7 +2119,7 @@
    "url": "https://www.figcitynews.com/2026/11/the-book-ladies-book-swap-monthly-at-west-newton-cinema-next-on-jan-9/",
    "source": "Fig City News",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "c15cc4a0078dab11",
@@ -2047,6 +2127,7 @@
    "title": "Studio Saturday",
    "summary": "Hands-on art and crafts.",
    "category": "arts",
+   "group": "crafts",
    "start": "2027-01-09T13:00:00-05:00",
    "end": "2027-01-09T15:00:00-05:00",
    "allDay": false,
@@ -2061,7 +2142,7 @@
    "url": "https://figcitynews.com/2024/12/waban-library-center-family-game-day-and-studio-saturday-feb-8/",
    "source": "Fig City News",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "21dc332035b30483",
@@ -2071,6 +2152,7 @@
    "title": "Artist's Workshop",
    "summary": "Hands-on art and crafts.",
    "category": "arts",
+   "group": "crafts",
    "start": "2027-01-09T13:00:00-05:00",
    "end": "2027-01-09T14:30:00-05:00",
    "allDay": false,
@@ -2090,7 +2172,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "34511a1e1878ca79",
@@ -2098,6 +2180,7 @@
    "title": "Pinocchio: The Musical (1 & 4 PM)",
    "summary": "An arts and music event.",
    "category": "arts",
+   "group": "shows",
    "start": "2027-01-09T13:00:00-05:00",
    "end": "2027-01-09T17:00:00-05:00",
    "allDay": false,
@@ -2112,7 +2195,7 @@
    "url": "https://events.communitykangaroo.com/event/78495714/20270109130000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "ab2309f8232d9943",
@@ -2122,6 +2205,7 @@
    "title": "Native Seed Sowing Workshop",
    "summary": "A workshop.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-09T13:30:00-05:00",
    "end": "2027-01-09T15:00:00-05:00",
    "allDay": false,
@@ -2138,7 +2222,7 @@
    "alsoListedBy": [
     "Fig City News"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "a6f120420ae5c766",
@@ -2146,6 +2230,7 @@
    "title": "Dungeons and Dragons for Tweens/Teens Group 2 at Brookline Village",
    "summary": "A stories and learning event.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-09T13:30:00-05:00",
    "end": "2027-01-09T16:30:00-05:00",
    "allDay": false,
@@ -2163,7 +2248,7 @@
    "url": "https://events.communitykangaroo.com/event/78523660/20270109133000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "6d9c25b98ba236b7",
@@ -2171,6 +2256,7 @@
    "title": "Crepe Paper Flowers",
    "summary": "Hands-on art and crafts.",
    "category": "arts",
+   "group": "crafts",
    "start": "2027-01-09T14:00:00-05:00",
    "end": "2027-01-09T16:30:00-05:00",
    "allDay": false,
@@ -2185,7 +2271,7 @@
    "url": "https://wellesleyfreelibrary.libcal.com/event/17043820",
    "source": "Wellesley Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "a9b9cd02b7d1766a",
@@ -2193,6 +2279,7 @@
    "title": "Public Skating",
    "summary": "Skating.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-09T14:00:00-05:00",
    "end": "2027-01-09T15:50:00-05:00",
    "allDay": false,
@@ -2207,7 +2294,7 @@
    "url": "https://events.communitykangaroo.com/event/77781147/20270109140000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "585ea31c6775b9e7",
@@ -2215,6 +2302,7 @@
    "title": "Metropolis (1927) - Extended Centenary Edition",
    "summary": "A film screening.",
    "category": "arts",
+   "group": "shows",
    "start": "2027-01-09T18:30:00-05:00",
    "end": "2027-01-09T21:00:00-05:00",
    "allDay": false,
@@ -2229,7 +2317,7 @@
    "url": "https://www.westnewtoncinema.com/movie/metropolis-1927-extended-centenary-edition",
    "source": "Fig City News",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "e13cbe59e2e821dd",
@@ -2240,6 +2328,7 @@
    "title": "A Scottish Ceilidh with Summer McCall",
    "summary": "Music and dancing.",
    "category": "arts",
+   "group": "music",
    "start": "2027-01-09T19:00:00-05:00",
    "end": "2027-01-09T20:30:00-05:00",
    "allDay": false,
@@ -2260,7 +2349,7 @@
     "Fig City News",
     "Newton Beacon"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "f502c3b42c15cfe5",
@@ -2268,6 +2357,7 @@
    "title": "Night Public Ice Skating",
    "summary": "Skating.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-09T19:00:00-05:00",
    "end": "2027-01-09T20:45:00-05:00",
    "allDay": false,
@@ -2284,7 +2374,7 @@
    "url": "https://events.communitykangaroo.com/event/78234827/20270109190000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "507d55d3bc0b8cbd",
@@ -2292,6 +2382,7 @@
    "title": "Play Time",
    "summary": "Open play.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-10T08:30:00-05:00",
    "end": "2027-01-10T09:30:00-05:00",
    "allDay": false,
@@ -2306,7 +2397,7 @@
    "url": "https://events.communitykangaroo.com/event/77555511/20270110083000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "2a5102cc4e190764",
@@ -2314,6 +2405,7 @@
    "title": "Family Open Crafting",
    "summary": "Hands-on art and crafts.",
    "category": "arts",
+   "group": "crafts",
    "start": "2027-01-10T10:00:00-05:00",
    "end": "2027-01-10T17:00:00-05:00",
    "allDay": false,
@@ -2328,7 +2420,7 @@
    "url": "https://events.communitykangaroo.com/event/78544355/20270110100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "6cbb86846d7f9ddf",
@@ -2336,6 +2428,7 @@
    "title": "Action Wellesley Family Open Gym",
    "summary": "Gym time.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-10T10:00:00-05:00",
    "end": "2027-01-10T12:00:00-05:00",
    "allDay": false,
@@ -2350,7 +2443,7 @@
    "url": "https://events.communitykangaroo.com/event/78257144/20270110100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "bfe56561c651dd11",
@@ -2358,6 +2451,7 @@
    "title": "Knucklebones and Open Play",
    "summary": "Open play.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-10T10:00:00-05:00",
    "end": "2027-01-10T12:00:00-05:00",
    "allDay": false,
@@ -2375,7 +2469,7 @@
    "url": "https://events.communitykangaroo.com/event/78547689/20270110100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "8209e266a95454dd",
@@ -2383,6 +2477,7 @@
    "title": "Parent and Child Sewing Class (Multiple times)",
    "summary": "Hands-on art and crafts.",
    "category": "arts",
+   "group": "crafts",
    "start": "2027-01-10T10:00:00-05:00",
    "end": "2027-01-10T17:30:00-05:00",
    "allDay": false,
@@ -2397,7 +2492,7 @@
    "url": "https://events.communitykangaroo.com/event/77940940/20270110100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "367353d3dcff4deb",
@@ -2407,6 +2502,7 @@
    "title": "Sunday Storytime with Erin Larivee",
    "summary": "Stories and songs.",
    "category": "stories",
+   "group": "stories",
    "start": "2027-01-10T11:00:00-05:00",
    "end": "2027-01-10T12:00:00-05:00",
    "allDay": false,
@@ -2423,7 +2519,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "cf01bf1c40c63436",
@@ -2431,6 +2527,7 @@
    "title": "Open Air Public Skate (Multiple times)",
    "summary": "Skating.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-10T12:00:00-05:00",
    "end": "2027-01-10T18:45:00-05:00",
    "allDay": false,
@@ -2445,7 +2542,7 @@
    "url": "https://events.communitykangaroo.com/event/78216796/20270110120000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "0400087e739eec44",
@@ -2455,6 +2552,7 @@
    "title": "Behind the Screen: Artificial",
    "summary": "See the original listing for what to expect.",
    "category": "arts",
+   "group": "shows",
    "start": "2027-01-10T13:00:00-05:00",
    "end": "2027-01-10T16:00:00-05:00",
    "allDay": false,
@@ -2471,7 +2569,7 @@
    "alsoListedBy": [
     "Fig City News"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "c10d2b8806ed7cce",
@@ -2481,6 +2579,7 @@
    "title": "Shine A Light Lantern Workshop",
    "summary": "A lantern-making workshop.",
    "category": "festivals",
+   "group": "culture",
    "start": "2027-01-10T13:00:00-05:00",
    "end": "2027-01-10T15:30:00-05:00",
    "allDay": false,
@@ -2497,7 +2596,7 @@
    "alsoListedBy": [
     "Fig City News"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "60bb4d1fab19b3e1",
@@ -2507,6 +2606,7 @@
    "title": "Big Blue Blocks",
    "summary": "Building and open play.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-10T13:00:00-05:00",
    "end": "2027-01-10T17:00:00-05:00",
    "allDay": false,
@@ -2523,14 +2623,15 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "ab03a05197d782dd",
    "aliases": [],
    "title": "Guys and Dolls Jr.",
-   "summary": "See the original listing for what to expect.",
-   "category": null,
+   "summary": "An arts and music event.",
+   "category": "arts",
+   "group": "shows",
    "start": "2027-01-10T13:00:00-05:00",
    "end": "2027-01-10T14:30:00-05:00",
    "allDay": false,
@@ -2545,7 +2646,7 @@
    "url": "https://events.communitykangaroo.com/event/78540301/20270110130000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "e4e0294d7f6b8692",
@@ -2553,6 +2654,7 @@
    "title": "Pinocchio: The Musical (1 & 4 PM)",
    "summary": "An arts and music event.",
    "category": "arts",
+   "group": "shows",
    "start": "2027-01-10T13:00:00-05:00",
    "end": "2027-01-10T17:00:00-05:00",
    "allDay": false,
@@ -2567,7 +2669,7 @@
    "url": "https://events.communitykangaroo.com/event/78495714/20270110130000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "c1787b12a5d1dd3d",
@@ -2577,6 +2679,7 @@
    "title": "Fiber Craft Club : K - 3rd",
    "summary": "Hands-on art and crafts.",
    "category": "arts",
+   "group": "crafts",
    "start": "2027-01-10T13:30:00-05:00",
    "end": "2027-01-10T14:30:00-05:00",
    "allDay": false,
@@ -2596,7 +2699,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "063df314c9f5bc7c",
@@ -2607,6 +2710,7 @@
    "title": "Traditional and Updated Irish Music from Matt & Shannon Heaton",
    "summary": "Music.",
    "category": "arts",
+   "group": "music",
    "start": "2027-01-10T14:00:00-05:00",
    "end": "2027-01-10T15:00:00-05:00",
    "allDay": false,
@@ -2627,7 +2731,7 @@
     "Newton Arts Calendar",
     "Fig City News"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "84d892c36120098a",
@@ -2637,6 +2741,7 @@
    "title": "Family Dance Workshop/Taller de baile familiar",
    "summary": "Music and dancing.",
    "category": "arts",
+   "group": "music",
    "start": "2027-01-10T14:00:00-05:00",
    "end": "2027-01-10T15:00:00-05:00",
    "allDay": false,
@@ -2656,7 +2761,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "49891219e1fd83be",
@@ -2664,6 +2769,7 @@
    "title": "Public Skating",
    "summary": "Skating.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-10T14:00:00-05:00",
    "end": "2027-01-10T15:50:00-05:00",
    "allDay": false,
@@ -2678,7 +2784,7 @@
    "url": "https://events.communitykangaroo.com/event/77781147/20270110140000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "e119dca96b8aa976",
@@ -2686,6 +2792,7 @@
    "title": "Family Swim",
    "summary": "Swimming.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-10T14:30:00-05:00",
    "end": "2027-01-10T15:30:00-05:00",
    "allDay": false,
@@ -2700,7 +2807,7 @@
    "url": "https://events.communitykangaroo.com/event/69355653/20270110143000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "c678d31708b2802a",
@@ -2708,6 +2815,7 @@
    "title": "Public Ice Skating",
    "summary": "Skating.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-10T15:00:00-05:00",
    "end": "2027-01-10T17:45:00-05:00",
    "allDay": false,
@@ -2724,7 +2832,7 @@
    "url": "https://events.communitykangaroo.com/event/78469963/20270110150000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "a6629610d3847a1e",
@@ -2732,6 +2840,7 @@
    "title": "Fiber Craft Club : 4th - 8th",
    "summary": "Hands-on art and crafts.",
    "category": "arts",
+   "group": "crafts",
    "start": "2027-01-10T15:15:00-05:00",
    "end": "2027-01-10T16:15:00-05:00",
    "allDay": false,
@@ -2749,7 +2858,7 @@
    "url": "https://wellesleyfreelibrary.libcal.com/event/13600050",
    "source": "Wellesley Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "2da7ff4b74eede5d",
@@ -2757,6 +2866,7 @@
    "title": "Musical Journeys Academy: Winter Voices Concert",
    "summary": "Live music.",
    "category": "arts",
+   "group": "music",
    "start": "2027-01-10T18:00:00-05:00",
    "end": "2027-01-10T19:00:00-05:00",
    "allDay": false,
@@ -2771,7 +2881,7 @@
    "url": "https://www.figcitynews.com/2026/11/musical-journeys-academy-winter-voices-concert-jan-10/",
    "source": "Fig City News",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "1df21a4adce0d241",
@@ -2781,6 +2891,7 @@
    "title": "Sinfonia Assisi: Benefit Concert",
    "summary": "Live music.",
    "category": "arts",
+   "group": "music",
    "start": "2027-01-10T19:00:00-05:00",
    "end": "2027-01-10T21:00:00-05:00",
    "allDay": false,
@@ -2797,7 +2908,7 @@
    "alsoListedBy": [
     "Newton Beacon"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "5bb3c96ea6da7699",
@@ -2805,6 +2916,7 @@
    "title": "Kids Music Class",
    "summary": "Music.",
    "category": "arts",
+   "group": "music",
    "start": "2027-01-15T08:30:00-05:00",
    "end": "2027-01-15T09:00:00-05:00",
    "allDay": false,
@@ -2822,7 +2934,7 @@
    "url": "https://events.communitykangaroo.com/event/74555503/20270115083000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "def49e1012893895",
@@ -2830,6 +2942,7 @@
    "title": "PJ Library Playgroup",
    "summary": "A stories and learning event.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-15T09:30:00-05:00",
    "end": "2027-01-15T10:30:00-05:00",
    "allDay": false,
@@ -2844,7 +2957,7 @@
    "url": "https://events.communitykangaroo.com/event/78106650/20270115093000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "82a38047edcf59bb",
@@ -2854,6 +2967,7 @@
    "title": "Baby Storytime",
    "summary": "Stories and songs.",
    "category": "stories",
+   "group": "stories",
    "start": "2027-01-15T10:00:00-05:00",
    "end": "2027-01-15T10:30:00-05:00",
    "allDay": false,
@@ -2873,7 +2987,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "97b82db4fd156389",
@@ -2883,6 +2997,7 @@
    "title": "Music at the Blissful",
    "summary": "Music.",
    "category": "arts",
+   "group": "music",
    "start": "2027-01-15T10:00:00-05:00",
    "end": "2027-01-15T10:45:00-05:00",
    "allDay": false,
@@ -2902,7 +3017,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "68ae0dd89dfda84a",
@@ -2910,6 +3025,7 @@
    "title": "Skate, Scoot, and Silly Activities",
    "summary": "Skating.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-15T10:00:00-05:00",
    "end": "2027-01-15T11:30:00-05:00",
    "allDay": false,
@@ -2924,7 +3040,7 @@
    "url": "https://events.communitykangaroo.com/event/77951847/20270115100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "371f74a716b78d68",
@@ -2932,6 +3048,7 @@
    "title": "Musical Tot Shabbat & Challah Bake",
    "summary": "A food event.",
    "category": "food",
+   "group": "food",
    "start": "2027-01-15T10:30:00-05:00",
    "end": "2027-01-15T11:30:00-05:00",
    "allDay": false,
@@ -2949,7 +3066,7 @@
    "url": "https://events.communitykangaroo.com/event/76467106/20270115103000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "7b882c83642ca3a5",
@@ -2959,6 +3076,7 @@
    "title": "Sensory Playdate: Sensory-friendly play for kids ages 3-5",
    "summary": "Open play.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-15T10:30:00-05:00",
    "end": "2027-01-15T11:30:00-05:00",
    "allDay": false,
@@ -2976,7 +3094,7 @@
    "url": "https://newtonfreelibrary.libcal.com/event/18315942",
    "source": "Newton Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "f917c256302c8984",
@@ -2986,6 +3104,7 @@
    "title": "French Storytime – L'heure du Conte en Français",
    "summary": "Stories and songs.",
    "category": "stories",
+   "group": "stories",
    "start": "2027-01-15T10:30:00-05:00",
    "end": "2027-01-15T11:00:00-05:00",
    "allDay": false,
@@ -3005,7 +3124,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "8d8ff30d2c57fc90",
@@ -3015,6 +3134,7 @@
    "title": "Japanese Storytime – 日本語おはなし会",
    "summary": "Stories and songs.",
    "category": "stories",
+   "group": "stories",
    "start": "2027-01-15T10:30:00-05:00",
    "end": "2027-01-15T11:00:00-05:00",
    "allDay": false,
@@ -3034,7 +3154,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "3edf6b9f15e940b3",
@@ -3042,6 +3162,7 @@
    "title": "Baby and Me Meetup",
    "summary": "A stories and learning event.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-15T10:45:00-05:00",
    "end": "2027-01-15T11:45:00-05:00",
    "allDay": false,
@@ -3056,7 +3177,7 @@
    "url": "https://events.communitykangaroo.com/event/78127766/20270115104500",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "652bd5d7029e8112",
@@ -3064,6 +3185,7 @@
    "title": "Play Time",
    "summary": "Open play.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-15T11:00:00-05:00",
    "end": "2027-01-15T12:00:00-05:00",
    "allDay": false,
@@ -3078,7 +3200,7 @@
    "url": "https://events.communitykangaroo.com/event/74869892/20270115110000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "129d44abbddaefdc",
@@ -3086,6 +3208,7 @@
    "title": "Waban Library Storytime",
    "summary": "Stories and songs.",
    "category": "stories",
+   "group": "stories",
    "start": "2027-01-15T11:00:00-05:00",
    "end": "2027-01-15T11:30:00-05:00",
    "allDay": false,
@@ -3103,7 +3226,7 @@
    "url": "https://events.communitykangaroo.com/event/69340690/20270115110000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "ec84e8e60998ebd3",
@@ -3111,6 +3234,7 @@
    "title": "JLDC PLAYdates",
    "summary": "A stories and learning event.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-15T11:15:00-05:00",
    "end": "2027-01-15T12:00:00-05:00",
    "allDay": false,
@@ -3125,7 +3249,7 @@
    "url": "https://events.communitykangaroo.com/event/78175864/20270115111500",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "a16d00a26dc316b3",
@@ -3133,6 +3257,7 @@
    "title": "Imagination Playtime",
    "summary": "A stories and learning event.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-15T15:00:00-05:00",
    "end": "2027-01-15T17:00:00-05:00",
    "allDay": false,
@@ -3150,7 +3275,7 @@
    "url": "https://wellesleyfreelibrary.libcal.com/event/16929602",
    "source": "Wellesley Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "0e5ecd87ee5cee63",
@@ -3160,6 +3285,7 @@
    "title": "Spanish Fun Time",
    "summary": "A stories and learning event.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-15T15:30:00-05:00",
    "end": "2027-01-15T16:15:00-05:00",
    "allDay": false,
@@ -3177,7 +3303,7 @@
    "url": "https://newtonfreelibrary.libcal.com/event/18316011",
    "source": "Newton Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "f93b4a826b9994ce",
@@ -3185,6 +3311,7 @@
    "title": "Action Wellesley Kids Open Gym",
    "summary": "Gym time.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-15T15:30:00-05:00",
    "end": "2027-01-15T17:00:00-05:00",
    "allDay": false,
@@ -3202,7 +3329,7 @@
    "url": "https://events.communitykangaroo.com/event/78257146/20270115153000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "ea7adf0bd2c93b09",
@@ -3210,6 +3337,7 @@
    "title": "Family Swim",
    "summary": "Swimming.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-15T16:30:00-05:00",
    "end": "2027-01-15T17:30:00-05:00",
    "allDay": false,
@@ -3224,7 +3352,7 @@
    "url": "https://events.communitykangaroo.com/event/78109787/20270115163000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "2e1b8e814e52c5ed",
@@ -3232,6 +3360,7 @@
    "title": "Ark Adventures",
    "summary": "A food event.",
    "category": "food",
+   "group": "food",
    "start": "2027-01-15T17:30:00-05:00",
    "end": "2027-01-15T19:30:00-05:00",
    "allDay": false,
@@ -3249,7 +3378,7 @@
    "url": "https://events.communitykangaroo.com/event/78547690/20270115173000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "846eb498172abfc8",
@@ -3259,6 +3388,7 @@
    "title": "National Theatre Live: Hay Fever",
    "summary": "An arts and music event.",
    "category": "arts",
+   "group": "shows",
    "start": "2027-01-15T18:30:00-05:00",
    "end": "2027-01-15T21:30:00-05:00",
    "allDay": false,
@@ -3275,7 +3405,7 @@
    "alsoListedBy": [
     "Fig City News"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "0c90d29f7950efa1",
@@ -3283,6 +3413,7 @@
    "title": "Boston College Men's Hockey vs Providence",
    "summary": "A live game or sports session.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-15T19:00:00-05:00",
    "end": "2027-01-15T22:00:00-05:00",
    "allDay": false,
@@ -3297,7 +3428,7 @@
    "url": "https://events.bc.edu/event/boston-college-mens-hockey-at-providence-761",
    "source": "Boston College Athletics",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "a2e2fb0da9c5f19f",
@@ -3305,6 +3436,7 @@
    "title": "Newton Theatre Company: Amadeus",
    "summary": "An arts and music event.",
    "category": "arts",
+   "group": "shows",
    "start": "2027-01-15T20:00:00-05:00",
    "end": "2027-01-15T22:00:00-05:00",
    "allDay": false,
@@ -3319,7 +3451,7 @@
    "url": "https://www.figcitynews.com/2026/11/newton-theatre-company-amadeus-jan-15-16-22-23-29-30/",
    "source": "Fig City News",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "494f679fc1f84d51",
@@ -3327,6 +3459,7 @@
    "title": "Winter Reading Begins",
    "summary": "A stories and learning event.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-16T00:00:00-05:00",
    "end": "2027-01-17T00:00:00-05:00",
    "allDay": true,
@@ -3344,7 +3477,7 @@
    "url": "https://wellesleyfreelibrary.libcal.com/event/16973737",
    "source": "Wellesley Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "41eef838eacdf0ac",
@@ -3352,6 +3485,7 @@
    "title": "Big Blue Blocks",
    "summary": "Building and open play.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-16T09:00:00-05:00",
    "end": "2027-01-16T17:00:00-05:00",
    "allDay": false,
@@ -3366,7 +3500,7 @@
    "url": "https://wellesleyfreelibrary.libcal.com/event/17043248",
    "source": "Wellesley Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "238cfd19eebf7125",
@@ -3376,6 +3510,7 @@
    "title": "Irish Dance Performance with the O'Shea Chaplin Academy of Irish Dance",
    "summary": "Music and dancing.",
    "category": "arts",
+   "group": "music",
    "start": "2027-01-16T10:00:00-05:00",
    "end": "2027-01-16T10:30:00-05:00",
    "allDay": false,
@@ -3393,7 +3528,7 @@
    "url": "https://newtonfreelibrary.libcal.com/event/18316056",
    "source": "Newton Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "7fcdea18c1b29ef0",
@@ -3403,6 +3538,7 @@
    "title": "Puzzle Swap",
    "summary": "Games.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-16T10:00:00-05:00",
    "end": "2027-01-16T11:30:00-05:00",
    "allDay": false,
@@ -3419,7 +3555,7 @@
    "alsoListedBy": [
     "Fig City News"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "ee4ef4d65fca1d36",
@@ -3427,6 +3563,7 @@
    "title": "Blader's Club",
    "summary": "See the original listing for what to expect.",
    "category": null,
+   "group": null,
    "start": "2027-01-16T10:00:00-05:00",
    "end": "2027-01-16T11:00:00-05:00",
    "allDay": false,
@@ -3441,7 +3578,7 @@
    "url": "https://wellesleyfreelibrary.libcal.com/event/18306146",
    "source": "Wellesley Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "0079fa51e691e46f",
@@ -3451,6 +3588,7 @@
    "title": "Family Craft",
    "summary": "Hands-on art and crafts.",
    "category": "arts",
+   "group": "crafts",
    "start": "2027-01-16T10:00:00-05:00",
    "end": "2027-01-16T12:00:00-05:00",
    "allDay": false,
@@ -3470,7 +3608,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "ceaef267b805c7fc",
@@ -3480,6 +3618,7 @@
    "title": "Storytime Play Group",
    "summary": "Stories and songs.",
    "category": "stories",
+   "group": "stories",
    "start": "2027-01-16T10:00:00-05:00",
    "end": "2027-01-16T10:45:00-05:00",
    "allDay": false,
@@ -3511,6 +3650,7 @@
    "title": "Belmont World Film Family Festival Day 1 - \"CATURDAY:\" Films About Cats",
    "summary": "A film screening.",
    "category": "festivals",
+   "group": "culture",
    "start": "2027-01-16T10:30:00-05:00",
    "end": "2027-01-16T17:00:00-05:00",
    "allDay": false,
@@ -3532,7 +3672,7 @@
     "Newton Beacon",
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "5491dc62911a7d53",
@@ -3540,6 +3680,7 @@
    "title": "Dungeons & Dragons for Tweens/Teens at Brookline Village",
    "summary": "A stories and learning event.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-16T10:30:00-05:00",
    "end": "2027-01-16T14:00:00-05:00",
    "allDay": false,
@@ -3557,7 +3698,7 @@
    "url": "https://events.communitykangaroo.com/event/77856405/20270116103000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "bac1a208c88e5bd0",
@@ -3567,6 +3708,7 @@
    "title": "Russian Reading Circle",
    "summary": "A stories and learning event.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-16T10:30:00-05:00",
    "end": "2027-01-16T11:00:00-05:00",
    "allDay": false,
@@ -3586,7 +3728,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "6e243115ad748d35",
@@ -3594,6 +3736,7 @@
    "title": "Toe Jam Puppet Band",
    "summary": "A puppet show.",
    "category": "arts",
+   "group": "shows",
    "start": "2027-01-16T10:30:00-05:00",
    "end": "2027-01-16T11:15:00-05:00",
    "allDay": false,
@@ -3611,7 +3754,7 @@
    "url": "https://wellesleyfreelibrary.libcal.com/event/16313864",
    "source": "Wellesley Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "88dc4ff85e1c29ac",
@@ -3619,6 +3762,7 @@
    "title": "Open-Air Public Skate (12PM & 2:30PM)",
    "summary": "Skating.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-16T12:00:00-05:00",
    "end": "2027-01-16T16:30:00-05:00",
    "allDay": false,
@@ -3633,7 +3777,7 @@
    "url": "https://events.communitykangaroo.com/event/77358856/20270116120000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "7d745691f6a19767",
@@ -3641,6 +3785,7 @@
    "title": "Newton Theatre Company: Amadeus",
    "summary": "An arts and music event.",
    "category": "arts",
+   "group": "shows",
    "start": "2027-01-16T14:00:00-05:00",
    "end": "2027-01-16T16:00:00-05:00",
    "allDay": false,
@@ -3655,7 +3800,7 @@
    "url": "https://www.figcitynews.com/2026/11/newton-theatre-company-amadeus-jan-15-16-22-23-29-30/",
    "source": "Fig City News",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "ad4820e78a9bcb8c",
@@ -3663,6 +3808,7 @@
    "title": "Public Skating",
    "summary": "Skating.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-16T14:00:00-05:00",
    "end": "2027-01-16T15:50:00-05:00",
    "allDay": false,
@@ -3677,7 +3823,7 @@
    "url": "https://events.communitykangaroo.com/event/77781147/20270116140000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "cb45b4bbc3a3e2f9",
@@ -3685,6 +3831,7 @@
    "title": "Sing & Play with Newton Folk Music",
    "summary": "Music.",
    "category": "arts",
+   "group": "music",
    "start": "2027-01-16T14:30:00-05:00",
    "end": "2027-01-16T16:30:00-05:00",
    "allDay": false,
@@ -3702,7 +3849,7 @@
    "url": "https://newtonfreelibrary.libcal.com/event/17613602",
    "source": "Newton Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "4f8ab7538886ffd0",
@@ -3710,6 +3857,7 @@
    "title": "Boston College Men's Basketball vs Duke",
    "summary": "A live game or sports session.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-16T19:00:00-05:00",
    "end": "2027-01-16T21:00:00-05:00",
    "allDay": false,
@@ -3724,7 +3872,7 @@
    "url": "https://events.bc.edu/event/boston-college-mens-basketball-vs-duke-2797",
    "source": "Boston College Athletics",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "01bce8397bf6b8de",
@@ -3732,6 +3880,7 @@
    "title": "Night Public Ice Skating",
    "summary": "Skating.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-16T19:00:00-05:00",
    "end": "2027-01-16T20:45:00-05:00",
    "allDay": false,
@@ -3748,7 +3897,7 @@
    "url": "https://events.communitykangaroo.com/event/78234827/20270116190000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "8e273af492d71f17",
@@ -3756,6 +3905,7 @@
    "title": "Newton Theatre Company: Amadeus",
    "summary": "An arts and music event.",
    "category": "arts",
+   "group": "shows",
    "start": "2027-01-16T20:00:00-05:00",
    "end": "2027-01-16T22:00:00-05:00",
    "allDay": false,
@@ -3770,7 +3920,7 @@
    "url": "https://www.figcitynews.com/2026/11/newton-theatre-company-amadeus-jan-15-16-22-23-29-30/",
    "source": "Fig City News",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "1f053a14870fe13d",
@@ -3778,6 +3928,7 @@
    "title": "Play Time",
    "summary": "Open play.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-17T08:30:00-05:00",
    "end": "2027-01-17T09:30:00-05:00",
    "allDay": false,
@@ -3792,7 +3943,7 @@
    "url": "https://events.communitykangaroo.com/event/77555511/20270117083000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "c6f1a7b7d06dbc47",
@@ -3800,6 +3951,7 @@
    "title": "Family Open Crafting",
    "summary": "Hands-on art and crafts.",
    "category": "arts",
+   "group": "crafts",
    "start": "2027-01-17T10:00:00-05:00",
    "end": "2027-01-17T17:00:00-05:00",
    "allDay": false,
@@ -3814,7 +3966,7 @@
    "url": "https://events.communitykangaroo.com/event/78544355/20270117100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "64abb7f16fca8c9f",
@@ -3822,6 +3974,7 @@
    "title": "Action Wellesley Family Open Gym",
    "summary": "Gym time.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-17T10:00:00-05:00",
    "end": "2027-01-17T12:00:00-05:00",
    "allDay": false,
@@ -3836,7 +3989,7 @@
    "url": "https://events.communitykangaroo.com/event/78257144/20270117100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "813b1a8f62494a06",
@@ -3846,6 +3999,7 @@
    "title": "Belmont World Film Family Festival Day 2 - FRENCH BRED: French Films",
    "summary": "A film screening.",
    "category": "festivals",
+   "group": "culture",
    "start": "2027-01-17T10:30:00-05:00",
    "end": "2027-01-17T17:00:00-05:00",
    "allDay": false,
@@ -3865,7 +4019,7 @@
    "alsoListedBy": [
     "Fig City News"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "12f4ca051a48d78c",
@@ -3875,6 +4029,7 @@
    "title": "Cool Runnings",
    "summary": "An arts and music event.",
    "category": "arts",
+   "group": "shows",
    "start": "2027-01-17T10:30:00-05:00",
    "end": "2027-01-17T12:08:00-05:00",
    "allDay": false,
@@ -3904,6 +4059,7 @@
    "title": "Family Practice at Shambhala Meditation",
    "summary": "See the original listing for what to expect.",
    "category": null,
+   "group": null,
    "start": "2027-01-17T10:30:00-05:00",
    "end": "2027-01-17T12:00:00-05:00",
    "allDay": false,
@@ -3918,7 +4074,7 @@
    "url": "https://events.communitykangaroo.com/event/78198980/20270117103000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "dadacf04204e3109",
@@ -3929,6 +4085,7 @@
    "title": "Maker Workshop Series: Make a Map!",
    "summary": "A workshop.",
    "category": "arts",
+   "group": "shows",
    "start": "2027-01-17T11:00:00-05:00",
    "end": "2027-01-17T14:00:00-05:00",
    "allDay": false,
@@ -3946,7 +4103,7 @@
     "Newton Beacon",
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "ce002ce08a690f4b",
@@ -3956,6 +4113,7 @@
    "title": "Sunday Storytime with Megan Lyman",
    "summary": "Stories and songs.",
    "category": "stories",
+   "group": "stories",
    "start": "2027-01-17T11:00:00-05:00",
    "end": "2027-01-17T12:00:00-05:00",
    "allDay": false,
@@ -3972,7 +4130,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "e902cd01ce76c730",
@@ -3980,6 +4138,7 @@
    "title": "Open Air Public Skate (Multiple times)",
    "summary": "Skating.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-17T12:00:00-05:00",
    "end": "2027-01-17T18:45:00-05:00",
    "allDay": false,
@@ -3994,7 +4153,7 @@
    "url": "https://events.communitykangaroo.com/event/78216796/20270117120000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "d368a8c68d2c413a",
@@ -4004,6 +4163,7 @@
    "title": "Big Blue Blocks",
    "summary": "Building and open play.",
    "category": "stories",
+   "group": "play",
    "start": "2027-01-17T13:00:00-05:00",
    "end": "2027-01-17T17:00:00-05:00",
    "allDay": false,
@@ -4020,7 +4180,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "855fe7681adae318",
@@ -4028,6 +4188,7 @@
    "title": "Public Skating",
    "summary": "Skating.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-17T14:00:00-05:00",
    "end": "2027-01-17T15:50:00-05:00",
    "allDay": false,
@@ -4042,7 +4203,7 @@
    "url": "https://events.communitykangaroo.com/event/77781147/20270117140000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "a1b8e2e3858b8161",
@@ -4050,6 +4211,7 @@
    "title": "Family Swim",
    "summary": "Swimming.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-17T14:30:00-05:00",
    "end": "2027-01-17T15:30:00-05:00",
    "allDay": false,
@@ -4064,7 +4226,7 @@
    "url": "https://events.communitykangaroo.com/event/69355653/20270117143000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "3ad293740ed12f19",
@@ -4072,6 +4234,7 @@
    "title": "A Peace-Loving Bull",
    "summary": "An arts and music event.",
    "category": "arts",
+   "group": "shows",
    "start": "2027-01-17T15:00:00-05:00",
    "end": "2027-01-17T17:00:00-05:00",
    "allDay": false,
@@ -4086,7 +4249,7 @@
    "url": "https://calendar.time.ly/6hdshlaa/event/78543207/20270117150000",
    "source": "Newton Arts Calendar",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "5458ef4199cda6aa",
@@ -4094,6 +4257,7 @@
    "title": "Public Ice Skating",
    "summary": "Skating.",
    "category": "sports",
+   "group": "sports",
    "start": "2027-01-17T15:00:00-05:00",
    "end": "2027-01-17T17:45:00-05:00",
    "allDay": false,
@@ -4110,7 +4274,7 @@
    "url": "https://events.communitykangaroo.com/event/78469963/20270117150000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   },
   {
    "id": "0559f4d26f297054",
@@ -4122,6 +4286,7 @@
    "title": "Rock Voices Newton - Community Rock Choir Winter Concert - Celebrating Horn Bands from the 60s, 70s, & 80s",
    "summary": "Live music.",
    "category": "arts",
+   "group": "music",
    "start": "2027-01-17T16:00:00-05:00",
    "end": "2027-01-17T18:00:00-05:00",
    "allDay": false,
@@ -4140,7 +4305,7 @@
     "Newton Beacon",
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T21:00:42-05:00"
+   "checkedAt": "2026-12-28T22:34:59-05:00"
   }
  ]
 }
