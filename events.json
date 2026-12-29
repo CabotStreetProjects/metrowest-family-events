@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-28T19:09:30-05:00",
+ "generatedAt": "2026-12-28T19:25:22-05:00",
  "timeZone": "America/New_York",
  "sources": [
   {
@@ -14,6 +14,10 @@
   {
    "name": "Fig City News",
    "home": "https://www.figcitynews.com/newton-community-calendar/"
+  },
+  {
+   "name": "Newton Beacon",
+   "home": "https://www.newtonbeacon.org/events/"
   },
   {
    "name": "Public Library of Brookline",
@@ -30,6 +34,10 @@
   {
    "name": "Waltham Public Library",
    "home": "https://waltham.assabetinteractive.com/calendar/"
+  },
+  {
+   "name": "The Swellesley Report",
+   "home": "https://theswellesleyreport.com/events/"
   },
   {
    "name": "Community Kangaroo",
@@ -65,7 +73,7 @@
    "url": "https://events.communitykangaroo.com/event/78547684/20270101103000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "1116ae3ec22ebd06",
@@ -87,7 +95,7 @@
    "url": "https://events.communitykangaroo.com/event/78445411/20270101110000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "dc849c7bdaf4abe8",
@@ -109,7 +117,7 @@
    "url": "https://events.communitykangaroo.com/event/77849405/20270101124500",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "ac81cfffa546facb",
@@ -131,7 +139,7 @@
    "url": "https://events.bc.edu/event/boston-college-womens-hockey-vs-bemidji-state-university-3497",
    "source": "Boston College Athletics",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "1746172c9ab4c072",
@@ -156,7 +164,7 @@
    "url": "https://newtonfreelibrary.libcal.com/event/18309417",
    "source": "Newton Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "810d9cd9f8d42844",
@@ -185,7 +193,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "5faece518275d4a7",
@@ -207,7 +215,7 @@
    "url": "https://events.communitykangaroo.com/event/71263943/20270102100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "1acf0914bae7f07d",
@@ -229,7 +237,7 @@
    "url": "https://events.communitykangaroo.com/event/78257144/20270102100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "dd7589f148575281",
@@ -251,7 +259,7 @@
    "url": "https://events.communitykangaroo.com/event/77940940/20270102100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "5667d49c9e9a64eb",
@@ -277,7 +285,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "e8e558d40f11b5bd",
@@ -302,7 +310,7 @@
    "url": "https://events.communitykangaroo.com/event/78218344/20270102100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "01d67805e325e0e9",
@@ -331,7 +339,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "cd4dc54041b1f691",
@@ -353,7 +361,7 @@
    "url": "https://events.communitykangaroo.com/event/78547679/20270102103000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "bb76628b6a1e9ef7",
@@ -375,7 +383,7 @@
    "url": "https://events.communitykangaroo.com/event/78547684/20270102103000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "7da0f2a399903a8f",
@@ -397,7 +405,7 @@
    "url": "https://events.communitykangaroo.com/event/78445411/20270102110000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "4380ef5ff63764d2",
@@ -419,7 +427,7 @@
    "url": "https://ournewton.org/event/insider-hot-cocoa-pop-up-at-the-street/",
    "source": "OurNewton",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "ed590d159809f268",
@@ -445,7 +453,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "5efe15038ae4e72d",
@@ -467,7 +475,7 @@
    "url": "https://events.communitykangaroo.com/event/78388452/20270102120000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "a9ab766cc0504c8e",
@@ -489,7 +497,7 @@
    "url": "https://wellesleyfreelibrary.libcal.com/event/17043246",
    "source": "Wellesley Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "26205e846f05c520",
@@ -511,7 +519,7 @@
    "url": "https://events.communitykangaroo.com/event/77358856/20270102120000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "44cd1c5ab97371ed",
@@ -533,7 +541,7 @@
    "url": "https://events.communitykangaroo.com/event/77781147/20270102140000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "0cc22ba15f5e573e",
@@ -562,7 +570,7 @@
    "alsoListedBy": [
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "aa61fe6d9cea4cc3",
@@ -593,7 +601,7 @@
     "OurNewton",
     "Community Kangaroo"
    ],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "ad769196104f6bcc",
@@ -615,7 +623,31 @@
    "url": "https://events.bc.edu/event/boston-college-mens-basketball-vs-north-carolina",
    "source": "Boston College Athletics",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "d5d98b9164c3148d",
+   "aliases": [],
+   "title": "Night Public Ice Skating",
+   "summary": "Skating.",
+   "category": "sports",
+   "start": "2027-01-02T19:00:00-05:00",
+   "end": "2027-01-02T20:45:00-05:00",
+   "allDay": false,
+   "town": "Newton",
+   "venue": "Daly Rink",
+   "address": "4 Nonantum Road, Newton, MA",
+   "ages": null,
+   "price": {
+    "kind": "paid",
+    "from": 6.0,
+    "varies": true
+   },
+   "registration": "unknown",
+   "url": "https://events.communitykangaroo.com/event/78234827/20270102190000",
+   "source": "Community Kangaroo",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "9f5dfb41e39f5a56",
@@ -637,11 +669,13 @@
    "url": "https://ournewton.org/event/jcamps-and-aquatics-showcase-at-the-jcc/",
    "source": "OurNewton",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "4e135525dcfe71a0",
-   "aliases": [],
+   "aliases": [
+    "17e11a1e13d59965"
+   ],
    "title": "Free Museum Day",
    "summary": "A museum visit.",
    "category": "festivals",
@@ -658,8 +692,10 @@
    "registration": "unknown",
    "url": "https://ournewton.org/event/free-museum-day/2027-01-03/",
    "source": "OurNewton",
-   "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "alsoListedBy": [
+    "Community Kangaroo"
+   ],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "717c0ef4cd6fee20",
@@ -681,7 +717,7 @@
    "url": "https://events.communitykangaroo.com/event/78257144/20270103100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "6425a5a4f509f967",
@@ -703,7 +739,29 @@
    "url": "https://events.communitykangaroo.com/event/77940940/20270103100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "c8a6eb1a4c48481a",
+   "aliases": [],
+   "title": "Magic & Beyond feat. Illusionist David Garrity",
+   "summary": "A magic show.",
+   "category": "arts",
+   "start": "2027-01-03T10:30:00-05:00",
+   "end": "2027-01-03T11:30:00-05:00",
+   "allDay": false,
+   "town": "Brookline",
+   "venue": "Coolidge Corner Theatre",
+   "address": "290 Harvard Street, Brookline, MA",
+   "ages": null,
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "required",
+   "url": "https://events.communitykangaroo.com/event/78261043/20270103103000",
+   "source": "Community Kangaroo",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "99054cb5778b06e8",
@@ -725,7 +783,7 @@
    "url": "https://events.communitykangaroo.com/event/78547684/20270103103000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "8dbe4025dee3c321",
@@ -747,11 +805,35 @@
    "url": "https://events.communitykangaroo.com/event/78445411/20270103110000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "58854bd7412f0f10",
+   "aliases": [],
+   "title": "Open Air Public Skate (Multiple times)",
+   "summary": "Skating.",
+   "category": "sports",
+   "start": "2027-01-03T12:00:00-05:00",
+   "end": "2027-01-03T18:45:00-05:00",
+   "allDay": false,
+   "town": "Brookline",
+   "venue": "Jack Kirrane Ice Skating Rink",
+   "address": "23 Newton Street, Brookline, MA",
+   "ages": null,
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "required",
+   "url": "https://events.communitykangaroo.com/event/78216796/20270103120000",
+   "source": "Community Kangaroo",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "6dd146954cb63254",
-   "aliases": [],
+   "aliases": [
+    "9d2db0ad7d75e65b"
+   ],
    "title": "Big Blue Blocks",
    "summary": "Building and open play.",
    "category": "stories",
@@ -768,8 +850,10 @@
    "registration": "none",
    "url": "https://wellesleyfreelibrary.libcal.com/event/17043157",
    "source": "Wellesley Free Library",
-   "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "alsoListedBy": [
+    "Community Kangaroo"
+   ],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "63f31baf536c1ace",
@@ -791,7 +875,7 @@
    "url": "https://events.bc.edu/event/boston-college-womens-basketball-vs-florida-state-3632",
    "source": "Boston College Athletics",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "c335e0c1117a4bbd",
@@ -813,11 +897,84 @@
    "url": "https://events.communitykangaroo.com/event/77781147/20270103140000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "535fb25317923b27",
+   "aliases": [],
+   "title": "Magic: The Gathering Meetup",
+   "summary": "Games.",
+   "category": "stories",
+   "start": "2027-01-03T15:00:00-05:00",
+   "end": "2027-01-03T16:30:00-05:00",
+   "allDay": false,
+   "town": "Newton",
+   "venue": "Newton Free Library",
+   "address": "330 Homer St, Newton, MA 02459",
+   "ages": {
+    "min": 10,
+    "max": 18
+   },
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "unknown",
+   "url": "https://events.communitykangaroo.com/event/78545730/20270103150000",
+   "source": "Community Kangaroo",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "1dc539df97c4091b",
+   "aliases": [],
+   "title": "Public Ice Skating",
+   "summary": "Skating.",
+   "category": "sports",
+   "start": "2027-01-03T15:00:00-05:00",
+   "end": "2027-01-03T17:45:00-05:00",
+   "allDay": false,
+   "town": "Newton",
+   "venue": "Daly Rink",
+   "address": "4 Nonantum Road, Newton, MA",
+   "ages": null,
+   "price": {
+    "kind": "paid",
+    "from": 6.0,
+    "varies": true
+   },
+   "registration": "unknown",
+   "url": "https://events.communitykangaroo.com/event/78469963/20270103150000",
+   "source": "Community Kangaroo",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "951dd4249e167894",
+   "aliases": [],
+   "title": "Puzzle Night",
+   "summary": "Games.",
+   "category": "stories",
+   "start": "2027-01-03T16:30:00-05:00",
+   "end": "2027-01-03T18:00:00-05:00",
+   "allDay": false,
+   "town": "Waltham",
+   "venue": "Lexington Art of Problem Solving Academy",
+   "address": "1088 Lexington Street, Waltham, MA",
+   "ages": null,
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "required",
+   "url": "https://events.communitykangaroo.com/event/78545191/20270103163000",
+   "source": "Community Kangaroo",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "7e1cb7dc552bdfc6",
-   "aliases": [],
+   "aliases": [
+    "2752cdd1d8cc7d77"
+   ],
    "title": "Stuffed Animal Sleepover!/Entrega de Peluches!",
    "summary": "A stories and learning event.",
    "category": "stories",
@@ -834,12 +991,63 @@
    "registration": "unknown",
    "url": "https://waltham.assabetinteractive.com/calendar/stuffed-animal-drop-off-sleepover-entrega-de-peluches/",
    "source": "Waltham Public Library",
+   "alsoListedBy": [
+    "Community Kangaroo"
+   ],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "367f81650795edb7",
+   "aliases": [],
+   "title": "Kids Music Class",
+   "summary": "Music.",
+   "category": "arts",
+   "start": "2027-01-08T08:30:00-05:00",
+   "end": "2027-01-08T09:00:00-05:00",
+   "allDay": false,
+   "town": "Needham",
+   "venue": "Needham Music",
+   "address": "957 Great Plain Avenue, Needham, MA",
+   "ages": {
+    "min": 0,
+    "max": 2
+   },
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "none",
+   "url": "https://events.communitykangaroo.com/event/74555503/20270108083000",
+   "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "2deb55cb361c19b8",
+   "aliases": [],
+   "title": "PJ Library Playgroup",
+   "summary": "A stories and learning event.",
+   "category": "stories",
+   "start": "2027-01-08T09:30:00-05:00",
+   "end": "2027-01-08T10:30:00-05:00",
+   "allDay": false,
+   "town": "Newton",
+   "venue": "Leventhal-Sidman JCC",
+   "address": "333 Nahanton Street, Newton, MA",
+   "ages": null,
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "required",
+   "url": "https://events.communitykangaroo.com/event/78106650/20270108093000",
+   "source": "Community Kangaroo",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "8ced1a987653a82c",
-   "aliases": [],
+   "aliases": [
+    "2b52d8e85d06c371"
+   ],
    "title": "Baby Storytime",
    "summary": "Stories and songs.",
    "category": "stories",
@@ -859,12 +1067,16 @@
    "registration": "unknown",
    "url": "https://waltham.assabetinteractive.com/calendar/baby-storytime-321/",
    "source": "Waltham Public Library",
-   "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "alsoListedBy": [
+    "Community Kangaroo"
+   ],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "26dc1ab7bb361bfd",
-   "aliases": [],
+   "aliases": [
+    "5336aa6cd2daa8c8"
+   ],
    "title": "Creative Dance with Needham Dance Theatre",
    "summary": "Music and dancing.",
    "category": "arts",
@@ -884,12 +1096,38 @@
    "registration": "unknown",
    "url": "https://needhamma.assabetinteractive.com/calendar/creative-dance-with-needham-dance-theatre-19/",
    "source": "Needham Free Public Library",
+   "alsoListedBy": [
+    "Community Kangaroo"
+   ],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "1978c01928790364",
+   "aliases": [],
+   "title": "Skate, Scoot, and Silly Activities",
+   "summary": "Skating.",
+   "category": "sports",
+   "start": "2027-01-08T10:00:00-05:00",
+   "end": "2027-01-08T11:30:00-05:00",
+   "allDay": false,
+   "town": "Waltham",
+   "venue": "Waltham Community and Cultural Center",
+   "address": "510 Moody Street, Waltham, MA",
+   "ages": null,
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "unknown",
+   "url": "https://events.communitykangaroo.com/event/77951847/20270108100000",
+   "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "9b5af90d329b69e5",
-   "aliases": [],
+   "aliases": [
+    "534f18315af6453d"
+   ],
    "title": "Maker Morning Storytime",
    "summary": "Stories and songs.",
    "category": "stories",
@@ -909,12 +1147,41 @@
    "registration": "none",
    "url": "https://newtonfreelibrary.libcal.com/event/18231047",
    "source": "Newton Free Library",
+   "alsoListedBy": [
+    "Community Kangaroo"
+   ],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "6f25e3d80243e14c",
+   "aliases": [],
+   "title": "Musical Tot Shabbat & Challah Bake",
+   "summary": "A food event.",
+   "category": "food",
+   "start": "2027-01-08T10:30:00-05:00",
+   "end": "2027-01-08T11:30:00-05:00",
+   "allDay": false,
+   "town": "Newton",
+   "venue": "Jewish Creative Preschool",
+   "address": "349 Dedham Street, Newton, MA",
+   "ages": {
+    "min": 3,
+    "max": 5
+   },
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "required",
+   "url": "https://events.communitykangaroo.com/event/76467106/20270108103000",
+   "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "5c7e26034f2e9b10",
-   "aliases": [],
+   "aliases": [
+    "00b2da67ec84c67d"
+   ],
    "title": "Japanese Storytime – 日本語おはなし会",
    "summary": "Stories and songs.",
    "category": "stories",
@@ -934,12 +1201,16 @@
    "registration": "unknown",
    "url": "https://brooklinelibrary.libcal.com/calendar/events/japanese-storytime-winter-spring27",
    "source": "Public Library of Brookline",
-   "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "alsoListedBy": [
+    "Community Kangaroo"
+   ],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "abcc882f0605e0c5",
-   "aliases": [],
+   "aliases": [
+    "7ffb16c3ae4ae678"
+   ],
    "title": "Spanish Fun Program",
    "summary": "A stories and learning event.",
    "category": "stories",
@@ -956,15 +1227,135 @@
    "price": {
     "kind": "free"
    },
-   "registration": "unknown",
+   "registration": "required",
    "url": "https://wellesleyfreelibrary.libcal.com/event/17352000",
    "source": "Wellesley Free Library",
+   "alsoListedBy": [
+    "Community Kangaroo"
+   ],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "52752a98805f54f8",
+   "aliases": [],
+   "title": "Baby and Me Meetup",
+   "summary": "A stories and learning event.",
+   "category": "stories",
+   "start": "2027-01-08T10:45:00-05:00",
+   "end": "2027-01-08T11:45:00-05:00",
+   "allDay": false,
+   "town": "Brookline",
+   "venue": "Corner Co-op Nursery School",
+   "address": "1773 Beacon Street, Brookline, MA",
+   "ages": null,
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "unknown",
+   "url": "https://events.communitykangaroo.com/event/78127766/20270108104500",
+   "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "46c1d044bda8e071",
+   "aliases": [],
+   "title": "Play Time",
+   "summary": "Open play.",
+   "category": "stories",
+   "start": "2027-01-08T11:00:00-05:00",
+   "end": "2027-01-08T12:00:00-05:00",
+   "allDay": false,
+   "town": "Newton",
+   "venue": "Energy Gymnastics",
+   "address": "70 Jaconnet Street, Newton, MA",
+   "ages": null,
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "required",
+   "url": "https://events.communitykangaroo.com/event/74869892/20270108110000",
+   "source": "Community Kangaroo",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "a6c2a8ca0f6e0122",
+   "aliases": [],
+   "title": "Waban Library Storytime",
+   "summary": "Stories and songs.",
+   "category": "stories",
+   "start": "2027-01-08T11:00:00-05:00",
+   "end": "2027-01-08T11:30:00-05:00",
+   "allDay": false,
+   "town": "Newton",
+   "venue": "Waban Library Center",
+   "address": "1608 Beacon St, Newton, MA 02468",
+   "ages": {
+    "min": 0,
+    "max": 2
+   },
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "unknown",
+   "url": "https://events.communitykangaroo.com/event/69340690/20270108110000",
+   "source": "Community Kangaroo",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "89c9f7d35bbd0b21",
+   "aliases": [],
+   "title": "JLDC PLAYdates",
+   "summary": "A stories and learning event.",
+   "category": "stories",
+   "start": "2027-01-08T11:15:00-05:00",
+   "end": "2027-01-08T12:00:00-05:00",
+   "allDay": false,
+   "town": "Newton",
+   "venue": "Joanne Langione Dance Center (Washington Street Studio)",
+   "address": "1314 Washington Street, Newton, MA",
+   "ages": null,
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "required",
+   "url": "https://events.communitykangaroo.com/event/78175864/20270108111500",
+   "source": "Community Kangaroo",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "11f58d0231f1773a",
+   "aliases": [],
+   "title": "Action Wellesley Kids Open Gym",
+   "summary": "Gym time.",
+   "category": "sports",
+   "start": "2027-01-08T15:30:00-05:00",
+   "end": "2027-01-08T17:00:00-05:00",
+   "allDay": false,
+   "town": "Wellesley",
+   "venue": "Action Athletics",
+   "address": "475 Washington Street, Wellesley, MA",
+   "ages": {
+    "min": 5,
+    "max": null
+   },
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "required",
+   "url": "https://events.communitykangaroo.com/event/78257146/20270108153000",
+   "source": "Community Kangaroo",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "a7ba1486872c30f2",
-   "aliases": [],
+   "aliases": [
+    "53da570a6ba7ab84"
+   ],
    "title": "Reel Fun Fridays",
    "summary": "A film screening.",
    "category": "arts",
@@ -984,12 +1375,16 @@
    "registration": "required",
    "url": "https://wellesleyfreelibrary.libcal.com/event/16973534",
    "source": "Wellesley Free Library",
-   "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "alsoListedBy": [
+    "Community Kangaroo"
+   ],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "192cc52698e1a02e",
-   "aliases": [],
+   "aliases": [
+    "206a63890d43aa54"
+   ],
    "title": "Imagination Station: Crafting for kids ages 6-9",
    "summary": "Hands-on art and crafts.",
    "category": "arts",
@@ -1009,8 +1404,56 @@
    "registration": "required",
    "url": "https://newtonfreelibrary.libcal.com/event/18231104",
    "source": "Newton Free Library",
+   "alsoListedBy": [
+    "Community Kangaroo"
+   ],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "0da8a34e1d50d96f",
+   "aliases": [],
+   "title": "Family Swim",
+   "summary": "Swimming.",
+   "category": "sports",
+   "start": "2027-01-08T16:30:00-05:00",
+   "end": "2027-01-08T17:30:00-05:00",
+   "allDay": false,
+   "town": "Brookline",
+   "venue": "Goldfish Swim School",
+   "address": "20 Webster Place, Brookline, MA",
+   "ages": null,
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "required",
+   "url": "https://events.communitykangaroo.com/event/78109787/20270108163000",
+   "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "42761adc2e60d8cf",
+   "aliases": [],
+   "title": "Glow Up Party",
+   "summary": "A community and culture event.",
+   "category": "festivals",
+   "start": "2027-01-08T17:00:00-05:00",
+   "end": "2027-01-08T18:00:00-05:00",
+   "allDay": false,
+   "town": "Newton",
+   "venue": "My Gym",
+   "address": "88 Needham Street, Newton, MA",
+   "ages": null,
+   "price": {
+    "kind": "paid",
+    "from": 15.0,
+    "varies": false
+   },
+   "registration": "required",
+   "url": "https://events.communitykangaroo.com/event/78544236/20270108170000",
+   "source": "Community Kangaroo",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "f8f069a621a08674",
@@ -1032,7 +1475,29 @@
    "url": "https://events.bc.edu/event/boston-college-womens-hockey-vs-holy-cross-4221",
    "source": "Boston College Athletics",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "454a6ae6a2f03dea",
+   "aliases": [],
+   "title": "Kids Night Out",
+   "summary": "A food event.",
+   "category": "food",
+   "start": "2027-01-08T18:00:00-05:00",
+   "end": "2027-01-08T20:45:00-05:00",
+   "allDay": false,
+   "town": "Newton",
+   "venue": "West Suburban YMCA (Church Street)",
+   "address": "276 Church Street, Newton, MA",
+   "ages": null,
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "required",
+   "url": "https://events.communitykangaroo.com/event/78469883/20270108180000",
+   "source": "Community Kangaroo",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "f506d6642a148e48",
@@ -1054,7 +1519,29 @@
    "url": "https://www.figcitynews.com/2026/11/newton-conservators-guided-plant-walk-in-kennard-park-jan-9/",
    "source": "Fig City News",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "2c0d615ce4b8a7da",
+   "aliases": [],
+   "title": "Nordic Knit & Craft Gathering + Materials Swap!",
+   "summary": "Hands-on art and crafts.",
+   "category": "arts",
+   "start": "2027-01-09T10:00:00-05:00",
+   "end": "2027-01-09T12:00:00-05:00",
+   "allDay": false,
+   "town": "Newton",
+   "venue": "Scandinavian Cultural Center",
+   "address": "206 Waltham St, Newton, MA 02465",
+   "ages": null,
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "unknown",
+   "url": "https://calendar.time.ly/6hdshlaa/event/78544600/20270109100000",
+   "source": "Newton Arts Calendar",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "0006fdf4903f6467",
@@ -1080,7 +1567,29 @@
    "alsoListedBy": [
     "Fig City News"
    ],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "a0fc8b1119107e6d",
+   "aliases": [],
+   "title": "Family Fun Day",
+   "summary": "Open play.",
+   "category": "sports",
+   "start": "2027-01-09T10:00:00-05:00",
+   "end": "2027-01-09T14:00:00-05:00",
+   "allDay": false,
+   "town": "Waltham",
+   "venue": "Waltham Community and Cultural Center",
+   "address": "510 Moody Street, Waltham, MA",
+   "ages": null,
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "required",
+   "url": "https://events.communitykangaroo.com/event/77849459/20270109100000",
+   "source": "Community Kangaroo",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "22060700bd053a0c",
@@ -1102,11 +1611,13 @@
    "url": "https://events.communitykangaroo.com/event/77940940/20270109100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "3adca20c45167fe8",
-   "aliases": [],
+   "aliases": [
+    "4cb03e5d77e1bda5"
+   ],
    "title": "Sewing Squad",
    "summary": "Hands-on art and crafts.",
    "category": "arts",
@@ -1123,11 +1634,13 @@
    "price": {
     "kind": "free"
    },
-   "registration": "unknown",
+   "registration": "required",
    "url": "https://wellesleyfreelibrary.libcal.com/event/16868335",
    "source": "Wellesley Free Library",
-   "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "alsoListedBy": [
+    "Community Kangaroo"
+   ],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "bfcba38e9dddccdd",
@@ -1152,11 +1665,13 @@
    "url": "https://events.communitykangaroo.com/event/78218344/20270109100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "2984edcca514bc6d",
-   "aliases": [],
+   "aliases": [
+    "5daad5236bd2dbd1"
+   ],
    "title": "Stuffed Animal Storytime/Cuentos para Peluches",
    "summary": "Stories and songs.",
    "category": "stories",
@@ -1173,12 +1688,38 @@
    "registration": "unknown",
    "url": "https://waltham.assabetinteractive.com/calendar/stuffed-animal-storytime-cuentos-para-peluches/",
    "source": "Waltham Public Library",
+   "alsoListedBy": [
+    "Community Kangaroo"
+   ],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "6fd5ce2f29257a70",
+   "aliases": [],
+   "title": "Family Game Day",
+   "summary": "Games.",
+   "category": "stories",
+   "start": "2027-01-09T10:15:00-05:00",
+   "end": "2027-01-09T11:45:00-05:00",
+   "allDay": false,
+   "town": "Newton",
+   "venue": "Waban Library Center",
+   "address": "1608 Beacon St, Newton, MA 02468",
+   "ages": null,
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "unknown",
+   "url": "https://events.communitykangaroo.com/event/78497187/20270109101500",
+   "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "6318f99538d96fa2",
-   "aliases": [],
+   "aliases": [
+    "491c598066a5bb95"
+   ],
    "title": "Story Starters Welcome & Wonder: Where curiosity and kindness begin",
    "summary": "A stories and learning event.",
    "category": "stories",
@@ -1198,8 +1739,32 @@
    "registration": "none",
    "url": "https://newtonfreelibrary.libcal.com/event/17913138",
    "source": "Newton Free Library",
+   "alsoListedBy": [
+    "Community Kangaroo"
+   ],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "f39a0c526db23243",
+   "aliases": [],
+   "title": "Frozen Movie",
+   "summary": "A film screening.",
+   "category": "arts",
+   "start": "2027-01-09T10:30:00-05:00",
+   "end": "2027-01-09T12:15:00-05:00",
+   "allDay": false,
+   "town": "Brookline",
+   "venue": "Coolidge Corner Theatre",
+   "address": "290 Harvard Street, Brookline, MA",
+   "ages": null,
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "required",
+   "url": "https://events.communitykangaroo.com/event/78547676/20270109103000",
+   "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "3a2ac978f127d2a6",
@@ -1224,7 +1789,7 @@
    "url": "https://brooklinelibrary.libcal.com/event/18335893",
    "source": "Public Library of Brookline",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "c9adbf3f483900a9",
@@ -1246,11 +1811,13 @@
    "url": "https://www.figcitynews.com/2026/11/newton-conservators-free-winter-seed-sowing-workshops-for-native-pollinator-plants-jan-9/",
    "source": "Fig City News",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "977f9f2567999236",
-   "aliases": [],
+   "aliases": [
+    "a8296b81f1f682ed"
+   ],
    "title": "Illustrator's Workshop",
    "summary": "Hands-on art and crafts.",
    "category": "arts",
@@ -1270,12 +1837,15 @@
    "registration": "required",
    "url": "https://wellesleyfreelibrary.libcal.com/event/16938766",
    "source": "Wellesley Free Library",
-   "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "alsoListedBy": [
+    "Community Kangaroo"
+   ],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "3a2b6a9b5e73336f",
    "aliases": [
+    "611bc0f24104475d",
     "8d9c8d04a73bc7f2"
    ],
    "title": "Winter Jamboree at All Newton Music School",
@@ -1295,9 +1865,10 @@
    "url": "https://calendar.time.ly/6hdshlaa/event/78542464/20270109113000",
    "source": "Newton Arts Calendar",
    "alsoListedBy": [
-    "Fig City News"
+    "Fig City News",
+    "Newton Beacon"
    ],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "f1a0f144cbaa3e64",
@@ -1319,7 +1890,7 @@
    "url": "https://events.communitykangaroo.com/event/77358856/20270109120000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "04645355ea6f5f7c",
@@ -1341,7 +1912,7 @@
    "url": "https://www.figcitynews.com/2026/11/the-book-ladies-book-swap-monthly-at-west-newton-cinema-next-on-jan-9/",
    "source": "Fig City News",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "c15cc4a0078dab11",
@@ -1363,7 +1934,7 @@
    "url": "https://figcitynews.com/2024/12/waban-library-center-family-game-day-and-studio-saturday-feb-8/",
    "source": "Fig City News",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "21dc332035b30483",
@@ -1388,7 +1959,7 @@
    "url": "https://wellesleyfreelibrary.libcal.com/event/16938813",
    "source": "Wellesley Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "f04de17685966f2d",
@@ -1410,7 +1981,7 @@
    "url": "https://www.figcitynews.com/2026/11/newton-conservators-free-winter-seed-sowing-workshops-for-native-pollinator-plants-jan-9/",
    "source": "Fig City News",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "6d9c25b98ba236b7",
@@ -1432,7 +2003,7 @@
    "url": "https://wellesleyfreelibrary.libcal.com/event/17043820",
    "source": "Wellesley Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "a9b9cd02b7d1766a",
@@ -1454,7 +2025,7 @@
    "url": "https://events.communitykangaroo.com/event/77781147/20270109140000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "585ea31c6775b9e7",
@@ -1476,12 +2047,13 @@
    "url": "https://www.westnewtoncinema.com/movie/metropolis-1927-extended-centenary-edition",
    "source": "Fig City News",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "e13cbe59e2e821dd",
    "aliases": [
-    "4d030324c0032d52"
+    "4d030324c0032d52",
+    "554309e28badda5f"
    ],
    "title": "A Scottish Ceilidh with Summer McCall",
    "summary": "Music and dancing.",
@@ -1492,7 +2064,10 @@
    "town": "Newton",
    "venue": "Allen Center",
    "address": "35 Webster St, Newton, MA",
-   "ages": null,
+   "ages": {
+    "min": 0,
+    "max": null
+   },
    "price": {
     "kind": "unknown"
    },
@@ -1500,9 +2075,34 @@
    "url": "https://calendar.time.ly/6hdshlaa/event/78538671/20270109190000",
    "source": "Newton Arts Calendar",
    "alsoListedBy": [
-    "Fig City News"
+    "Fig City News",
+    "Newton Beacon"
    ],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "f502c3b42c15cfe5",
+   "aliases": [],
+   "title": "Night Public Ice Skating",
+   "summary": "Skating.",
+   "category": "sports",
+   "start": "2027-01-09T19:00:00-05:00",
+   "end": "2027-01-09T20:45:00-05:00",
+   "allDay": false,
+   "town": "Newton",
+   "venue": "Daly Rink",
+   "address": "4 Nonantum Road, Newton, MA",
+   "ages": null,
+   "price": {
+    "kind": "paid",
+    "from": 6.0,
+    "varies": true
+   },
+   "registration": "unknown",
+   "url": "https://events.communitykangaroo.com/event/78234827/20270109190000",
+   "source": "Community Kangaroo",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "6cbb86846d7f9ddf",
@@ -1524,7 +2124,7 @@
    "url": "https://events.communitykangaroo.com/event/78257144/20270110100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "8209e266a95454dd",
@@ -1546,7 +2146,7 @@
    "url": "https://events.communitykangaroo.com/event/77940940/20270110100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "367353d3dcff4deb",
@@ -1568,7 +2168,29 @@
    "url": "https://www.hummingbirdbooks.com/events/sundaystorytime-larivee",
    "source": "Fig City News",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "cf01bf1c40c63436",
+   "aliases": [],
+   "title": "Open Air Public Skate (Multiple times)",
+   "summary": "Skating.",
+   "category": "sports",
+   "start": "2027-01-10T12:00:00-05:00",
+   "end": "2027-01-10T18:45:00-05:00",
+   "allDay": false,
+   "town": "Brookline",
+   "venue": "Jack Kirrane Ice Skating Rink",
+   "address": "23 Newton Street, Brookline, MA",
+   "ages": null,
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "required",
+   "url": "https://events.communitykangaroo.com/event/78216796/20270110120000",
+   "source": "Community Kangaroo",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "0400087e739eec44",
@@ -1594,7 +2216,7 @@
    "alsoListedBy": [
     "Fig City News"
    ],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "c10d2b8806ed7cce",
@@ -1620,11 +2242,13 @@
    "alsoListedBy": [
     "Fig City News"
    ],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "60bb4d1fab19b3e1",
-   "aliases": [],
+   "aliases": [
+    "3aa6c44a876abdef"
+   ],
    "title": "Big Blue Blocks",
    "summary": "Building and open play.",
    "category": "stories",
@@ -1641,8 +2265,10 @@
    "registration": "none",
    "url": "https://wellesleyfreelibrary.libcal.com/event/17043158",
    "source": "Wellesley Free Library",
-   "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "alsoListedBy": [
+    "Community Kangaroo"
+   ],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "c1787b12a5d1dd3d",
@@ -1667,7 +2293,7 @@
    "url": "https://wellesleyfreelibrary.libcal.com/event/13600028",
    "source": "Wellesley Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "e911a96d78577172",
@@ -1693,7 +2319,7 @@
    "alsoListedBy": [
     "Fig City News"
    ],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "84d892c36120098a",
@@ -1718,7 +2344,7 @@
    "url": "https://waltham.assabetinteractive.com/calendar/family-dance-workshop-frozen/",
    "source": "Waltham Public Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "49891219e1fd83be",
@@ -1740,7 +2366,31 @@
    "url": "https://events.communitykangaroo.com/event/77781147/20270110140000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "c678d31708b2802a",
+   "aliases": [],
+   "title": "Public Ice Skating",
+   "summary": "Skating.",
+   "category": "sports",
+   "start": "2027-01-10T15:00:00-05:00",
+   "end": "2027-01-10T17:45:00-05:00",
+   "allDay": false,
+   "town": "Newton",
+   "venue": "Daly Rink",
+   "address": "4 Nonantum Road, Newton, MA",
+   "ages": null,
+   "price": {
+    "kind": "paid",
+    "from": 6.0,
+    "varies": true
+   },
+   "registration": "unknown",
+   "url": "https://events.communitykangaroo.com/event/78469963/20270110150000",
+   "source": "Community Kangaroo",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "a6629610d3847a1e",
@@ -1765,7 +2415,7 @@
    "url": "https://wellesleyfreelibrary.libcal.com/event/13600050",
    "source": "Wellesley Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "2da7ff4b74eede5d",
@@ -1787,11 +2437,13 @@
    "url": "https://www.figcitynews.com/2026/11/musical-journeys-academy-winter-voices-concert-jan-10/",
    "source": "Fig City News",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "1df21a4adce0d241",
-   "aliases": [],
+   "aliases": [
+    "edeb286e222df6a4"
+   ],
    "title": "Sinfonia Assisi: Benefit Concert",
    "summary": "Live music.",
    "category": "arts",
@@ -1808,12 +2460,63 @@
    "registration": "unknown",
    "url": "https://www.figcitynews.com/2026/11/sinfonia-assisi-benefit-concert-jan-10/",
    "source": "Fig City News",
+   "alsoListedBy": [
+    "Newton Beacon"
+   ],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "5bb3c96ea6da7699",
+   "aliases": [],
+   "title": "Kids Music Class",
+   "summary": "Music.",
+   "category": "arts",
+   "start": "2027-01-15T08:30:00-05:00",
+   "end": "2027-01-15T09:00:00-05:00",
+   "allDay": false,
+   "town": "Needham",
+   "venue": "Needham Music",
+   "address": "957 Great Plain Avenue, Needham, MA",
+   "ages": {
+    "min": 0,
+    "max": 2
+   },
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "none",
+   "url": "https://events.communitykangaroo.com/event/74555503/20270115083000",
+   "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "def49e1012893895",
+   "aliases": [],
+   "title": "PJ Library Playgroup",
+   "summary": "A stories and learning event.",
+   "category": "stories",
+   "start": "2027-01-15T09:30:00-05:00",
+   "end": "2027-01-15T10:30:00-05:00",
+   "allDay": false,
+   "town": "Newton",
+   "venue": "Leventhal-Sidman JCC",
+   "address": "333 Nahanton Street, Newton, MA",
+   "ages": null,
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "required",
+   "url": "https://events.communitykangaroo.com/event/78106650/20270115093000",
+   "source": "Community Kangaroo",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "82a38047edcf59bb",
-   "aliases": [],
+   "aliases": [
+    "ce30a5d2bcaaf725"
+   ],
    "title": "Baby Storytime",
    "summary": "Stories and songs.",
    "category": "stories",
@@ -1833,8 +2536,10 @@
    "registration": "unknown",
    "url": "https://waltham.assabetinteractive.com/calendar/baby-storytime-322/",
    "source": "Waltham Public Library",
-   "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "alsoListedBy": [
+    "Community Kangaroo"
+   ],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "97b82db4fd156389",
@@ -1859,7 +2564,54 @@
    "url": "https://needhamma.assabetinteractive.com/calendar/music-at-the-blissful-43/",
    "source": "Needham Free Public Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "68ae0dd89dfda84a",
+   "aliases": [],
+   "title": "Skate, Scoot, and Silly Activities",
+   "summary": "Skating.",
+   "category": "sports",
+   "start": "2027-01-15T10:00:00-05:00",
+   "end": "2027-01-15T11:30:00-05:00",
+   "allDay": false,
+   "town": "Waltham",
+   "venue": "Waltham Community and Cultural Center",
+   "address": "510 Moody Street, Waltham, MA",
+   "ages": null,
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "unknown",
+   "url": "https://events.communitykangaroo.com/event/77951847/20270115100000",
+   "source": "Community Kangaroo",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "371f74a716b78d68",
+   "aliases": [],
+   "title": "Musical Tot Shabbat & Challah Bake",
+   "summary": "A food event.",
+   "category": "food",
+   "start": "2027-01-15T10:30:00-05:00",
+   "end": "2027-01-15T11:30:00-05:00",
+   "allDay": false,
+   "town": "Newton",
+   "venue": "Jewish Creative Preschool",
+   "address": "349 Dedham Street, Newton, MA",
+   "ages": {
+    "min": 3,
+    "max": 5
+   },
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "required",
+   "url": "https://events.communitykangaroo.com/event/76467106/20270115103000",
+   "source": "Community Kangaroo",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "7b882c83642ca3a5",
@@ -1884,7 +2636,7 @@
    "url": "https://newtonfreelibrary.libcal.com/event/18315942",
    "source": "Newton Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "f917c256302c8984",
@@ -1909,7 +2661,7 @@
    "url": "https://brooklinelibrary.libcal.com/calendar/events/french-storytime-winter-spring27",
    "source": "Public Library of Brookline",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "8d8ff30d2c57fc90",
@@ -1934,7 +2686,98 @@
    "url": "https://brooklinelibrary.libcal.com/event/18174083",
    "source": "Public Library of Brookline",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "3edf6b9f15e940b3",
+   "aliases": [],
+   "title": "Baby and Me Meetup",
+   "summary": "A stories and learning event.",
+   "category": "stories",
+   "start": "2027-01-15T10:45:00-05:00",
+   "end": "2027-01-15T11:45:00-05:00",
+   "allDay": false,
+   "town": "Brookline",
+   "venue": "Corner Co-op Nursery School",
+   "address": "1773 Beacon Street, Brookline, MA",
+   "ages": null,
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "unknown",
+   "url": "https://events.communitykangaroo.com/event/78127766/20270115104500",
+   "source": "Community Kangaroo",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "652bd5d7029e8112",
+   "aliases": [],
+   "title": "Play Time",
+   "summary": "Open play.",
+   "category": "stories",
+   "start": "2027-01-15T11:00:00-05:00",
+   "end": "2027-01-15T12:00:00-05:00",
+   "allDay": false,
+   "town": "Newton",
+   "venue": "Energy Gymnastics",
+   "address": "70 Jaconnet Street, Newton, MA",
+   "ages": null,
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "required",
+   "url": "https://events.communitykangaroo.com/event/74869892/20270115110000",
+   "source": "Community Kangaroo",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "129d44abbddaefdc",
+   "aliases": [],
+   "title": "Waban Library Storytime",
+   "summary": "Stories and songs.",
+   "category": "stories",
+   "start": "2027-01-15T11:00:00-05:00",
+   "end": "2027-01-15T11:30:00-05:00",
+   "allDay": false,
+   "town": "Newton",
+   "venue": "Waban Library Center",
+   "address": "1608 Beacon St, Newton, MA 02468",
+   "ages": {
+    "min": 0,
+    "max": 2
+   },
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "unknown",
+   "url": "https://events.communitykangaroo.com/event/69340690/20270115110000",
+   "source": "Community Kangaroo",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "ec84e8e60998ebd3",
+   "aliases": [],
+   "title": "JLDC PLAYdates",
+   "summary": "A stories and learning event.",
+   "category": "stories",
+   "start": "2027-01-15T11:15:00-05:00",
+   "end": "2027-01-15T12:00:00-05:00",
+   "allDay": false,
+   "town": "Newton",
+   "venue": "Joanne Langione Dance Center (Washington Street Studio)",
+   "address": "1314 Washington Street, Newton, MA",
+   "ages": null,
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "required",
+   "url": "https://events.communitykangaroo.com/event/78175864/20270115111500",
+   "source": "Community Kangaroo",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "a16d00a26dc316b3",
@@ -1959,7 +2802,7 @@
    "url": "https://wellesleyfreelibrary.libcal.com/event/16929602",
    "source": "Wellesley Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "0e5ecd87ee5cee63",
@@ -1984,7 +2827,54 @@
    "url": "https://newtonfreelibrary.libcal.com/event/18316011",
    "source": "Newton Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "f93b4a826b9994ce",
+   "aliases": [],
+   "title": "Action Wellesley Kids Open Gym",
+   "summary": "Gym time.",
+   "category": "sports",
+   "start": "2027-01-15T15:30:00-05:00",
+   "end": "2027-01-15T17:00:00-05:00",
+   "allDay": false,
+   "town": "Wellesley",
+   "venue": "Action Athletics",
+   "address": "475 Washington Street, Wellesley, MA",
+   "ages": {
+    "min": 5,
+    "max": null
+   },
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "required",
+   "url": "https://events.communitykangaroo.com/event/78257146/20270115153000",
+   "source": "Community Kangaroo",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "ea7adf0bd2c93b09",
+   "aliases": [],
+   "title": "Family Swim",
+   "summary": "Swimming.",
+   "category": "sports",
+   "start": "2027-01-15T16:30:00-05:00",
+   "end": "2027-01-15T17:30:00-05:00",
+   "allDay": false,
+   "town": "Brookline",
+   "venue": "Goldfish Swim School",
+   "address": "20 Webster Place, Brookline, MA",
+   "ages": null,
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "required",
+   "url": "https://events.communitykangaroo.com/event/78109787/20270115163000",
+   "source": "Community Kangaroo",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "846eb498172abfc8",
@@ -2010,7 +2900,7 @@
    "alsoListedBy": [
     "Fig City News"
    ],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "0c90d29f7950efa1",
@@ -2032,7 +2922,7 @@
    "url": "https://events.bc.edu/event/boston-college-mens-hockey-at-providence-761",
    "source": "Boston College Athletics",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "a2e2fb0da9c5f19f",
@@ -2054,7 +2944,7 @@
    "url": "https://www.figcitynews.com/2026/11/newton-theatre-company-amadeus-jan-15-16-22-23-29-30/",
    "source": "Fig City News",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "494f679fc1f84d51",
@@ -2079,7 +2969,7 @@
    "url": "https://wellesleyfreelibrary.libcal.com/event/16973737",
    "source": "Wellesley Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "41eef838eacdf0ac",
@@ -2101,7 +2991,7 @@
    "url": "https://wellesleyfreelibrary.libcal.com/event/17043248",
    "source": "Wellesley Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "238cfd19eebf7125",
@@ -2126,7 +3016,7 @@
    "url": "https://newtonfreelibrary.libcal.com/event/18316056",
    "source": "Newton Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "2971a353ebf689d7",
@@ -2148,7 +3038,7 @@
    "url": "https://www.figcitynews.com/2026/11/newton-free-library-puzzle-swap-jan-16/",
    "source": "Fig City News",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "ee4ef4d65fca1d36",
@@ -2170,7 +3060,7 @@
    "url": "https://wellesleyfreelibrary.libcal.com/event/18306146",
    "source": "Wellesley Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "0079fa51e691e46f",
@@ -2195,7 +3085,7 @@
    "url": "https://needhamma.assabetinteractive.com/calendar/family-craft-2/",
    "source": "Needham Free Public Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "8b8926e239cd6d8d",
@@ -2220,12 +3110,13 @@
    "url": "https://events.communitykangaroo.com/event/78218344/20270116100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "56b6060fcef14d0c",
    "aliases": [
-    "31cf771f01bdc292"
+    "31cf771f01bdc292",
+    "fb5c45a1b125e014"
    ],
    "title": "Belmont World Film Family Festival Day 1 - \"CATURDAY:\" Films About Cats",
    "summary": "A film screening.",
@@ -2247,9 +3138,10 @@
    "url": "https://calendar.time.ly/6hdshlaa/event/78527214/20270116103000",
    "source": "Newton Arts Calendar",
    "alsoListedBy": [
-    "Fig City News"
+    "Fig City News",
+    "Newton Beacon"
    ],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "bac1a208c88e5bd0",
@@ -2274,7 +3166,7 @@
    "url": "https://needhamma.assabetinteractive.com/calendar/russian-reading-circle-12/",
    "source": "Needham Free Public Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "6e243115ad748d35",
@@ -2299,7 +3191,7 @@
    "url": "https://wellesleyfreelibrary.libcal.com/event/16313864",
    "source": "Wellesley Free Library",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "88dc4ff85e1c29ac",
@@ -2321,7 +3213,7 @@
    "url": "https://events.communitykangaroo.com/event/77358856/20270116120000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "7d745691f6a19767",
@@ -2343,7 +3235,7 @@
    "url": "https://www.figcitynews.com/2026/11/newton-theatre-company-amadeus-jan-15-16-22-23-29-30/",
    "source": "Fig City News",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "ad4820e78a9bcb8c",
@@ -2365,7 +3257,7 @@
    "url": "https://events.communitykangaroo.com/event/77781147/20270116140000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "4f8ab7538886ffd0",
@@ -2387,7 +3279,31 @@
    "url": "https://events.bc.edu/event/boston-college-mens-basketball-vs-duke-2797",
    "source": "Boston College Athletics",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "01bce8397bf6b8de",
+   "aliases": [],
+   "title": "Night Public Ice Skating",
+   "summary": "Skating.",
+   "category": "sports",
+   "start": "2027-01-16T19:00:00-05:00",
+   "end": "2027-01-16T20:45:00-05:00",
+   "allDay": false,
+   "town": "Newton",
+   "venue": "Daly Rink",
+   "address": "4 Nonantum Road, Newton, MA",
+   "ages": null,
+   "price": {
+    "kind": "paid",
+    "from": 6.0,
+    "varies": true
+   },
+   "registration": "unknown",
+   "url": "https://events.communitykangaroo.com/event/78234827/20270116190000",
+   "source": "Community Kangaroo",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "8e273af492d71f17",
@@ -2409,7 +3325,7 @@
    "url": "https://www.figcitynews.com/2026/11/newton-theatre-company-amadeus-jan-15-16-22-23-29-30/",
    "source": "Fig City News",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "64abb7f16fca8c9f",
@@ -2431,7 +3347,7 @@
    "url": "https://events.communitykangaroo.com/event/78257144/20270117100000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "813b1a8f62494a06",
@@ -2460,11 +3376,13 @@
    "alsoListedBy": [
     "Fig City News"
    ],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "dadacf04204e3109",
-   "aliases": [],
+   "aliases": [
+    "508228f1a3b927db"
+   ],
    "title": "Maker Workshop Series: Make a Map!",
    "summary": "A workshop.",
    "category": "arts",
@@ -2478,11 +3396,13 @@
    "price": {
     "kind": "unknown"
    },
-   "registration": "unknown",
+   "registration": "none",
    "url": "https://calendar.time.ly/6hdshlaa/event/78546126/20270117110000",
    "source": "Newton Arts Calendar",
-   "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "alsoListedBy": [
+    "Newton Beacon"
+   ],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "ce002ce08a690f4b",
@@ -2504,11 +3424,35 @@
    "url": "https://www.hummingbirdbooks.com/events/sundaystorytime-lyman",
    "source": "Fig City News",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "e902cd01ce76c730",
+   "aliases": [],
+   "title": "Open Air Public Skate (Multiple times)",
+   "summary": "Skating.",
+   "category": "sports",
+   "start": "2027-01-17T12:00:00-05:00",
+   "end": "2027-01-17T18:45:00-05:00",
+   "allDay": false,
+   "town": "Brookline",
+   "venue": "Jack Kirrane Ice Skating Rink",
+   "address": "23 Newton Street, Brookline, MA",
+   "ages": null,
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "required",
+   "url": "https://events.communitykangaroo.com/event/78216796/20270117120000",
+   "source": "Community Kangaroo",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "d368a8c68d2c413a",
-   "aliases": [],
+   "aliases": [
+    "50775ef872c73422"
+   ],
    "title": "Big Blue Blocks",
    "summary": "Building and open play.",
    "category": "stories",
@@ -2525,8 +3469,10 @@
    "registration": "none",
    "url": "https://wellesleyfreelibrary.libcal.com/event/17043159",
    "source": "Wellesley Free Library",
-   "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "alsoListedBy": [
+    "Community Kangaroo"
+   ],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "855fe7681adae318",
@@ -2548,7 +3494,7 @@
    "url": "https://events.communitykangaroo.com/event/77781147/20270117140000",
    "source": "Community Kangaroo",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "3ad293740ed12f19",
@@ -2570,12 +3516,37 @@
    "url": "https://calendar.time.ly/6hdshlaa/event/78543207/20270117150000",
    "source": "Newton Arts Calendar",
    "alsoListedBy": [],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
+  },
+  {
+   "id": "5458ef4199cda6aa",
+   "aliases": [],
+   "title": "Public Ice Skating",
+   "summary": "Skating.",
+   "category": "sports",
+   "start": "2027-01-17T15:00:00-05:00",
+   "end": "2027-01-17T17:45:00-05:00",
+   "allDay": false,
+   "town": "Newton",
+   "venue": "Daly Rink",
+   "address": "4 Nonantum Road, Newton, MA",
+   "ages": null,
+   "price": {
+    "kind": "paid",
+    "from": 6.0,
+    "varies": true
+   },
+   "registration": "unknown",
+   "url": "https://events.communitykangaroo.com/event/78469963/20270117150000",
+   "source": "Community Kangaroo",
+   "alsoListedBy": [],
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   },
   {
    "id": "0559f4d26f297054",
    "aliases": [
-    "da9914dc3b702de2"
+    "da9914dc3b702de2",
+    "e28ab4646ea462b4"
    ],
    "title": "Rock Voices Newton - Community Rock Choir Winter Concert - Celebrating Horn Bands from the 60s, 70s, & 80s",
    "summary": "Live music.",
@@ -2594,9 +3565,10 @@
    "url": "https://calendar.time.ly/6hdshlaa/event/78544707/20270117160000",
    "source": "Newton Arts Calendar",
    "alsoListedBy": [
-    "Fig City News"
+    "Fig City News",
+    "Newton Beacon"
    ],
-   "checkedAt": "2026-12-28T19:09:30-05:00"
+   "checkedAt": "2026-12-28T19:25:22-05:00"
   }
  ]
 }
