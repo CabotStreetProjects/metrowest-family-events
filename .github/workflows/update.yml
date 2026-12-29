@@ -19,6 +19,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main
       - uses: actions/setup-python@v6
         with:
           python-version: "3.13"
@@ -37,10 +39,15 @@ jobs:
           key: state-${{ github.run_id }}
       - name: Publish the list
         run: |
-          cp public/events.json events.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add events.json
-          git commit -m "Update the event list"
-          git pull --rebase
-          git push
+          # Others may have pushed since this run began, so commit onto the newest version.
+          for attempt in 1 2 3; do
+            git fetch -q origin main
+            git checkout -qf -B main origin/main
+            cp public/events.json events.json
+            git add events.json
+            git commit -qm "Update the event list"
+            git push -q origin main && exit 0
+          done
+          exit 1
