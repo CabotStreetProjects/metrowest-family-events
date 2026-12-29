@@ -19,6 +19,7 @@ from .helpers import raw, source
         ("Fiber Craft Club : 4th - 8th", (9, 14)),
         ("Winter Break Camp Grades 4+", (9, None)),
         ("babies who aren't walking yet", (0, 1)),
+        ("crafts for toddlers through age 5", (1, 5)),
         ("fun for all ages", (0, None)),
         ("For tweens and teens", (9, 18)),
         ("Join us on January 8 - 10 for a concert", None),
@@ -104,6 +105,8 @@ def test_category(title, expected):
 
 def test_registration_and_cancellation():
     assert registration_of("No registration required, drop-ins welcome") == "none"
+    assert registration_of("No advance registration required.") == "none"
+    assert registration_of("Advance registration required") == "required"
     assert registration_of("Registration required") == "required"
     assert registration_of("Songs") == "unknown"
     assert is_cancelled(raw(title="CANCELED - Storytime"))

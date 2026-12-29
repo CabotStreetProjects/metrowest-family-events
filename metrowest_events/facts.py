@@ -38,6 +38,8 @@ def ages_of(text: str) -> tuple[int, int | None] | None:
             return int(match[1]), None
     if match := re.search(rf"\b(?:up to age|under(?: age)?|ages? (?:up to|under))\s*{_NUMBER}\b", text, re.I):
         return 0, int(match[1])
+    if match := re.search(rf"\b(babies|infants?|toddlers?)\s+(?:up )?(?:through|to)\s+age\s*{_NUMBER}\b", text, re.I):
+        return _ordered(1 if match[1].lower().startswith("toddler") else 0, int(match[2]))
     if grades := _grades(text):
         return grades
     if re.search(r"\ball ages\b", text, re.I):
@@ -238,7 +240,7 @@ def summary_of(event: RawEvent, category: str | None) -> str:
 
 
 def registration_of(text: str) -> str:
-    if re.search(r"\bno (?:tickets? or )?(?:pre-?)?(?:registration|sign[- ]?up|ticket|rsvp)s?\b[^.]{0,30}(?:required|needed|necessary)|\bregistration (?:is )?not (?:required|needed)|\bdrop[- ]?ins?\b|\bdrop into\b", text, re.I):
+    if re.search(r"\bno (?:tickets? or )?(?:(?:advance|prior) )?(?:pre-?)?(?:registration|sign[- ]?up|ticket|rsvp)s?\b[^.]{0,30}(?:required|needed|necessary)|\bregistration (?:is )?not (?:required|needed)|\bdrop[- ]?ins?\b|\bdrop into\b", text, re.I):
         return "none"
     if re.search(r"\bregist(?:er|ration)\b|\bsign up\b|\brsvp\b|\btickets? (?:is |are )?required\b|\breserve\b", text, re.I):
         return "required"
