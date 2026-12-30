@@ -290,3 +290,15 @@ audience = "kids"
 category = "sports"
 town = "Newton"
 venue = "The Little Gym, 1261 Centre Street, Newton, MA"
+
+# WinterFest, January 22 to 24. Spark Newton's terms allow non-commercial reuse that names it as the source.
+[[source]]
+id = "spark-newton"
+name = "Spark Newton"
+home = "https://sparknewton.org/winterfest/"
+url = "https://raw.githubusercontent.com/CabotStreetProjects/metrowest-family-events/main/newsletters/spark-newton.ics"
+format = "ics"
+priority = 60
+audience = "mixed"
+town = "Newton"
+delay = 0

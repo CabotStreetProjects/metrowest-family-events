@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MetroWest Family Activities//Newsletters//EN
+BEGIN:VEVENT
+UID:spark-newton-20270122-kickoff
+SUMMARY:WinterFest Kickoff: Ice Sculptures and Live Music
+DTSTART;TZID=America/New_York:20270122T173000
+DTEND;TZID=America/New_York:20270122T183000
+LOCATION:Newton Centre Green\, Newton Centre\, MA
+DESCRIPTION:Free and open to all.
+URL:https://sparknewton.org/winterfest/
+END:VEVENT
+BEGIN:VEVENT
+UID:spark-newton-20270123-family-walk
+SUMMARY:Family Winter Walk at Cold Spring Park
+DTSTART;TZID=America/New_York:20270123T100000
+LOCATION:Cold Spring Park\, 1194 Beacon St\, Newton\, MA
+DESCRIPTION:Free event.
+URL:https://sparknewton.org/winterfest/
+END:VEVENT
+BEGIN:VEVENT
+UID:spark-newton-20270123-storytime
+SUMMARY:Storytime with Emilie Boon: We Want Snow
+DTSTART;TZID=America/New_York:20270123T120000
+LOCATION:Newtonville Books\, Newton Centre\, MA
+DESCRIPTION:Free event. Ages 3 to 7.
+URL:https://sparknewton.org/winterfest/
+END:VEVENT
+BEGIN:VEVENT
+UID:spark-newton-20270123-flower-press
+SUMMARY:Flower Press Workshop
+DTSTART;TZID=America/New_York:20270123T130000
+LOCATION:Derby Farm Flowers & Gardens\, Newton Centre\, MA
+DESCRIPTION:Free workshop.
+URL:https://sparknewton.org/winterfest/
+END:VEVENT
+BEGIN:VEVENT
+UID:spark-newton-20270123-lunar-new-year
+SUMMARY:Lunar New Year Performance
+DTSTART;TZID=America/New_York:20270123T140000
+LOCATION:Newton Free Library\, 330 Homer St\, Newton\, MA 02459
+DESCRIPTION:Free performance.
+URL:https://sparknewton.org/winterfest/
+END:VEVENT
+BEGIN:VEVENT
+UID:spark-newton-20270123-winter-crafts
+SUMMARY:Winter Crafts for Kids and Teens
+CATEGORIES:Kids
+DTSTART;TZID=America/New_York:20270123T150000
+LOCATION:Newton Free Library\, 330 Homer St\, Newton\, MA 02459
+DESCRIPTION:Free event.
+URL:https://sparknewton.org/winterfest/
+END:VEVENT
+BEGIN:VEVENT
+UID:spark-newton-20270123-soup-social
+SUMMARY:Community Soup Social
+DTSTART;TZID=America/New_York:20270123T173000
+DTEND;TZID=America/New_York:20270123T190000
+LOCATION:Hyde Community Center\, 90 Lincoln St\, Newton\, MA 02461
+DESCRIPTION:Free event with food from local restaurants.
+URL:https://sparknewton.org/winterfest/
+END:VEVENT
+BEGIN:VEVENT
+UID:spark-newton-20270124-movie
+SUMMARY:Winter Movie Morning
+DTSTART;TZID=America/New_York:20270124T103000
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Free movie.
+URL:https://sparknewton.org/winterfest/
+END:VEVENT
+BEGIN:VEVENT
+UID:spark-newton-20270124-sewing
+SUMMARY:Kids' Sewing Activity
+DTSTART;TZID=America/New_York:20270124T120000
+LOCATION:HipStitch Studio\, Newton\, MA
+DESCRIPTION:Free event.
+URL:https://sparknewton.org/winterfest/
+END:VEVENT
+BEGIN:VEVENT
+UID:spark-newton-20270124-lantern-workshop
+SUMMARY:Shine a Light: Family Lantern Workshop
+DTSTART;TZID=America/New_York:20270124T153000
+DTEND;TZID=America/New_York:20270124T170000
+LOCATION:War Memorial Auditorium at Newton City Hall\, 1000 Commonwealth Ave\, Newton\, MA 02459
+DESCRIPTION:Free workshop.
+URL:https://sparknewton.org/winterfest/
+END:VEVENT
+BEGIN:VEVENT
+UID:spark-newton-20270124-parade
+SUMMARY:Shine a Light Parade
+DTSTART;TZID=America/New_York:20270124T170000
+LOCATION:Newton City Hall\, 1000 Commonwealth Ave\, Newton\, MA 02459
+DESCRIPTION:Free event with handmade lanterns.
+URL:https://sparknewton.org/winterfest/
+END:VEVENT
+END:VCALENDAR
