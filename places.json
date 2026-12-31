@@ -1,1506 +1,1834 @@
 {
- "version": 1,
- "checkedAt": "2026-12-31",
- "places": [
-  {
-   "id": "knot-and-purl",
-   "name": "Knot & Purl",
-   "kind": "Craft studio",
-   "group": "crafts",
-   "town": "Newton",
-   "address": "17 Lincoln Street, 2nd Floor, Newton, MA 02461",
-   "url": "https://knotandpurl.com/",
-   "ages": null,
-   "price": {
-    "kind": "paid",
-    "note": "Open crafting $35 a child"
-   },
-   "registration": "none",
-   "summary": "Pick a project and make it together in Newton Highlands. Drop in Wednesday to Sunday.",
-   "venues": [
-    "Knot & Purl"
-   ],
-   "sources": []
-  },
-  {
-   "id": "kidcasso",
-   "name": "Kidcasso Art Studio",
-   "kind": "Kids' art studio",
-   "group": "crafts",
-   "town": "Newton",
-   "address": "1275 Washington Street, Newton, MA 02465",
-   "url": "https://www.kidcassoart.com/",
-   "ages": null,
-   "price": {
-    "kind": "paid"
-   },
-   "registration": "unknown",
-   "summary": "Art classes for all ages of kids, from messy play in a high chair up to teens.",
-   "venues": [],
-   "sources": []
-  },
-  {
-   "id": "hipstitch-newton",
-   "name": "Hipstitch Newton",
-   "kind": "Sewing studio",
-   "group": "crafts",
-   "town": "Newton",
-   "address": "1276 Washington Street, Newton, MA 02465",
-   "url": "https://www.hipstitchers.com/",
-   "ages": null,
-   "price": {
-    "kind": "paid"
-   },
-   "registration": "required",
-   "summary": "Sewing classes for kids, including ones a parent and child take together.",
-   "venues": [],
-   "sources": []
-  },
-  {
-   "id": "new-art-center",
-   "name": "New Art Center",
-   "kind": "Art school",
-   "group": "crafts",
-   "town": "Newton",
-   "address": "61 Washington Park, Newton, MA 02460",
-   "url": "https://newartcenter.org/childrens-classes/",
-   "ages": {
-    "min": 5,
-    "max": null
-   },
-   "price": {
-    "kind": "paid"
-   },
-   "registration": "required",
-   "summary": "Art classes for grades K to 5, plus camps in school vacations and teen classes.",
-   "venues": [],
-   "sources": []
-  },
-  {
-   "id": "little-beats",
-   "name": "Little Beats",
-   "kind": "Music and movement studio",
-   "group": "music",
-   "town": "Newton",
-   "address": "94 Rowe Street, Newton, MA 02466",
-   "url": "https://www.littlebeatstda.com/",
-   "ages": {
-    "min": 0,
-    "max": 5
-   },
-   "price": {
-    "kind": "paid"
-   },
-   "registration": "unknown",
-   "summary": "Dance, music, art and tumbling classes for babies, toddlers and preschoolers.",
-   "venues": [],
-   "sources": []
-  },
-  {
-   "id": "west-newton-cinema",
-   "name": "West Newton Cinema",
-   "kind": "Movie theater",
-   "group": "shows",
-   "town": "Newton",
-   "address": "1296 Washington Street, Newton, MA 02465",
-   "url": "https://www.westnewtoncinema.com/",
-   "ages": null,
-   "price": {
-    "kind": "paid"
-   },
-   "registration": "unknown",
-   "summary": "Neighborhood movie theater with family films and special community screenings.",
-   "venues": [
-    "West Newton Cinema"
-   ],
-   "sources": [
-    "West Newton Cinema"
-   ]
-  },
-  {
-   "id": "little-gym-newton",
-   "name": "The Little Gym of Newton Centre",
-   "kind": "Kids' gym",
-   "group": "sports",
-   "town": "Newton",
-   "address": "1261 Centre Street, Newton, MA 02459",
-   "url": "https://www.thelittlegym.com/massachusetts-newton-centre/",
-   "ages": {
-    "min": 0,
-    "max": 12
-   },
-   "price": {
-    "kind": "paid"
-   },
-   "registration": "required",
-   "summary": "Gymnastics and movement classes, from babies with a parent up to age 12.",
-   "venues": [],
-   "sources": [
-    "The Little Gym of Newton Centre"
-   ]
-  },
-  {
-   "id": "my-gym-newton",
-   "name": "My Gym Newton",
-   "kind": "Kids' gym",
-   "group": "sports",
-   "town": "Newton",
-   "address": "88 Needham Street, Newton, MA 02461",
-   "url": "https://www.mygym.com/newton",
-   "ages": {
-    "min": 0,
-    "max": 10
-   },
-   "price": {
-    "kind": "paid",
-    "note": "One-week guest pass $29"
-   },
-   "registration": "required",
-   "summary": "Gym classes and free play for babies through age 10. The guest pass is a way to try it.",
-   "venues": [
-    "My Gym"
-   ],
-   "sources": []
-  },
-  {
-   "id": "energy-gymnastics",
-   "name": "Energy Fitness & Gymnastics",
-   "kind": "Gymnastics gym",
-   "group": "sports",
-   "town": "Newton",
-   "address": "70 Jaconnet Street, Newton, MA 02461",
-   "url": "http://energyfitnessgym.com/",
-   "ages": null,
-   "price": {
-    "kind": "paid"
-   },
-   "registration": "unknown",
-   "summary": "Gymnastics classes just off Needham Street, with Play Time for crawlers up to age 6.",
-   "venues": [
-    "Energy Gymnastics"
-   ],
-   "sources": []
-  },
-  {
-   "id": "exxcel",
-   "name": "Exxcel Gymnastics & Climbing",
-   "kind": "Gymnastics and climbing gym",
-   "group": "sports",
-   "town": "Newton",
-   "address": "88 Wells Avenue, Newton, MA 02459",
-   "url": "https://www.exxcel.net/",
-   "ages": null,
-   "price": {
-    "kind": "paid"
-   },
-   "registration": "unknown",
-   "summary": "Gymnastics and climbing under one roof, with classes from preschool up.",
-   "venues": [],
-   "sources": []
-  },
-  {
-   "id": "jcc-newton",
-   "name": "JCC Greater Boston",
-   "kind": "Community center",
-   "group": "sports",
-   "town": "Newton",
-   "address": "333 Nahanton Street, Newton, MA 02459",
-   "url": "https://www.bostonjcc.org/",
-   "ages": null,
-   "price": {
-    "kind": "mixed",
-    "note": "Some events free; classes cost"
-   },
-   "registration": "unknown",
-   "summary": "Swim lessons, kids' classes and family events at the Leventhal-Sidman JCC. Everyone is welcome.",
-   "venues": [
-    "Leventhal-Sidman JCC"
-   ],
-   "sources": [
-    "JCC Greater Boston"
-   ]
-  },
-  {
-   "id": "west-suburban-ymca",
-   "name": "West Suburban YMCA",
-   "kind": "Community center",
-   "group": "sports",
-   "town": "Newton",
-   "address": "276 Church Street, Newton, MA 02458",
-   "url": "https://wsymca.org/",
-   "ages": null,
-   "price": {
-    "kind": "paid",
-    "note": "Youth day pass $15"
-   },
-   "registration": "unknown",
-   "summary": "Pool, gym and kids' programs near Newton Corner. Day passes for non-members.",
-   "venues": [
-    "West Suburban YMCA (Church Street)"
-   ],
-   "sources": []
-  },
-  {
-   "id": "daly-rink",
-   "name": "Daly Rink",
-   "kind": "Ice rink",
-   "group": "sports",
-   "town": "Newton",
-   "address": "1 Nonantum Road, Newton, MA 02458",
-   "url": "https://dalyrink.org/public-skating",
-   "ages": null,
-   "price": {
-    "kind": "paid",
-    "note": "Kids $6, adults $8, skates $8"
-   },
-   "registration": "none",
-   "summary": "Public skating by the Charles River. Cards only, and check the calendar for weekend times.",
-   "venues": [
-    "Daly Rink"
-   ],
-   "sources": []
-  },
-  {
-   "id": "newton-library",
-   "name": "Newton Free Library",
-   "kind": "Public library",
-   "group": "stories",
-   "town": "Newton",
-   "address": "330 Homer Street, Newton, MA 02459",
-   "url": "https://newtonfreelibrary.libcal.com/",
-   "ages": {
-    "min": 0,
-    "max": null
-   },
-   "price": {
-    "kind": "free"
-   },
-   "registration": "none",
-   "summary": "Storytimes, crafts, films and concerts for kids of every age.",
-   "venues": [
-    "Newton Free Library"
-   ],
-   "sources": [
-    "Newton Free Library"
-   ]
-  },
-  {
-   "id": "hummingbird-books",
-   "name": "Hummingbird Books",
-   "kind": "Bookstore",
-   "group": "stories",
-   "town": "Newton",
-   "address": "55 Boylston Street, Suite 5510, Newton, MA 02467",
-   "url": "https://www.hummingbirdbooks.com/",
-   "ages": null,
-   "price": {
-    "kind": "mixed",
-    "note": "Free to browse"
-   },
-   "registration": "none",
-   "summary": "Bookstore with a big indoor tree in the kids' corner, and Sunday storytimes.",
-   "venues": [
-    "Hummingbird Books"
-   ],
-   "sources": []
-  },
-  {
-   "id": "newton-community-farm",
-   "name": "Newton Community Farm",
-   "kind": "Working farm",
-   "group": "play",
-   "town": "Newton",
-   "address": "303 Nahanton Street, Newton, MA 02459",
-   "url": "https://www.newtoncommunityfarm.org/visit",
-   "ages": null,
-   "price": {
-    "kind": "mixed",
-    "note": "Open grounds; classes cost"
-   },
-   "registration": "none",
-   "summary": "Working vegetable farm to stroll, open dawn to dusk. Kids' classes in the growing season.",
-   "venues": [],
-   "sources": [],
-   "note": "Farm stand is closed for winter"
-  },
-  {
-   "id": "hemlock-gorge",
-   "name": "Hemlock Gorge and Echo Bridge",
-   "kind": "Nature walk",
-   "group": "sports",
-   "town": "Newton",
-   "address": "Hamilton Place, Newton, MA 02464",
-   "url": "https://mass.gov/locations/hemlock-gorge-reservation",
-   "ages": null,
-   "price": {
-    "kind": "free"
-   },
-   "registration": "none",
-   "summary": "Short riverside walk to a high stone bridge. Stand beneath it and shout for the echo.",
-   "venues": [],
-   "sources": []
-  },
-  {
-   "id": "jackson-homestead",
-   "name": "Jackson Homestead and Museum",
-   "kind": "History museum",
-   "group": "culture",
-   "town": "Newton",
-   "address": "527 Washington Street, Newton, MA 02458",
-   "url": "https://www.historicnewton.org/",
-   "ages": null,
-   "price": {
-    "kind": "mixed",
-    "note": "Free first weekend of the month"
-   },
-   "registration": "unknown",
-   "summary": "Newton's history in an 1809 house, open Sundays, with some hands-on family workshops.",
-   "venues": [
-    "Jackson Homestead and Museum",
-    "Jackson Homestead"
-   ],
-   "sources": []
-  },
-  {
-   "id": "durant-kenrick",
-   "name": "Durant-Kenrick House and Grounds",
-   "kind": "Historic house",
-   "group": "culture",
-   "town": "Newton",
-   "address": "286 Waverley Avenue, Newton, MA 02458",
-   "url": "https://www.historicnewton.org/",
-   "ages": null,
-   "price": {
-    "kind": "mixed",
-    "note": "Free first weekend of the month"
-   },
-   "registration": "unknown",
-   "summary": "A 1700s farmhouse and garden to explore, open Saturdays.",
-   "venues": [
-    "Durant-Kenrick House and Grounds"
-   ],
-   "sources": []
-  },
-  {
-   "id": "scandinavian-center",
-   "name": "Scandinavian Cultural Center",
-   "kind": "Cultural center",
-   "group": "culture",
-   "town": "Newton",
-   "address": "206 Waltham Street, Newton, MA 02465",
-   "url": "https://scandicenter.org/",
-   "ages": null,
-   "price": {
-    "kind": "mixed",
-    "note": "Some events free"
-   },
-   "registration": "unknown",
-   "summary": "Nordic storytimes, crafts and holiday celebrations in West Newton.",
-   "venues": [
-    "Scandinavian Cultural Center"
-   ],
-   "sources": [
-    "Scandinavian Cultural Center"
-   ]
-  },
-  {
-   "id": "temple-shalom",
-   "name": "Temple Shalom",
-   "kind": "Synagogue with family programs",
-   "group": "culture",
-   "town": "Newton",
-   "address": "175 Temple Street, Newton, MA 02465",
-   "url": "https://www.templeshalom.org/fwyc",
-   "ages": null,
-   "price": {
-    "kind": "unknown"
-   },
-   "registration": "required",
-   "summary": "Little Explorers playtime on Sundays and Shabbat mornings for young families. No membership needed.",
-   "venues": [],
-   "sources": []
-  },
-  {
-   "id": "temple-beth-avodah",
-   "name": "Temple Beth Avodah",
-   "kind": "Synagogue with family programs",
-   "group": "culture",
-   "town": "Newton",
-   "address": "45 Puddingstone Lane, Newton, MA 02459",
-   "url": "https://www.bethavodah.org/",
-   "ages": null,
-   "price": {
-    "kind": "mixed",
-    "note": "Holiday kids' programs often free"
-   },
-   "registration": "unknown",
-   "summary": "Children's holiday programs and an early learning center. Check the calendar for dates.",
-   "venues": [],
-   "sources": []
-  },
-  {
-   "id": "fuusn",
-   "name": "FUUSN, Unitarian Universalist church",
-   "kind": "Church with kids' programs",
-   "group": "culture",
-   "town": "Newton",
-   "address": "1326 Washington Street, Newton, MA 02465",
-   "url": "https://www.fuusn.org/",
-   "ages": null,
-   "price": {
-    "kind": "unknown"
-   },
-   "registration": "unknown",
-   "summary": "Sunday children's programs, childcare and community events in West Newton.",
-   "venues": [],
-   "sources": [
-    "FUUSN"
-   ]
-  },
-  {
-   "id": "cabots",
-   "name": "Cabot's Ice Cream & Restaurant",
-   "kind": "Ice cream parlor",
-   "group": "food",
-   "town": "Newton",
-   "address": "743 Washington Street, Newton, MA 02460",
-   "url": "https://www.cabots.com/",
-   "ages": null,
-   "price": {
-    "kind": "paid"
-   },
-   "registration": "none",
-   "summary": "Classic Newtonville ice cream parlor with big sundaes and breakfast all day.",
-   "venues": [],
-   "sources": []
-  },
-  {
-   "id": "puppet-showplace",
-   "name": "Puppet Showplace Theater",
-   "kind": "Puppet theater",
-   "group": "shows",
-   "town": "Brookline",
-   "address": "32 Station Street, Brookline, MA 02445",
-   "url": "https://www.puppetshowplace.org/calendar",
-   "ages": null,
-   "price": {
-    "kind": "paid",
-    "note": "Tickets about $18 plus fee"
-   },
-   "registration": "required",
-   "summary": "Puppet shows for families nearly every weekend. Each show lists its best ages.",
-   "venues": [
-    "Puppet Showplace Theater"
-   ],
-   "sources": [
-    "Puppet Showplace Theater"
-   ]
-  },
-  {
-   "id": "coolidge-corner-theatre",
-   "name": "Coolidge Corner Theatre",
-   "kind": "Movie theater",
-   "group": "shows",
-   "town": "Brookline",
-   "address": "290 Harvard Street, Brookline, MA 02446",
-   "url": "https://coolidge.org/programs/kids-shows",
-   "ages": null,
-   "price": {
-    "kind": "paid",
-    "note": "Kids' films about $9.50"
-   },
-   "registration": "unknown",
-   "summary": "Weekend morning films and live acts for kids in a grand old movie house.",
-   "venues": [
-    "Coolidge Corner Theatre"
-   ],
-   "sources": [
-    "Coolidge Corner Theatre"
-   ]
-  },
-  {
-   "id": "hipstitch-brookline",
-   "name": "Hipstitch Brookline",
-   "kind": "Sewing studio",
-   "group": "crafts",
-   "town": "Brookline",
-   "address": "194 Washington Street, Brookline, MA 02445",
-   "url": "https://www.hipstitchers.com/",
-   "ages": null,
-   "price": {
-    "kind": "paid"
-   },
-   "registration": "required",
-   "summary": "Sewing for kids, including parent-and-child classes, in Brookline Village.",
-   "venues": [
-    "Hipstitch"
-   ],
-   "sources": []
-  },
-  {
-   "id": "clay-room",
-   "name": "The Clay Room",
-   "kind": "Pottery painting studio",
-   "group": "crafts",
-   "town": "Brookline",
-   "address": "1408 Beacon Street, Brookline, MA 02446",
-   "url": "https://clayroom.com/",
-   "ages": {
-    "min": 0,
-    "max": null
-   },
-   "price": {
-    "kind": "paid",
-    "note": "Painting from $10.70"
-   },
-   "registration": "unknown",
-   "summary": "Choose a piece of pottery and paint it. Booking ahead is wise on weekends.",
-   "venues": [],
-   "sources": []
-  },
-  {
-   "id": "brookline-arts-center",
-   "name": "Brookline Arts Center",
-   "kind": "Art school",
-   "group": "crafts",
-   "town": "Brookline",
-   "address": "86 Monmouth Street, Brookline, MA 02446",
-   "url": "https://brooklineartscenter.org/",
-   "ages": null,
-   "price": {
-    "kind": "paid"
-   },
-   "registration": "required",
-   "summary": "Kids' and teens' art classes, with programs in school vacations.",
-   "venues": [],
-   "sources": []
-  },
-  {
-   "id": "viking-open-play",
-   "name": "Viking Activity Center",
-   "kind": "Indoor play space",
-   "group": "play",
-   "town": "Brookline",
-   "address": "143 Cypress Street, Brookline, MA 02445",
-   "url": "https://www.vikingcamps.com/activity-center/open-play/",
-   "ages": {
-    "min": 0,
-    "max": 5
-   },
-   "price": {
-    "kind": "paid",
-    "note": "5 visits for $80"
-   },
-   "registration": "none",
-   "summary": "Drop-in play for ages 6 months to 5, shoes off, with a grown-up along.",
-   "venues": [],
-   "sources": []
-  },
-  {
-   "id": "rock-spot-brookline",
-   "name": "Rock Spot Climbing",
-   "kind": "Climbing gym",
-   "group": "sports",
-   "town": "Brookline",
-   "address": "880B Commonwealth Avenue, Brookline, MA 02446",
-   "url": "https://rockspotclimbing.com/locations/ma/brookline/",
-   "ages": null,
-   "price": {
-    "kind": "paid",
-    "note": "Day pass $33 with gear"
-   },
-   "registration": "unknown",
-   "summary": "Indoor climbing with youth programs and a Toddler Time.",
-   "venues": [],
-   "sources": []
-  },
-  {
-   "id": "kirrane-rink",
-   "name": "Jack Kirrane Ice Skating Rink",
-   "kind": "Outdoor ice rink",
-   "group": "sports",
-   "town": "Brookline",
-   "address": "23 Newton Street, Brookline, MA 02445",
-   "url": "https://www.newenglandparkguide.com/parks/larz-anderson-park/ice-skating",
-   "ages": null,
-   "price": {
-    "kind": "paid",
-    "note": "Kids about $6 to $8"
-   },
-   "registration": "none",
-   "summary": "Outdoor winter skating at the top of Larz Anderson Park.",
-   "venues": [
-    "Jack Kirrane Ice Skating Rink"
-   ],
-   "sources": []
-  },
-  {
-   "id": "goldfish-brookline",
-   "name": "Goldfish Swim School Brookline",
-   "kind": "Swim school",
-   "group": "sports",
-   "town": "Brookline",
-   "address": "20 Webster Place, Brookline, MA 02445",
-   "url": "https://goldfishswimschool.com/",
-   "ages": {
-    "min": 0,
-    "max": 12
-   },
-   "price": {
-    "kind": "paid"
-   },
-   "registration": "required",
-   "summary": "Warm-water swim lessons for babies through age 12, plus family swims.",
-   "venues": [
-    "Goldfish Swim School"
-   ],
-   "sources": []
-  },
-  {
-   "id": "larz-anderson-auto-museum",
-   "name": "Larz Anderson Auto Museum",
-   "kind": "Car museum",
-   "group": "culture",
-   "town": "Brookline",
-   "address": "15 Newton Street, Brookline, MA 02445",
-   "url": "https://larzanderson.org/plan-your-visit",
-   "ages": null,
-   "price": {
-    "kind": "paid",
-    "note": "Under 6 free, ages 6 to 12 $10"
-   },
-   "registration": "none",
-   "summary": "Early cars in a castle-like carriage house, with a park to run around in outside.",
-   "venues": [],
-   "sources": []
-  },
-  {
-   "id": "allandale-farm",
-   "name": "Allandale Farm",
-   "kind": "Working farm",
-   "group": "food",
-   "town": "Brookline",
-   "address": "259 Allandale Road, Brookline, MA 02467",
-   "url": "https://www.allandalefarm.com/",
-   "ages": null,
-   "price": {
-    "kind": "mixed",
-    "note": "Free to visit; food and camps cost"
-   },
-   "registration": "none",
-   "summary": "Working farm with a farmstand, seasonal events and a summer program for ages 4 to 12.",
-   "venues": [],
-   "sources": [],
-   "note": "Shorter hours in winter"
-  },
-  {
-   "id": "turtle-books",
-   "name": "Turtle Books",
-   "kind": "Children's bookstore",
-   "group": "stories",
-   "town": "Brookline",
-   "address": "224 Washington Street, Brookline, MA 02445",
-   "url": "https://turtlebooks.store/",
-   "ages": null,
-   "price": {
-    "kind": "mixed",
-    "note": "Free to browse"
-   },
-   "registration": "none",
-   "summary": "Children's bookstore with storytime play groups most weeks.",
-   "venues": [
-    "Turtle Books"
-   ],
-   "sources": [
-    "Turtle Books"
-   ]
-  },
-  {
-   "id": "brookline-library",
-   "name": "Public Library of Brookline",
-   "kind": "Public library",
-   "group": "stories",
-   "town": "Brookline",
-   "address": "361 Washington Street, Brookline, MA 02445",
-   "url": "https://brooklinelibrary.libcal.com/",
-   "ages": {
-    "min": 0,
-    "max": null
-   },
-   "price": {
-    "kind": "free"
-   },
-   "registration": "none",
-   "summary": "Storytimes in several languages, playtimes and crafts across three branches.",
-   "venues": [
-    "Public Library of Brookline",
-    "Public Library of Brookline, Coolidge Corner",
-    "Brookline Public Library - Brookline Village Branch"
-   ],
-   "sources": [
-    "Public Library of Brookline"
-   ]
-  },
-  {
-   "id": "eureka-puzzles",
-   "name": "Eureka! Puzzles & Games",
-   "kind": "Game and puzzle shop",
-   "group": "play",
-   "town": "Brookline",
-   "address": "1355 Beacon Street, Brookline, MA 02446",
-   "url": "https://eurekapuzzles.com/",
-   "ages": null,
-   "price": {
-    "kind": "mixed",
-    "note": "Free to browse"
-   },
-   "registration": "none",
-   "summary": "Puzzle and board game shop with after-school and vacation game programs for older kids.",
-   "venues": [],
-   "sources": []
-  },
-  {
-   "id": "volante-farms",
-   "name": "Volante Farms",
-   "kind": "Farm and ice cream stand",
-   "group": "food",
-   "town": "Needham",
-   "address": "292 Forest Street, Needham, MA 02492",
-   "url": "https://shop.volantefarms.com/",
-   "ages": null,
-   "price": {
-    "kind": "mixed",
-    "note": "Free to visit; food and workshops cost"
-   },
-   "registration": "none",
-   "summary": "Farmstand, ice cream and greenhouse workshops at a family farm.",
-   "venues": [],
-   "sources": []
-  },
-  {
-   "id": "needham-bowl",
-   "name": "Needham Bowlaway",
-   "kind": "Bowling alley",
-   "group": "sports",
-   "town": "Needham",
-   "address": "16 Chestnut Street, Needham, MA 02492",
-   "url": "https://needhambowl.com/",
-   "ages": {
-    "min": 4,
-    "max": null
-   },
-   "price": {
-    "kind": "paid",
-    "note": "$36 a lane per hour, shoes $3"
-   },
-   "registration": "unknown",
-   "summary": "Neighborhood bowling with bumpers for young players at no extra cost.",
-   "venues": [],
-   "sources": []
-  },
-  {
-   "id": "goldfish-needham",
-   "name": "Goldfish Swim School Needham",
-   "kind": "Swim school",
-   "group": "sports",
-   "town": "Needham",
-   "address": "45 Fourth Avenue, Needham, MA 02494",
-   "url": "https://goldfishswimschool.com/needham/",
-   "ages": {
-    "min": 0,
-    "max": 12
-   },
-   "price": {
-    "kind": "paid",
-    "note": "Family swim $10 each, $30 a family"
-   },
-   "registration": "required",
-   "summary": "Swim lessons from 4 months to age 12, and family swims in a warm pool.",
-   "venues": [
-    "Goldfish Swim School"
-   ],
-   "sources": []
-  },
-  {
-   "id": "charles-river-ymca",
-   "name": "Charles River YMCA",
-   "kind": "Community center",
-   "group": "sports",
-   "town": "Needham",
-   "address": "380 Chestnut Street, Needham, MA 02492",
-   "url": "https://ymcaboston.org/charlesriver",
-   "ages": null,
-   "price": {
-    "kind": "mixed",
-    "note": "Some family events free"
-   },
-   "registration": "unknown",
-   "summary": "Swimming, youth sports and family events. Ask about a day pass.",
-   "venues": [
-    "Charles River YMCA"
-   ],
-   "sources": []
-  },
-  {
-   "id": "nicoles-art-spot",
-   "name": "Nicole's Art Spot",
-   "kind": "Kids' art studio",
-   "group": "crafts",
-   "town": "Needham",
-   "address": "31 Thorpe Road, Needham, MA 02494",
-   "url": "https://nicolesartspot.com/",
-   "ages": null,
-   "price": {
-    "kind": "paid"
-   },
-   "registration": "required",
-   "summary": "Small-group art classes for kids after school and on Saturday mornings.",
-   "venues": [],
-   "sources": []
-  },
-  {
-   "id": "needham-library",
-   "name": "Needham Free Public Library",
-   "kind": "Public library",
-   "group": "stories",
-   "town": "Needham",
-   "address": "1139 Highland Avenue, Needham, MA 02494",
-   "url": "https://needhamma.assabetinteractive.com/calendar/",
-   "ages": {
-    "min": 0,
-    "max": null
-   },
-   "price": {
-    "kind": "free"
-   },
-   "registration": "none",
-   "summary": "Storytimes, dance and craft programs for kids.",
-   "venues": [
-    "Needham Free Public Library"
-   ],
-   "sources": [
-    "Needham Free Public Library"
-   ]
-  },
-  {
-   "id": "cutler-park",
-   "name": "Cutler Park Reservation",
-   "kind": "Nature walk",
-   "group": "sports",
-   "town": "Needham",
-   "address": "84 Kendrick Street, Needham, MA 02494",
-   "url": "https://mass.gov/locations/cutler-park-reservation",
-   "ages": null,
-   "price": {
-    "kind": "free"
-   },
-   "registration": "none",
-   "summary": "Easy 1.5-mile loop around Kendrick Pond, with herons to spot. Free parking.",
-   "venues": [],
-   "sources": []
-  },
-  {
-   "id": "waltham-library",
-   "name": "Waltham Public Library",
-   "kind": "Public library",
-   "group": "stories",
-   "town": "Waltham",
-   "address": "735 Main Street, Waltham, MA 02451",
-   "url": "https://waltham.assabetinteractive.com/calendar/",
-   "ages": {
-    "min": 0,
-    "max": null
-   },
-   "price": {
-    "kind": "free"
-   },
-   "registration": "none",
-   "summary": "Storytimes and children's programs, including sensory-friendly ones.",
-   "venues": [
-    "Waltham Public Library"
-   ],
-   "sources": [
-    "Waltham Public Library"
-   ]
-  },
-  {
-   "id": "adventure-nest",
-   "name": "Adventure Nest Indoor Play",
-   "kind": "Indoor play space",
-   "group": "play",
-   "town": "Waltham",
-   "address": "36 Warren Street, Waltham, MA 02453",
-   "url": "https://www.adventurenest.org/",
-   "ages": {
-    "min": 1,
-    "max": 6
-   },
-   "price": {
-    "kind": "paid",
-    "note": "4 visits for $90"
-   },
-   "registration": "unknown",
-   "summary": "Indoor playground for ages 1 to 6. Walk in if there is room; booking is safer.",
-   "venues": [],
-   "sources": []
-  },
-  {
-   "id": "charles-river-museum",
-   "name": "Charles River Museum",
-   "kind": "Science and history museum",
-   "group": "play",
-   "town": "Waltham",
-   "address": "154 Moody Street, Waltham, MA 02453",
-   "url": "https://www.charlesrivermuseum.org/",
-   "ages": null,
-   "price": {
-    "kind": "paid",
-    "note": "Under 6 free, ages 6 to 17 $5"
-   },
-   "registration": "none",
-   "summary": "Old machines, inventions and robot events in a riverside mill. Open Wednesday to Saturday.",
-   "venues": [],
-   "sources": [
-    "Charles River Museum"
-   ]
-  },
-  {
-   "id": "waltham-rink",
-   "name": "Veterans Memorial Skating Rink",
-   "kind": "Ice rink",
-   "group": "sports",
-   "town": "Waltham",
-   "address": "295 Totten Pond Road, Waltham, MA 02451",
-   "url": "https://www.city.waltham.ma.us/1946/Veterans-Memorial-Skating-Rink",
-   "ages": null,
-   "price": {
-    "kind": "paid",
-    "note": "Kids $6, adults $10, cash only"
-   },
-   "registration": "none",
-   "summary": "Public skating Friday nights and weekend afternoons through February.",
-   "venues": [
-    "Veterans Memorial Skating Rink"
-   ],
-   "sources": []
-  },
-  {
-   "id": "central-rock-waltham",
-   "name": "Central Rock Gym Waltham",
-   "kind": "Climbing gym",
-   "group": "sports",
-   "town": "Waltham",
-   "address": "411 Waverley Oaks Road, Waltham, MA 02452",
-   "url": "https://centralrockgym.com/waltham/",
-   "ages": null,
-   "price": {
-    "kind": "paid"
-   },
-   "registration": "unknown",
-   "summary": "Big indoor climbing gym. Check the site for kids' passes and age rules.",
-   "venues": [],
-   "sources": []
-  },
-  {
-   "id": "gore-place",
-   "name": "Gore Place",
-   "kind": "Historic estate and farm",
-   "group": "play",
-   "town": "Waltham",
-   "address": "52 Gore Street, Waltham, MA 02453",
-   "url": "https://goreplace.org/visit",
-   "ages": null,
-   "price": {
-    "kind": "mixed",
-    "note": "Grounds free; tours cost"
-   },
-   "registration": "none",
-   "summary": "Wide lawns and a small working farm with rare sheep, open dawn to dusk.",
-   "venues": [],
-   "sources": []
-  },
-  {
-   "id": "prospect-hill-park",
-   "name": "Prospect Hill Park",
-   "kind": "City park",
-   "group": "sports",
-   "town": "Waltham",
-   "address": "314 Totten Pond Road, Waltham, MA 02451",
-   "url": "https://www.city.waltham.ma.us/1880/Parks-Facilities",
-   "ages": null,
-   "price": {
-    "kind": "free"
-   },
-   "registration": "none",
-   "summary": "Hilltop trails and a playground, with views toward Boston.",
-   "venues": [
-    "Prospect Hill Park"
-   ],
-   "sources": []
-  },
-  {
-   "id": "waltham-universal-playground",
-   "name": "Waltham Universal Playground",
-   "kind": "Playground",
-   "group": "sports",
-   "town": "Waltham",
-   "address": "200 Trapelo Road, Waltham, MA 02452",
-   "url": "https://www.city.waltham.ma.us/1888/Universal-Playground",
-   "ages": null,
-   "price": {
-    "kind": "free"
-   },
-   "registration": "none",
-   "summary": "Large playground built so children of all abilities can play. It can get busy.",
-   "venues": [],
-   "sources": []
-  },
-  {
-   "id": "painting-place",
-   "name": "The Painting Place",
-   "kind": "Pottery painting studio",
-   "group": "crafts",
-   "town": "Wellesley",
-   "address": "380 Washington Street, Wellesley, MA 02481",
-   "url": "https://www.paintingplace4fun.com/",
-   "ages": null,
-   "price": {
-    "kind": "paid",
-    "note": "Pottery from $24.99"
-   },
-   "registration": "none",
-   "summary": "Walk in to paint pottery, make candles or slime, or mine for gems.",
-   "venues": [],
-   "sources": []
-  },
-  {
-   "id": "action-athletics",
-   "name": "Action Athletics",
-   "kind": "Ninja gym",
-   "group": "sports",
-   "town": "Wellesley",
-   "address": "475 Washington Street, Wellesley, MA 02482",
-   "url": "https://www.action-athletics.com/wellesley-home.html",
-   "ages": {
-    "min": 3,
-    "max": null
-   },
-   "price": {
-    "kind": "paid",
-    "note": "Open gym about $30"
-   },
-   "registration": "required",
-   "summary": "Ninja-style obstacle gym with classes and a weekend family open gym.",
-   "venues": [
-    "Action Athletics"
-   ],
-   "sources": []
-  },
-  {
-   "id": "wellesley-library",
-   "name": "Wellesley Free Library",
-   "kind": "Public library",
-   "group": "stories",
-   "town": "Wellesley",
-   "address": "530 Washington Street, Wellesley, MA 02482",
-   "url": "https://wellesleyfreelibrary.libcal.com/",
-   "ages": {
-    "min": 0,
-    "max": null
-   },
-   "price": {
-    "kind": "free"
-   },
-   "registration": "none",
-   "summary": "Storytimes most days and a lively children's room with a play area.",
-   "venues": [
-    "Wellesley Free Library"
-   ],
-   "sources": [
-    "Wellesley Free Library"
-   ]
-  },
-  {
-   "id": "global-flora",
-   "name": "Wellesley College Botanic Gardens",
-   "kind": "Greenhouse and gardens",
-   "group": "play",
-   "town": "Wellesley",
-   "address": "106 Central Street, Wellesley, MA 02481",
-   "url": "https://www.wellesley.edu/about-us/offices-departments/wellesley-college-botanic-gardens/visit/visitor-faqs",
-   "ages": null,
-   "price": {
-    "kind": "free"
-   },
-   "registration": "none",
-   "summary": "Desert and jungle plants in a warm greenhouse, plus outdoor gardens. Check greenhouse hours.",
-   "venues": [],
-   "sources": []
-  },
-  {
-   "id": "weezies-garden",
-   "name": "Weezie's Garden at Elm Bank",
-   "kind": "Children's garden",
-   "group": "play",
-   "town": "Wellesley",
-   "address": "900 Washington Street, Wellesley, MA 02482",
-   "url": "https://www.masshort.org/",
-   "ages": null,
-   "price": {
-    "kind": "unknown"
-   },
-   "registration": "unknown",
-   "summary": "A garden made for children to explore, inside the Garden at Elm Bank.",
-   "venues": [],
-   "sources": [],
-   "note": "Closed until April 1"
-  },
-  {
-   "id": "newtonville-books",
-   "name": "Newtonville Books",
-   "kind": "Bookstore",
-   "group": "stories",
-   "town": "Newton",
-   "address": "10 Langley Road, Newton, MA 02459",
-   "url": "https://newtonvillebooks.com/",
-   "ages": null,
-   "price": {
-    "kind": "mixed",
-    "note": "Free to browse"
-   },
-   "registration": "none",
-   "summary": "Independent bookstore in Newton Centre with a kids' section and author events.",
-   "venues": [
-    "Newtonville Books"
-   ],
-   "sources": []
-  },
-  {
-   "id": "brookline-booksmith",
-   "name": "Brookline Booksmith",
-   "kind": "Bookstore with storytimes",
-   "group": "stories",
-   "town": "Brookline",
-   "address": "279 Harvard Street, Brookline, MA 02446",
-   "url": "https://brooklinebooksmith.com/",
-   "ages": null,
-   "price": {
-    "kind": "mixed",
-    "note": "Free to browse"
-   },
-   "registration": "unknown",
-   "summary": "Big Coolidge Corner bookstore with story time on some Sunday mornings.",
-   "venues": [
-    "Brookline Booksmith"
-   ],
-   "sources": [],
-   "note": "Story time is for ages 4 to 8. Check the store's calendar for dates."
-  },
-  {
-   "id": "book-shop-of-needham",
-   "name": "The Book Shop of Needham",
-   "kind": "Bookstore with storytimes",
-   "group": "stories",
-   "town": "Needham",
-   "address": "283 Chestnut Street, Needham, MA 02492",
-   "url": "https://www.thebookshopofneedham.com/",
-   "ages": null,
-   "price": {
-    "kind": "mixed",
-    "note": "Free to browse"
-   },
-   "registration": "unknown",
-   "summary": "Neighborhood bookstore with a children's den and Sunday storytime at 11 AM.",
-   "venues": [
-    "The Book Shop of Needham"
-   ],
-   "sources": []
-  },
-  {
-   "id": "wellesley-books",
-   "name": "Wellesley Books",
-   "kind": "Bookstore",
-   "group": "stories",
-   "town": "Wellesley",
-   "address": "82 Central Street, Wellesley, MA 02482",
-   "url": "https://www.wellesleybooks.com/",
-   "ages": null,
-   "price": {
-    "kind": "mixed",
-    "note": "Free to browse"
-   },
-   "registration": "none",
-   "summary": "Independent bookstore with children's books and visits from kids' authors.",
-   "venues": [
-    "Wellesley Books"
-   ],
-   "sources": []
-  },
-  {
-   "id": "more-than-words",
-   "name": "More Than Words",
-   "kind": "Youth-run bookstore",
-   "group": "stories",
-   "town": "Waltham",
-   "address": "56 Felton Street, Waltham, MA 02453",
-   "url": "https://mtwyouth.org/",
-   "ages": null,
-   "price": {
-    "kind": "mixed",
-    "note": "Free to browse"
-   },
-   "registration": "none",
-   "summary": "Used bookstore run by local young people as job training.",
-   "venues": [
-    "More Than Words"
-   ],
-   "sources": [],
-   "note": "Check opening hours before you go."
-  },
-  {
-   "id": "weston-library",
-   "name": "Weston Public Library",
-   "kind": "Public library",
-   "group": "stories",
-   "town": "Weston",
-   "address": "87 School Street, Weston, MA 02493",
-   "url": "https://westonlibrary.assabetinteractive.com/calendar/",
-   "ages": null,
-   "price": {
-    "kind": "free"
-   },
-   "registration": "unknown",
-   "summary": "Storytimes for toddlers and preschoolers, plus programs for older kids.",
-   "venues": [
-    "Weston Public Library"
-   ],
-   "sources": [
-    "Weston Public Library"
-   ],
-   "note": "Some storytimes need sign-up."
-  },
-  {
-   "id": "chabad-newton",
-   "name": "Beth Menachem Chabad of Newton",
-   "kind": "Synagogue with family programs",
-   "group": "culture",
-   "town": "Newton",
-   "address": "349 Dedham Street, Newton, MA 02459",
-   "url": "https://www.jewishnewton.com/",
-   "ages": null,
-   "price": {
-    "kind": "mixed",
-    "note": "Friday tot program is free"
-   },
-   "registration": "unknown",
-   "summary": "Free Friday music and challah baking for little ones, and Shabbat kids' programs.",
-   "venues": [
-    "Beth Menachem Chabad of Newton",
-    "Jewish Creative Preschool"
-   ],
-   "sources": [],
-   "note": "Sign up online for the Friday program."
-  },
-  {
-   "id": "chabad-newton-centre",
-   "name": "Chabad of Newton Centre",
-   "kind": "Synagogue with kids' club",
-   "group": "culture",
-   "town": "Newton",
-   "address": "32 Loring Street, Newton, MA 02459",
-   "url": "https://www.chabadnewton.com/",
-   "ages": {
-    "min": 3,
-    "max": 10
-   },
-   "price": {
-    "kind": "unknown"
-   },
-   "registration": "unknown",
-   "summary": "Saturday morning kids' club and a Jewish children's library.",
-   "venues": [
-    "Chabad of Newton Centre"
-   ],
-   "sources": [],
-   "note": "The library is by appointment."
-  },
-  {
-   "id": "temple-emanuel",
-   "name": "Temple Emanuel",
-   "kind": "Synagogue with family programs",
-   "group": "culture",
-   "town": "Newton",
-   "address": "385 Ward Street, Newton, MA 02459",
-   "url": "https://www.templeemanuel.com/",
-   "ages": null,
-   "price": {
-    "kind": "mixed",
-    "note": "Some dinners have a fee"
-   },
-   "registration": "unknown",
-   "summary": "Programs for families with children 5 and under, plus family Shabbat dinners.",
-   "venues": [
-    "Temple Emanuel"
-   ],
-   "sources": []
-  },
-  {
-   "id": "temple-beth-elohim",
-   "name": "Temple Beth Elohim",
-   "kind": "Synagogue with family programs",
-   "group": "culture",
-   "town": "Wellesley",
-   "address": "10 Bethel Road, Wellesley, MA 02481",
-   "url": "https://tbewellesley.org/",
-   "ages": null,
-   "price": {
-    "kind": "mixed",
-    "note": "Tot Friday services free; dinners and classes cost"
-   },
-   "registration": "unknown",
-   "summary": "Tot Shabbat services, family dinners and music classes for young children.",
-   "venues": [
-    "Temple Beth Elohim"
-   ],
-   "sources": []
-  },
-  {
-   "id": "temple-ohabei-shalom",
-   "name": "Temple Ohabei Shalom",
-   "kind": "Synagogue with family programs",
-   "group": "culture",
-   "town": "Brookline",
-   "address": "1187 Beacon Street, Brookline, MA 02446",
-   "url": "https://www.ohabei.org/",
-   "ages": null,
-   "price": {
-    "kind": "unknown"
-   },
-   "registration": "unknown",
-   "summary": "Open play, music and family programs for young children.",
-   "venues": [
-    "Temple Ohabei Shalom"
-   ],
-   "sources": []
-  },
-  {
-   "id": "first-baptist-newton",
-   "name": "First Baptist Church in Newton",
-   "kind": "Church in Newton Centre",
-   "group": "culture",
-   "town": "Newton",
-   "address": "848 Beacon Street, Newton, MA 02459",
-   "url": "https://fbcnewton.org/",
-   "ages": null,
-   "price": {
-    "kind": "unknown"
-   },
-   "registration": "unknown",
-   "summary": "All-ages Sunday worship, community lunches and concerts in Newton Centre.",
-   "venues": [
-    "First Baptist Church in Newton"
-   ],
-   "sources": []
-  },
-  {
-   "id": "trinity-newton-centre",
-   "name": "Trinity Parish of Newton Centre",
-   "kind": "Church with kids' programs",
-   "group": "culture",
-   "town": "Newton",
-   "address": "11 Homer Street, Newton, MA 02459",
-   "url": "https://www.trinitynewton.org/",
-   "ages": null,
-   "price": {
-    "kind": "unknown"
-   },
-   "registration": "unknown",
-   "summary": "Episcopal church with Sunday school and a choir program for young singers.",
-   "venues": [
-    "Trinity Parish of Newton Centre"
-   ],
-   "sources": []
-  },
-  {
-   "id": "eliot-church",
-   "name": "Eliot Church of Newton",
-   "kind": "Church with kids' programs",
-   "group": "culture",
-   "town": "Newton",
-   "address": "474 Centre Street, Newton, MA 02458",
-   "url": "https://www.eliotchurch.org/",
-   "ages": null,
-   "price": {
-    "kind": "unknown"
-   },
-   "registration": "unknown",
-   "summary": "Sunday worship with a play space for children, near Newton Corner.",
-   "venues": [
-    "Eliot Church of Newton"
-   ],
-   "sources": []
-  },
-  {
-   "id": "lands-sake-farm",
-   "name": "Land's Sake Farm",
-   "kind": "Farm with kids' programs",
-   "group": "sports",
-   "town": "Weston",
-   "address": "90 Wellesley Street, Weston, MA 02493",
-   "url": "https://landssake.org/",
-   "ages": null,
-   "price": {
-    "kind": "mixed",
-    "note": "Classes cost extra"
-   },
-   "registration": "unknown",
-   "summary": "Community farm with hands-on classes where toddlers and preschoolers help out.",
-   "venues": [
-    "Land's Sake Farm"
-   ],
-   "sources": [],
-   "note": "Programs are seasonal."
-  },
-  {
-   "id": "weston-ski-track",
-   "name": "Weston Ski Track",
-   "kind": "Cross-country skiing",
-   "group": "sports",
-   "town": "Weston",
-   "address": "190 Park Road, Weston, MA 02493",
-   "url": "https://www.skiboston.com/",
-   "ages": null,
-   "price": {
-    "kind": "paid"
-   },
-   "registration": "required",
-   "summary": "Cross-country ski and snowshoe trails with lessons and rentals.",
-   "venues": [
-    "Weston Ski Track",
-    "Leo J. Martin Ski Track"
-   ],
-   "sources": [],
-   "note": "Book ahead. Usually open mid-December to March, weather permitting."
-  },
-  {
-   "id": "weston-aic",
-   "name": "Weston Art & Innovation Center",
-   "kind": "Art studio and makerspace",
-   "group": "crafts",
-   "town": "Weston",
-   "address": "356 Boston Post Road, Weston, MA 02493",
-   "url": "https://westonaic.org/",
-   "ages": null,
-   "price": {
-    "kind": "unknown"
-   },
-   "registration": "unknown",
-   "summary": "Art classes, family drop-ins and a makerspace for all ages.",
-   "venues": [
-    "Weston Art & Innovation Center",
-    "Weston AIC"
-   ],
-   "sources": []
-  }
- ]
+  "version": 1,
+  "checkedAt": "2026-12-31",
+  "places": [
+    {
+      "id": "knot-and-purl",
+      "name": "Knot & Purl",
+      "kind": "Craft studio",
+      "group": "crafts",
+      "town": "Newton",
+      "address": "17 Lincoln Street, 2nd Floor, Newton, MA 02461",
+      "url": "https://knotandpurl.com/",
+      "ages": null,
+      "price": {
+        "kind": "paid",
+        "note": "Open crafting $35 a child"
+      },
+      "registration": "none",
+      "summary": "Pick a project and make it together in Newton Highlands. Drop in Wednesday to Sunday.",
+      "venues": [
+        "Knot & Purl"
+      ],
+      "sources": []
+    },
+    {
+      "id": "kidcasso",
+      "name": "Kidcasso Art Studio",
+      "kind": "Kids' art studio",
+      "group": "crafts",
+      "town": "Newton",
+      "address": "1275 Washington Street, Newton, MA 02465",
+      "url": "https://www.kidcassoart.com/",
+      "ages": null,
+      "price": {
+        "kind": "paid"
+      },
+      "registration": "unknown",
+      "summary": "Art classes for all ages of kids, from messy play in a high chair up to teens.",
+      "venues": [],
+      "sources": []
+    },
+    {
+      "id": "hipstitch-newton",
+      "name": "Hipstitch Newton",
+      "kind": "Sewing studio",
+      "group": "crafts",
+      "town": "Newton",
+      "address": "1276 Washington Street, Newton, MA 02465",
+      "url": "https://www.hipstitchers.com/",
+      "ages": null,
+      "price": {
+        "kind": "paid"
+      },
+      "registration": "required",
+      "summary": "Sewing classes for kids, including ones a parent and child take together.",
+      "venues": [],
+      "sources": []
+    },
+    {
+      "id": "new-art-center",
+      "name": "New Art Center",
+      "kind": "Art school",
+      "group": "crafts",
+      "town": "Newton",
+      "address": "61 Washington Park, Newton, MA 02460",
+      "url": "https://newartcenter.org/childrens-classes/",
+      "ages": {
+        "min": 5,
+        "max": null
+      },
+      "price": {
+        "kind": "paid"
+      },
+      "registration": "required",
+      "summary": "Art classes for grades K to 5, plus camps in school vacations and teen classes.",
+      "venues": [],
+      "sources": []
+    },
+    {
+      "id": "little-beats",
+      "name": "Little Beats",
+      "kind": "Music and movement studio",
+      "group": "music",
+      "town": "Newton",
+      "address": "94 Rowe Street, Newton, MA 02466",
+      "url": "https://www.littlebeatstda.com/",
+      "ages": {
+        "min": 0,
+        "max": 5
+      },
+      "price": {
+        "kind": "paid"
+      },
+      "registration": "unknown",
+      "summary": "Dance, music, art and tumbling classes for babies, toddlers and preschoolers.",
+      "venues": [],
+      "sources": []
+    },
+    {
+      "id": "west-newton-cinema",
+      "name": "West Newton Cinema",
+      "kind": "Movie theater",
+      "group": "shows",
+      "town": "Newton",
+      "address": "1296 Washington Street, Newton, MA 02465",
+      "url": "https://www.westnewtoncinema.com/",
+      "ages": null,
+      "price": {
+        "kind": "paid"
+      },
+      "registration": "unknown",
+      "summary": "Neighborhood movie theater with family films and special community screenings.",
+      "venues": [
+        "West Newton Cinema"
+      ],
+      "sources": [
+        "West Newton Cinema"
+      ]
+    },
+    {
+      "id": "little-gym-newton",
+      "name": "The Little Gym of Newton Centre",
+      "kind": "Kids' gym",
+      "group": "sports",
+      "town": "Newton",
+      "address": "1261 Centre Street, Newton, MA 02459",
+      "url": "https://www.thelittlegym.com/massachusetts-newton-centre/",
+      "ages": {
+        "min": 0,
+        "max": 12
+      },
+      "price": {
+        "kind": "paid"
+      },
+      "registration": "required",
+      "summary": "Gymnastics and movement classes, from babies with a parent up to age 12.",
+      "venues": [],
+      "sources": [
+        "The Little Gym of Newton Centre"
+      ]
+    },
+    {
+      "id": "my-gym-newton",
+      "name": "My Gym Newton",
+      "kind": "Kids' gym",
+      "group": "sports",
+      "town": "Newton",
+      "address": "88 Needham Street, Newton, MA 02461",
+      "url": "https://www.mygym.com/newton",
+      "ages": {
+        "min": 0,
+        "max": 10
+      },
+      "price": {
+        "kind": "paid",
+        "note": "One-week guest pass $29"
+      },
+      "registration": "required",
+      "summary": "Gym classes and free play for babies through age 10. The guest pass is a way to try it.",
+      "venues": [
+        "My Gym"
+      ],
+      "sources": []
+    },
+    {
+      "id": "energy-gymnastics",
+      "name": "Energy Fitness & Gymnastics",
+      "kind": "Gymnastics gym",
+      "group": "sports",
+      "town": "Newton",
+      "address": "70 Jaconnet Street, Newton, MA 02461",
+      "url": "http://energyfitnessgym.com/",
+      "ages": null,
+      "price": {
+        "kind": "paid"
+      },
+      "registration": "unknown",
+      "summary": "Gymnastics classes just off Needham Street, with Play Time for crawlers up to age 6.",
+      "venues": [
+        "Energy Gymnastics"
+      ],
+      "sources": []
+    },
+    {
+      "id": "exxcel",
+      "name": "Exxcel Gymnastics & Climbing",
+      "kind": "Gymnastics and climbing gym",
+      "group": "sports",
+      "town": "Newton",
+      "address": "88 Wells Avenue, Newton, MA 02459",
+      "url": "https://www.exxcel.net/",
+      "ages": null,
+      "price": {
+        "kind": "paid"
+      },
+      "registration": "unknown",
+      "summary": "Gymnastics and climbing under one roof, with classes from preschool up.",
+      "venues": [],
+      "sources": []
+    },
+    {
+      "id": "jcc-newton",
+      "name": "JCC Greater Boston",
+      "kind": "Community center",
+      "group": "sports",
+      "town": "Newton",
+      "address": "333 Nahanton Street, Newton, MA 02459",
+      "url": "https://www.bostonjcc.org/",
+      "ages": null,
+      "price": {
+        "kind": "mixed",
+        "note": "Some events free; classes cost"
+      },
+      "registration": "unknown",
+      "summary": "Swim lessons, kids' classes and family events at the Leventhal-Sidman JCC. Everyone is welcome.",
+      "venues": [
+        "Leventhal-Sidman JCC"
+      ],
+      "sources": [
+        "JCC Greater Boston"
+      ]
+    },
+    {
+      "id": "west-suburban-ymca",
+      "name": "West Suburban YMCA",
+      "kind": "Community center",
+      "group": "sports",
+      "town": "Newton",
+      "address": "276 Church Street, Newton, MA 02458",
+      "url": "https://wsymca.org/",
+      "ages": null,
+      "price": {
+        "kind": "paid",
+        "note": "Youth day pass $15"
+      },
+      "registration": "unknown",
+      "summary": "Pool, gym and kids' programs near Newton Corner. Day passes for non-members.",
+      "venues": [
+        "West Suburban YMCA (Church Street)"
+      ],
+      "sources": []
+    },
+    {
+      "id": "daly-rink",
+      "name": "Daly Rink",
+      "kind": "Ice rink",
+      "group": "sports",
+      "town": "Newton",
+      "address": "1 Nonantum Road, Newton, MA 02458",
+      "url": "https://dalyrink.org/public-skating",
+      "ages": null,
+      "price": {
+        "kind": "paid",
+        "note": "Kids $6, adults $8, skates $8"
+      },
+      "registration": "none",
+      "summary": "Public skating by the Charles River. Cards only, and check the calendar for weekend times.",
+      "venues": [
+        "Daly Rink"
+      ],
+      "sources": []
+    },
+    {
+      "id": "newton-library",
+      "name": "Newton Free Library",
+      "kind": "Public library",
+      "group": "stories",
+      "town": "Newton",
+      "address": "330 Homer Street, Newton, MA 02459",
+      "url": "https://newtonfreelibrary.libcal.com/",
+      "ages": {
+        "min": 0,
+        "max": null
+      },
+      "price": {
+        "kind": "free"
+      },
+      "registration": "none",
+      "summary": "Storytimes, crafts, films and concerts for kids of every age.",
+      "venues": [
+        "Newton Free Library"
+      ],
+      "sources": [
+        "Newton Free Library"
+      ]
+    },
+    {
+      "id": "hummingbird-books",
+      "name": "Hummingbird Books",
+      "kind": "Bookstore",
+      "group": "stories",
+      "town": "Newton",
+      "address": "55 Boylston Street, Suite 5510, Newton, MA 02467",
+      "url": "https://www.hummingbirdbooks.com/",
+      "ages": null,
+      "price": {
+        "kind": "mixed",
+        "note": "Free to browse"
+      },
+      "registration": "none",
+      "summary": "Bookstore with a big indoor tree in the kids' corner, and Sunday storytimes.",
+      "venues": [
+        "Hummingbird Books"
+      ],
+      "sources": []
+    },
+    {
+      "id": "newton-community-farm",
+      "name": "Newton Community Farm",
+      "kind": "Working farm",
+      "group": "play",
+      "town": "Newton",
+      "address": "303 Nahanton Street, Newton, MA 02459",
+      "url": "https://www.newtoncommunityfarm.org/visit",
+      "ages": null,
+      "price": {
+        "kind": "mixed",
+        "note": "Open grounds; classes cost"
+      },
+      "registration": "none",
+      "summary": "Working vegetable farm to stroll, open dawn to dusk. Kids' classes in the growing season.",
+      "venues": [],
+      "sources": [],
+      "note": "Farm stand is closed for winter"
+    },
+    {
+      "id": "hemlock-gorge",
+      "name": "Hemlock Gorge and Echo Bridge",
+      "kind": "Nature walk",
+      "group": "sports",
+      "town": "Newton",
+      "address": "Hamilton Place, Newton, MA 02464",
+      "url": "https://mass.gov/locations/hemlock-gorge-reservation",
+      "ages": null,
+      "price": {
+        "kind": "free"
+      },
+      "registration": "none",
+      "summary": "Short riverside walk to a high stone bridge. Stand beneath it and shout for the echo.",
+      "venues": [],
+      "sources": []
+    },
+    {
+      "id": "jackson-homestead",
+      "name": "Jackson Homestead and Museum",
+      "kind": "History museum",
+      "group": "culture",
+      "town": "Newton",
+      "address": "527 Washington Street, Newton, MA 02458",
+      "url": "https://www.historicnewton.org/",
+      "ages": null,
+      "price": {
+        "kind": "mixed",
+        "note": "Free first weekend of the month"
+      },
+      "registration": "unknown",
+      "summary": "Newton's history in an 1809 house, open Sundays, with some hands-on family workshops.",
+      "venues": [
+        "Jackson Homestead and Museum",
+        "Jackson Homestead"
+      ],
+      "sources": []
+    },
+    {
+      "id": "durant-kenrick",
+      "name": "Durant-Kenrick House and Grounds",
+      "kind": "Historic house",
+      "group": "culture",
+      "town": "Newton",
+      "address": "286 Waverley Avenue, Newton, MA 02458",
+      "url": "https://www.historicnewton.org/",
+      "ages": null,
+      "price": {
+        "kind": "mixed",
+        "note": "Free first weekend of the month"
+      },
+      "registration": "unknown",
+      "summary": "A 1700s farmhouse and garden to explore, open Saturdays.",
+      "venues": [
+        "Durant-Kenrick House and Grounds"
+      ],
+      "sources": []
+    },
+    {
+      "id": "scandinavian-center",
+      "name": "Scandinavian Cultural Center",
+      "kind": "Cultural center",
+      "group": "culture",
+      "town": "Newton",
+      "address": "206 Waltham Street, Newton, MA 02465",
+      "url": "https://scandicenter.org/",
+      "ages": null,
+      "price": {
+        "kind": "mixed",
+        "note": "Some events free"
+      },
+      "registration": "unknown",
+      "summary": "Nordic storytimes, crafts and holiday celebrations in West Newton.",
+      "venues": [
+        "Scandinavian Cultural Center"
+      ],
+      "sources": [
+        "Scandinavian Cultural Center"
+      ]
+    },
+    {
+      "id": "temple-shalom",
+      "name": "Temple Shalom",
+      "kind": "Synagogue with family programs",
+      "group": "culture",
+      "town": "Newton",
+      "address": "175 Temple Street, Newton, MA 02465",
+      "url": "https://www.templeshalom.org/fwyc",
+      "ages": null,
+      "price": {
+        "kind": "unknown"
+      },
+      "registration": "required",
+      "summary": "Little Explorers playtime on Sundays and Shabbat mornings for young families. No membership needed.",
+      "venues": [],
+      "sources": []
+    },
+    {
+      "id": "temple-beth-avodah",
+      "name": "Temple Beth Avodah",
+      "kind": "Synagogue with family programs",
+      "group": "culture",
+      "town": "Newton",
+      "address": "45 Puddingstone Lane, Newton, MA 02459",
+      "url": "https://www.bethavodah.org/",
+      "ages": null,
+      "price": {
+        "kind": "mixed",
+        "note": "Holiday kids' programs often free"
+      },
+      "registration": "unknown",
+      "summary": "Children's holiday programs and an early learning center. Check the calendar for dates.",
+      "venues": [],
+      "sources": []
+    },
+    {
+      "id": "fuusn",
+      "name": "FUUSN, Unitarian Universalist church",
+      "kind": "Church with kids' programs",
+      "group": "culture",
+      "town": "Newton",
+      "address": "1326 Washington Street, Newton, MA 02465",
+      "url": "https://www.fuusn.org/",
+      "ages": null,
+      "price": {
+        "kind": "unknown"
+      },
+      "registration": "unknown",
+      "summary": "Sunday children's programs, childcare and community events in West Newton.",
+      "venues": [],
+      "sources": [
+        "FUUSN"
+      ]
+    },
+    {
+      "id": "cabots",
+      "name": "Cabot's Ice Cream & Restaurant",
+      "kind": "Ice cream parlor",
+      "group": "food",
+      "town": "Newton",
+      "address": "743 Washington Street, Newton, MA 02460",
+      "url": "https://www.cabots.com/",
+      "ages": null,
+      "price": {
+        "kind": "paid"
+      },
+      "registration": "none",
+      "summary": "Classic Newtonville ice cream parlor with big sundaes and breakfast all day.",
+      "venues": [],
+      "sources": []
+    },
+    {
+      "id": "puppet-showplace",
+      "name": "Puppet Showplace Theater",
+      "kind": "Puppet theater",
+      "group": "shows",
+      "town": "Brookline",
+      "address": "32 Station Street, Brookline, MA 02445",
+      "url": "https://www.puppetshowplace.org/calendar",
+      "ages": null,
+      "price": {
+        "kind": "paid",
+        "note": "Tickets about $18 plus fee"
+      },
+      "registration": "required",
+      "summary": "Puppet shows for families nearly every weekend. Each show lists its best ages.",
+      "venues": [
+        "Puppet Showplace Theater"
+      ],
+      "sources": [
+        "Puppet Showplace Theater"
+      ]
+    },
+    {
+      "id": "coolidge-corner-theatre",
+      "name": "Coolidge Corner Theatre",
+      "kind": "Movie theater",
+      "group": "shows",
+      "town": "Brookline",
+      "address": "290 Harvard Street, Brookline, MA 02446",
+      "url": "https://coolidge.org/programs/kids-shows",
+      "ages": null,
+      "price": {
+        "kind": "paid",
+        "note": "Kids' films about $9.50"
+      },
+      "registration": "unknown",
+      "summary": "Weekend morning films and live acts for kids in a grand old movie house.",
+      "venues": [
+        "Coolidge Corner Theatre"
+      ],
+      "sources": [
+        "Coolidge Corner Theatre"
+      ]
+    },
+    {
+      "id": "hipstitch-brookline",
+      "name": "Hipstitch Brookline",
+      "kind": "Sewing studio",
+      "group": "crafts",
+      "town": "Brookline",
+      "address": "194 Washington Street, Brookline, MA 02445",
+      "url": "https://www.hipstitchers.com/",
+      "ages": null,
+      "price": {
+        "kind": "paid"
+      },
+      "registration": "required",
+      "summary": "Sewing for kids, including parent-and-child classes, in Brookline Village.",
+      "venues": [
+        "Hipstitch"
+      ],
+      "sources": []
+    },
+    {
+      "id": "clay-room",
+      "name": "The Clay Room",
+      "kind": "Pottery painting studio",
+      "group": "crafts",
+      "town": "Brookline",
+      "address": "1408 Beacon Street, Brookline, MA 02446",
+      "url": "https://clayroom.com/",
+      "ages": {
+        "min": 0,
+        "max": null
+      },
+      "price": {
+        "kind": "paid",
+        "note": "Painting from $10.70"
+      },
+      "registration": "unknown",
+      "summary": "Choose a piece of pottery and paint it. Booking ahead is wise on weekends.",
+      "venues": [],
+      "sources": []
+    },
+    {
+      "id": "brookline-arts-center",
+      "name": "Brookline Arts Center",
+      "kind": "Art school",
+      "group": "crafts",
+      "town": "Brookline",
+      "address": "86 Monmouth Street, Brookline, MA 02446",
+      "url": "https://brooklineartscenter.org/",
+      "ages": null,
+      "price": {
+        "kind": "paid"
+      },
+      "registration": "required",
+      "summary": "Kids' and teens' art classes, with programs in school vacations.",
+      "venues": [],
+      "sources": []
+    },
+    {
+      "id": "viking-open-play",
+      "name": "Viking Activity Center",
+      "kind": "Indoor play space",
+      "group": "play",
+      "town": "Brookline",
+      "address": "143 Cypress Street, Brookline, MA 02445",
+      "url": "https://www.vikingcamps.com/activity-center/open-play/",
+      "ages": {
+        "min": 0,
+        "max": 5
+      },
+      "price": {
+        "kind": "paid",
+        "note": "5 visits for $80"
+      },
+      "registration": "none",
+      "summary": "Drop-in play for ages 6 months to 5, shoes off, with a grown-up along.",
+      "venues": [],
+      "sources": []
+    },
+    {
+      "id": "rock-spot-brookline",
+      "name": "Rock Spot Climbing",
+      "kind": "Climbing gym",
+      "group": "sports",
+      "town": "Brookline",
+      "address": "880B Commonwealth Avenue, Brookline, MA 02446",
+      "url": "https://rockspotclimbing.com/locations/ma/brookline/",
+      "ages": null,
+      "price": {
+        "kind": "paid",
+        "note": "Day pass $33 with gear"
+      },
+      "registration": "unknown",
+      "summary": "Indoor climbing with youth programs and a Toddler Time.",
+      "venues": [],
+      "sources": []
+    },
+    {
+      "id": "kirrane-rink",
+      "name": "Jack Kirrane Ice Skating Rink",
+      "kind": "Outdoor ice rink",
+      "group": "sports",
+      "town": "Brookline",
+      "address": "23 Newton Street, Brookline, MA 02445",
+      "url": "https://www.newenglandparkguide.com/parks/larz-anderson-park/ice-skating",
+      "ages": null,
+      "price": {
+        "kind": "paid",
+        "note": "Kids about $6 to $8"
+      },
+      "registration": "none",
+      "summary": "Outdoor winter skating at the top of Larz Anderson Park.",
+      "venues": [
+        "Jack Kirrane Ice Skating Rink"
+      ],
+      "sources": []
+    },
+    {
+      "id": "goldfish-brookline",
+      "name": "Goldfish Swim School Brookline",
+      "kind": "Swim school",
+      "group": "sports",
+      "town": "Brookline",
+      "address": "20 Webster Place, Brookline, MA 02445",
+      "url": "https://goldfishswimschool.com/",
+      "ages": {
+        "min": 0,
+        "max": 12
+      },
+      "price": {
+        "kind": "paid"
+      },
+      "registration": "required",
+      "summary": "Warm-water swim lessons for babies through age 12, plus family swims.",
+      "venues": [
+        "Goldfish Swim School"
+      ],
+      "sources": []
+    },
+    {
+      "id": "larz-anderson-auto-museum",
+      "name": "Larz Anderson Auto Museum",
+      "kind": "Car museum",
+      "group": "culture",
+      "town": "Brookline",
+      "address": "15 Newton Street, Brookline, MA 02445",
+      "url": "https://larzanderson.org/plan-your-visit",
+      "ages": null,
+      "price": {
+        "kind": "paid",
+        "note": "Under 6 free, ages 6 to 12 $10"
+      },
+      "registration": "none",
+      "summary": "Early cars in a castle-like carriage house, with a park to run around in outside.",
+      "venues": [],
+      "sources": []
+    },
+    {
+      "id": "allandale-farm",
+      "name": "Allandale Farm",
+      "kind": "Working farm",
+      "group": "food",
+      "town": "Brookline",
+      "address": "259 Allandale Road, Brookline, MA 02467",
+      "url": "https://www.allandalefarm.com/",
+      "ages": null,
+      "price": {
+        "kind": "mixed",
+        "note": "Free to visit; food and camps cost"
+      },
+      "registration": "none",
+      "summary": "Working farm with a farmstand, seasonal events and a summer program for ages 4 to 12.",
+      "venues": [],
+      "sources": [],
+      "note": "Shorter hours in winter"
+    },
+    {
+      "id": "turtle-books",
+      "name": "Turtle Books",
+      "kind": "Children's bookstore",
+      "group": "stories",
+      "town": "Brookline",
+      "address": "224 Washington Street, Brookline, MA 02445",
+      "url": "https://turtlebooks.store/",
+      "ages": null,
+      "price": {
+        "kind": "mixed",
+        "note": "Free to browse"
+      },
+      "registration": "none",
+      "summary": "Children's bookstore with storytime play groups most weeks.",
+      "venues": [
+        "Turtle Books"
+      ],
+      "sources": [
+        "Turtle Books"
+      ]
+    },
+    {
+      "id": "brookline-library",
+      "name": "Public Library of Brookline",
+      "kind": "Public library",
+      "group": "stories",
+      "town": "Brookline",
+      "address": "361 Washington Street, Brookline, MA 02445",
+      "url": "https://brooklinelibrary.libcal.com/",
+      "ages": {
+        "min": 0,
+        "max": null
+      },
+      "price": {
+        "kind": "free"
+      },
+      "registration": "none",
+      "summary": "Storytimes in several languages, playtimes and crafts across three branches.",
+      "venues": [
+        "Public Library of Brookline",
+        "Public Library of Brookline, Coolidge Corner",
+        "Brookline Public Library - Brookline Village Branch"
+      ],
+      "sources": [
+        "Public Library of Brookline"
+      ]
+    },
+    {
+      "id": "eureka-puzzles",
+      "name": "Eureka! Puzzles & Games",
+      "kind": "Game and puzzle shop",
+      "group": "play",
+      "town": "Brookline",
+      "address": "1355 Beacon Street, Brookline, MA 02446",
+      "url": "https://eurekapuzzles.com/",
+      "ages": null,
+      "price": {
+        "kind": "mixed",
+        "note": "Free to browse"
+      },
+      "registration": "none",
+      "summary": "Puzzle and board game shop with after-school and vacation game programs for older kids.",
+      "venues": [],
+      "sources": []
+    },
+    {
+      "id": "volante-farms",
+      "name": "Volante Farms",
+      "kind": "Farm and ice cream stand",
+      "group": "food",
+      "town": "Needham",
+      "address": "292 Forest Street, Needham, MA 02492",
+      "url": "https://shop.volantefarms.com/",
+      "ages": null,
+      "price": {
+        "kind": "mixed",
+        "note": "Free to visit; food and workshops cost"
+      },
+      "registration": "none",
+      "summary": "Farmstand, ice cream and greenhouse workshops at a family farm.",
+      "venues": [],
+      "sources": []
+    },
+    {
+      "id": "needham-bowl",
+      "name": "Needham Bowlaway",
+      "kind": "Bowling alley",
+      "group": "sports",
+      "town": "Needham",
+      "address": "16 Chestnut Street, Needham, MA 02492",
+      "url": "https://needhambowl.com/",
+      "ages": {
+        "min": 4,
+        "max": null
+      },
+      "price": {
+        "kind": "paid",
+        "note": "$36 a lane per hour, shoes $3"
+      },
+      "registration": "unknown",
+      "summary": "Neighborhood bowling with bumpers for young players at no extra cost.",
+      "venues": [],
+      "sources": []
+    },
+    {
+      "id": "goldfish-needham",
+      "name": "Goldfish Swim School Needham",
+      "kind": "Swim school",
+      "group": "sports",
+      "town": "Needham",
+      "address": "45 Fourth Avenue, Needham, MA 02494",
+      "url": "https://goldfishswimschool.com/needham/",
+      "ages": {
+        "min": 0,
+        "max": 12
+      },
+      "price": {
+        "kind": "paid",
+        "note": "Family swim $10 each, $30 a family"
+      },
+      "registration": "required",
+      "summary": "Swim lessons from 4 months to age 12, and family swims in a warm pool.",
+      "venues": [
+        "Goldfish Swim School"
+      ],
+      "sources": []
+    },
+    {
+      "id": "charles-river-ymca",
+      "name": "Charles River YMCA",
+      "kind": "Community center",
+      "group": "sports",
+      "town": "Needham",
+      "address": "380 Chestnut Street, Needham, MA 02492",
+      "url": "https://ymcaboston.org/charlesriver",
+      "ages": null,
+      "price": {
+        "kind": "mixed",
+        "note": "Some family events free"
+      },
+      "registration": "unknown",
+      "summary": "Swimming, youth sports and family events. Ask about a day pass.",
+      "venues": [
+        "Charles River YMCA"
+      ],
+      "sources": []
+    },
+    {
+      "id": "nicoles-art-spot",
+      "name": "Nicole's Art Spot",
+      "kind": "Kids' art studio",
+      "group": "crafts",
+      "town": "Needham",
+      "address": "31 Thorpe Road, Needham, MA 02494",
+      "url": "https://nicolesartspot.com/",
+      "ages": null,
+      "price": {
+        "kind": "paid"
+      },
+      "registration": "required",
+      "summary": "Small-group art classes for kids after school and on Saturday mornings.",
+      "venues": [],
+      "sources": []
+    },
+    {
+      "id": "needham-library",
+      "name": "Needham Free Public Library",
+      "kind": "Public library",
+      "group": "stories",
+      "town": "Needham",
+      "address": "1139 Highland Avenue, Needham, MA 02494",
+      "url": "https://needhamma.assabetinteractive.com/calendar/",
+      "ages": {
+        "min": 0,
+        "max": null
+      },
+      "price": {
+        "kind": "free"
+      },
+      "registration": "none",
+      "summary": "Storytimes, dance and craft programs for kids.",
+      "venues": [
+        "Needham Free Public Library"
+      ],
+      "sources": [
+        "Needham Free Public Library"
+      ]
+    },
+    {
+      "id": "cutler-park",
+      "name": "Cutler Park Reservation",
+      "kind": "Nature walk",
+      "group": "sports",
+      "town": "Needham",
+      "address": "84 Kendrick Street, Needham, MA 02494",
+      "url": "https://mass.gov/locations/cutler-park-reservation",
+      "ages": null,
+      "price": {
+        "kind": "free"
+      },
+      "registration": "none",
+      "summary": "Easy 1.5-mile loop around Kendrick Pond, with herons to spot. Free parking.",
+      "venues": [],
+      "sources": []
+    },
+    {
+      "id": "waltham-library",
+      "name": "Waltham Public Library",
+      "kind": "Public library",
+      "group": "stories",
+      "town": "Waltham",
+      "address": "735 Main Street, Waltham, MA 02451",
+      "url": "https://waltham.assabetinteractive.com/calendar/",
+      "ages": {
+        "min": 0,
+        "max": null
+      },
+      "price": {
+        "kind": "free"
+      },
+      "registration": "none",
+      "summary": "Storytimes and children's programs, including sensory-friendly ones.",
+      "venues": [
+        "Waltham Public Library"
+      ],
+      "sources": [
+        "Waltham Public Library"
+      ]
+    },
+    {
+      "id": "adventure-nest",
+      "name": "Adventure Nest Indoor Play",
+      "kind": "Indoor play space",
+      "group": "play",
+      "town": "Waltham",
+      "address": "36 Warren Street, Waltham, MA 02453",
+      "url": "https://www.adventurenest.org/",
+      "ages": {
+        "min": 1,
+        "max": 6
+      },
+      "price": {
+        "kind": "paid",
+        "note": "4 visits for $90"
+      },
+      "registration": "unknown",
+      "summary": "Indoor playground for ages 1 to 6. Walk in if there is room; booking is safer.",
+      "venues": [],
+      "sources": []
+    },
+    {
+      "id": "charles-river-museum",
+      "name": "Charles River Museum",
+      "kind": "Science and history museum",
+      "group": "play",
+      "town": "Waltham",
+      "address": "154 Moody Street, Waltham, MA 02453",
+      "url": "https://www.charlesrivermuseum.org/",
+      "ages": null,
+      "price": {
+        "kind": "paid",
+        "note": "Under 6 free, ages 6 to 17 $5"
+      },
+      "registration": "none",
+      "summary": "Old machines, inventions and robot events in a riverside mill. Open Wednesday to Saturday.",
+      "venues": [],
+      "sources": [
+        "Charles River Museum"
+      ]
+    },
+    {
+      "id": "waltham-rink",
+      "name": "Veterans Memorial Skating Rink",
+      "kind": "Ice rink",
+      "group": "sports",
+      "town": "Waltham",
+      "address": "295 Totten Pond Road, Waltham, MA 02451",
+      "url": "https://www.city.waltham.ma.us/1946/Veterans-Memorial-Skating-Rink",
+      "ages": null,
+      "price": {
+        "kind": "paid",
+        "note": "Kids $6, adults $10, cash only"
+      },
+      "registration": "none",
+      "summary": "Public skating Friday nights and weekend afternoons through February.",
+      "venues": [
+        "Veterans Memorial Skating Rink"
+      ],
+      "sources": []
+    },
+    {
+      "id": "central-rock-waltham",
+      "name": "Central Rock Gym Waltham",
+      "kind": "Climbing gym",
+      "group": "sports",
+      "town": "Waltham",
+      "address": "411 Waverley Oaks Road, Waltham, MA 02452",
+      "url": "https://centralrockgym.com/waltham/",
+      "ages": null,
+      "price": {
+        "kind": "paid"
+      },
+      "registration": "unknown",
+      "summary": "Big indoor climbing gym. Check the site for kids' passes and age rules.",
+      "venues": [],
+      "sources": []
+    },
+    {
+      "id": "gore-place",
+      "name": "Gore Place",
+      "kind": "Historic estate and farm",
+      "group": "play",
+      "town": "Waltham",
+      "address": "52 Gore Street, Waltham, MA 02453",
+      "url": "https://goreplace.org/visit",
+      "ages": null,
+      "price": {
+        "kind": "mixed",
+        "note": "Grounds free; tours cost"
+      },
+      "registration": "none",
+      "summary": "Wide lawns and a small working farm with rare sheep, open dawn to dusk.",
+      "venues": [],
+      "sources": []
+    },
+    {
+      "id": "prospect-hill-park",
+      "name": "Prospect Hill Park",
+      "kind": "City park",
+      "group": "sports",
+      "town": "Waltham",
+      "address": "314 Totten Pond Road, Waltham, MA 02451",
+      "url": "https://www.city.waltham.ma.us/1880/Parks-Facilities",
+      "ages": null,
+      "price": {
+        "kind": "free"
+      },
+      "registration": "none",
+      "summary": "Hilltop trails and a playground, with views toward Boston.",
+      "venues": [
+        "Prospect Hill Park"
+      ],
+      "sources": []
+    },
+    {
+      "id": "waltham-universal-playground",
+      "name": "Waltham Universal Playground",
+      "kind": "Playground",
+      "group": "sports",
+      "town": "Waltham",
+      "address": "200 Trapelo Road, Waltham, MA 02452",
+      "url": "https://www.city.waltham.ma.us/1888/Universal-Playground",
+      "ages": null,
+      "price": {
+        "kind": "free"
+      },
+      "registration": "none",
+      "summary": "Large playground built so children of all abilities can play. It can get busy.",
+      "venues": [],
+      "sources": []
+    },
+    {
+      "id": "painting-place",
+      "name": "The Painting Place",
+      "kind": "Pottery painting studio",
+      "group": "crafts",
+      "town": "Wellesley",
+      "address": "380 Washington Street, Wellesley, MA 02481",
+      "url": "https://www.paintingplace4fun.com/",
+      "ages": null,
+      "price": {
+        "kind": "paid",
+        "note": "Pottery from $24.99"
+      },
+      "registration": "none",
+      "summary": "Walk in to paint pottery, make candles or slime, or mine for gems.",
+      "venues": [],
+      "sources": []
+    },
+    {
+      "id": "action-athletics",
+      "name": "Action Athletics",
+      "kind": "Ninja gym",
+      "group": "sports",
+      "town": "Wellesley",
+      "address": "475 Washington Street, Wellesley, MA 02482",
+      "url": "https://www.action-athletics.com/wellesley-home.html",
+      "ages": {
+        "min": 3,
+        "max": null
+      },
+      "price": {
+        "kind": "paid",
+        "note": "Open gym about $30"
+      },
+      "registration": "required",
+      "summary": "Ninja-style obstacle gym with classes and a weekend family open gym.",
+      "venues": [
+        "Action Athletics"
+      ],
+      "sources": []
+    },
+    {
+      "id": "wellesley-library",
+      "name": "Wellesley Free Library",
+      "kind": "Public library",
+      "group": "stories",
+      "town": "Wellesley",
+      "address": "530 Washington Street, Wellesley, MA 02482",
+      "url": "https://wellesleyfreelibrary.libcal.com/",
+      "ages": {
+        "min": 0,
+        "max": null
+      },
+      "price": {
+        "kind": "free"
+      },
+      "registration": "none",
+      "summary": "Storytimes most days and a lively children's room with a play area.",
+      "venues": [
+        "Wellesley Free Library"
+      ],
+      "sources": [
+        "Wellesley Free Library"
+      ]
+    },
+    {
+      "id": "global-flora",
+      "name": "Wellesley College Botanic Gardens",
+      "kind": "Greenhouse and gardens",
+      "group": "play",
+      "town": "Wellesley",
+      "address": "106 Central Street, Wellesley, MA 02481",
+      "url": "https://www.wellesley.edu/about-us/offices-departments/wellesley-college-botanic-gardens/visit/visitor-faqs",
+      "ages": null,
+      "price": {
+        "kind": "free"
+      },
+      "registration": "none",
+      "summary": "Desert and jungle plants in a warm greenhouse, plus outdoor gardens. Check greenhouse hours.",
+      "venues": [],
+      "sources": []
+    },
+    {
+      "id": "weezies-garden",
+      "name": "Weezie's Garden at Elm Bank",
+      "kind": "Children's garden",
+      "group": "play",
+      "town": "Wellesley",
+      "address": "900 Washington Street, Wellesley, MA 02482",
+      "url": "https://www.masshort.org/",
+      "ages": null,
+      "price": {
+        "kind": "unknown"
+      },
+      "registration": "unknown",
+      "summary": "A garden made for children to explore, inside the Garden at Elm Bank.",
+      "venues": [],
+      "sources": [],
+      "note": "Closed until April 1"
+    },
+    {
+      "id": "newtonville-books",
+      "name": "Newtonville Books",
+      "kind": "Bookstore",
+      "group": "stories",
+      "town": "Newton",
+      "address": "10 Langley Road, Newton, MA 02459",
+      "url": "https://newtonvillebooks.com/",
+      "ages": null,
+      "price": {
+        "kind": "mixed",
+        "note": "Free to browse"
+      },
+      "registration": "none",
+      "summary": "Independent bookstore in Newton Centre with a kids' section and author events.",
+      "venues": [
+        "Newtonville Books"
+      ],
+      "sources": []
+    },
+    {
+      "id": "brookline-booksmith",
+      "name": "Brookline Booksmith",
+      "kind": "Bookstore with storytimes",
+      "group": "stories",
+      "town": "Brookline",
+      "address": "279 Harvard Street, Brookline, MA 02446",
+      "url": "https://brooklinebooksmith.com/",
+      "ages": null,
+      "price": {
+        "kind": "mixed",
+        "note": "Free to browse"
+      },
+      "registration": "unknown",
+      "summary": "Big Coolidge Corner bookstore with story time on some Sunday mornings.",
+      "venues": [
+        "Brookline Booksmith"
+      ],
+      "sources": [],
+      "note": "Story time is for ages 4 to 8. Check the store's calendar for dates."
+    },
+    {
+      "id": "book-shop-of-needham",
+      "name": "The Book Shop of Needham",
+      "kind": "Bookstore with storytimes",
+      "group": "stories",
+      "town": "Needham",
+      "address": "283 Chestnut Street, Needham, MA 02492",
+      "url": "https://www.thebookshopofneedham.com/",
+      "ages": null,
+      "price": {
+        "kind": "mixed",
+        "note": "Free to browse"
+      },
+      "registration": "unknown",
+      "summary": "Neighborhood bookstore with a children's den and Sunday storytime at 11 AM.",
+      "venues": [
+        "The Book Shop of Needham"
+      ],
+      "sources": []
+    },
+    {
+      "id": "wellesley-books",
+      "name": "Wellesley Books",
+      "kind": "Bookstore",
+      "group": "stories",
+      "town": "Wellesley",
+      "address": "82 Central Street, Wellesley, MA 02482",
+      "url": "https://www.wellesleybooks.com/",
+      "ages": null,
+      "price": {
+        "kind": "mixed",
+        "note": "Free to browse"
+      },
+      "registration": "none",
+      "summary": "Independent bookstore with children's books and visits from kids' authors.",
+      "venues": [
+        "Wellesley Books"
+      ],
+      "sources": []
+    },
+    {
+      "id": "more-than-words",
+      "name": "More Than Words",
+      "kind": "Youth-run bookstore",
+      "group": "stories",
+      "town": "Waltham",
+      "address": "56 Felton Street, Waltham, MA 02453",
+      "url": "https://mtwyouth.org/",
+      "ages": null,
+      "price": {
+        "kind": "mixed",
+        "note": "Free to browse"
+      },
+      "registration": "none",
+      "summary": "Used bookstore run by local young people as job training.",
+      "venues": [
+        "More Than Words"
+      ],
+      "sources": [],
+      "note": "Check opening hours before you go."
+    },
+    {
+      "id": "weston-library",
+      "name": "Weston Public Library",
+      "kind": "Public library",
+      "group": "stories",
+      "town": "Weston",
+      "address": "87 School Street, Weston, MA 02493",
+      "url": "https://westonlibrary.assabetinteractive.com/calendar/",
+      "ages": null,
+      "price": {
+        "kind": "free"
+      },
+      "registration": "unknown",
+      "summary": "Storytimes for toddlers and preschoolers, plus programs for older kids.",
+      "venues": [
+        "Weston Public Library"
+      ],
+      "sources": [
+        "Weston Public Library"
+      ],
+      "note": "Some storytimes need sign-up."
+    },
+    {
+      "id": "chabad-newton",
+      "name": "Beth Menachem Chabad of Newton",
+      "kind": "Synagogue with family programs",
+      "group": "culture",
+      "town": "Newton",
+      "address": "349 Dedham Street, Newton, MA 02459",
+      "url": "https://www.jewishnewton.com/",
+      "ages": null,
+      "price": {
+        "kind": "mixed",
+        "note": "Friday tot program is free"
+      },
+      "registration": "unknown",
+      "summary": "Free Friday music and challah baking for little ones, and Shabbat kids' programs.",
+      "venues": [
+        "Beth Menachem Chabad of Newton",
+        "Jewish Creative Preschool"
+      ],
+      "sources": [],
+      "note": "Sign up online for the Friday program."
+    },
+    {
+      "id": "chabad-newton-centre",
+      "name": "Chabad of Newton Centre",
+      "kind": "Synagogue with kids' club",
+      "group": "culture",
+      "town": "Newton",
+      "address": "32 Loring Street, Newton, MA 02459",
+      "url": "https://www.chabadnewton.com/",
+      "ages": {
+        "min": 3,
+        "max": 10
+      },
+      "price": {
+        "kind": "unknown"
+      },
+      "registration": "unknown",
+      "summary": "Saturday morning kids' club and a Jewish children's library.",
+      "venues": [
+        "Chabad of Newton Centre"
+      ],
+      "sources": [],
+      "note": "The library is by appointment."
+    },
+    {
+      "id": "temple-emanuel",
+      "name": "Temple Emanuel",
+      "kind": "Synagogue with family programs",
+      "group": "culture",
+      "town": "Newton",
+      "address": "385 Ward Street, Newton, MA 02459",
+      "url": "https://www.templeemanuel.com/",
+      "ages": null,
+      "price": {
+        "kind": "mixed",
+        "note": "Some dinners have a fee"
+      },
+      "registration": "unknown",
+      "summary": "Programs for families with children 5 and under, plus family Shabbat dinners.",
+      "venues": [
+        "Temple Emanuel"
+      ],
+      "sources": []
+    },
+    {
+      "id": "temple-beth-elohim",
+      "name": "Temple Beth Elohim",
+      "kind": "Synagogue with family programs",
+      "group": "culture",
+      "town": "Wellesley",
+      "address": "10 Bethel Road, Wellesley, MA 02481",
+      "url": "https://tbewellesley.org/",
+      "ages": null,
+      "price": {
+        "kind": "mixed",
+        "note": "Tot Friday services free; dinners and classes cost"
+      },
+      "registration": "unknown",
+      "summary": "Tot Shabbat services, family dinners and music classes for young children.",
+      "venues": [
+        "Temple Beth Elohim"
+      ],
+      "sources": []
+    },
+    {
+      "id": "temple-ohabei-shalom",
+      "name": "Temple Ohabei Shalom",
+      "kind": "Synagogue with family programs",
+      "group": "culture",
+      "town": "Brookline",
+      "address": "1187 Beacon Street, Brookline, MA 02446",
+      "url": "https://www.ohabei.org/",
+      "ages": null,
+      "price": {
+        "kind": "unknown"
+      },
+      "registration": "unknown",
+      "summary": "Open play, music and family programs for young children.",
+      "venues": [
+        "Temple Ohabei Shalom"
+      ],
+      "sources": []
+    },
+    {
+      "id": "first-baptist-newton",
+      "name": "First Baptist Church in Newton",
+      "kind": "Church in Newton Centre",
+      "group": "culture",
+      "town": "Newton",
+      "address": "848 Beacon Street, Newton, MA 02459",
+      "url": "https://fbcnewton.org/",
+      "ages": null,
+      "price": {
+        "kind": "unknown"
+      },
+      "registration": "unknown",
+      "summary": "All-ages Sunday worship, community lunches and concerts in Newton Centre.",
+      "venues": [
+        "First Baptist Church in Newton"
+      ],
+      "sources": []
+    },
+    {
+      "id": "trinity-newton-centre",
+      "name": "Trinity Parish of Newton Centre",
+      "kind": "Church with kids' programs",
+      "group": "culture",
+      "town": "Newton",
+      "address": "11 Homer Street, Newton, MA 02459",
+      "url": "https://www.trinitynewton.org/",
+      "ages": null,
+      "price": {
+        "kind": "unknown"
+      },
+      "registration": "unknown",
+      "summary": "Episcopal church with Sunday school and a choir program for young singers.",
+      "venues": [
+        "Trinity Parish of Newton Centre"
+      ],
+      "sources": []
+    },
+    {
+      "id": "eliot-church",
+      "name": "Eliot Church of Newton",
+      "kind": "Church with kids' programs",
+      "group": "culture",
+      "town": "Newton",
+      "address": "474 Centre Street, Newton, MA 02458",
+      "url": "https://www.eliotchurch.org/",
+      "ages": null,
+      "price": {
+        "kind": "unknown"
+      },
+      "registration": "unknown",
+      "summary": "Sunday worship with a play space for children, near Newton Corner.",
+      "venues": [
+        "Eliot Church of Newton"
+      ],
+      "sources": []
+    },
+    {
+      "id": "lands-sake-farm",
+      "name": "Land's Sake Farm",
+      "kind": "Farm with kids' programs",
+      "group": "sports",
+      "town": "Weston",
+      "address": "90 Wellesley Street, Weston, MA 02493",
+      "url": "https://landssake.org/",
+      "ages": null,
+      "price": {
+        "kind": "mixed",
+        "note": "Classes cost extra"
+      },
+      "registration": "unknown",
+      "summary": "Community farm with hands-on classes where toddlers and preschoolers help out.",
+      "venues": [
+        "Land's Sake Farm"
+      ],
+      "sources": [],
+      "note": "Programs are seasonal."
+    },
+    {
+      "id": "weston-ski-track",
+      "name": "Weston Ski Track",
+      "kind": "Cross-country skiing",
+      "group": "sports",
+      "town": "Weston",
+      "address": "190 Park Road, Weston, MA 02493",
+      "url": "https://www.skiboston.com/",
+      "ages": null,
+      "price": {
+        "kind": "paid"
+      },
+      "registration": "required",
+      "summary": "Cross-country ski and snowshoe trails with lessons and rentals.",
+      "venues": [
+        "Weston Ski Track",
+        "Leo J. Martin Ski Track"
+      ],
+      "sources": [],
+      "note": "Book ahead. Usually open mid-December to March, weather permitting."
+    },
+    {
+      "id": "weston-aic",
+      "name": "Weston Art & Innovation Center",
+      "kind": "Art studio and makerspace",
+      "group": "crafts",
+      "town": "Weston",
+      "address": "356 Boston Post Road, Weston, MA 02493",
+      "url": "https://westonaic.org/",
+      "ages": null,
+      "price": {
+        "kind": "unknown"
+      },
+      "registration": "unknown",
+      "summary": "Art classes, family drop-ins and a makerspace for all ages.",
+      "venues": [
+        "Weston Art & Innovation Center",
+        "Weston AIC"
+      ],
+      "sources": []
+    },
+    {
+      "id": "central-rock-watertown",
+      "name": "Central Rock Gym, Acton Street",
+      "kind": "Climbing gym",
+      "group": "sports",
+      "town": "Watertown",
+      "address": "74 Acton Street, Watertown, MA 02472",
+      "url": "https://centralrockgym.com/watertown/",
+      "ages": null,
+      "price": {
+        "kind": "paid"
+      },
+      "registration": "unknown",
+      "summary": "Indoor climbing with youth programs, camps and birthday parties.",
+      "venues": [
+        "Central Rock Gym Watertown",
+        "Central Rock Gym - Watertown"
+      ],
+      "sources": [],
+      "note": "Youth programs are for ages 6 to 17."
+    },
+    {
+      "id": "central-rock-arsenal-yards",
+      "name": "Central Rock Gym, Arsenal Yards",
+      "kind": "Climbing gym",
+      "group": "sports",
+      "town": "Watertown",
+      "address": "87 Arsenal Yards Boulevard, Watertown, MA 02472",
+      "url": "https://centralrockgym.com/arsenalyards/",
+      "ages": null,
+      "price": {
+        "kind": "paid"
+      },
+      "registration": "unknown",
+      "summary": "Indoor climbing with 15 climbs just for kids, plus camps and youth programs.",
+      "venues": [
+        "Central Rock Gym Arsenal Yards",
+        "Central Rock Gym - Arsenal Yards"
+      ],
+      "sources": []
+    },
+    {
+      "id": "arsenal-yards",
+      "name": "Arsenal Yards",
+      "kind": "Outdoor shops and treats",
+      "group": "food",
+      "town": "Watertown",
+      "address": "130 Arsenal Yards Boulevard, Watertown, MA 02472",
+      "url": "https://www.arsenalyards.com/",
+      "ages": null,
+      "price": {
+        "kind": "mixed",
+        "note": "Free to wander"
+      },
+      "registration": "none",
+      "summary": "Ice cream, doughnuts, a cinema and seasonal events, next to Arsenal Park.",
+      "venues": [
+        "Arsenal Yards"
+      ],
+      "sources": [],
+      "note": "The splash pad is behind it, in Arsenal Park."
+    },
+    {
+      "id": "arsenal-park",
+      "name": "Arsenal Park",
+      "kind": "Playground and splash pad",
+      "group": "sports",
+      "town": "Watertown",
+      "address": "485 Arsenal Street, Watertown, MA 02472",
+      "url": "https://www.watertown-ma.gov/recreational-facilities",
+      "ages": null,
+      "price": {
+        "kind": "free"
+      },
+      "registration": "none",
+      "summary": "Playground, splash pad, skate park and walking path behind Arsenal Yards.",
+      "venues": [
+        "Arsenal Park",
+        "Arsenal Community Park"
+      ],
+      "sources": [],
+      "note": "The splash pad runs in warm weather only."
+    },
+    {
+      "id": "filippello-park",
+      "name": "Filippello Park",
+      "kind": "Playground and splash pad",
+      "group": "sports",
+      "town": "Watertown",
+      "address": "191 Grove Street, Watertown, MA 02472",
+      "url": "https://www.watertown-ma.gov/recreational-facilities",
+      "ages": null,
+      "price": {
+        "kind": "free"
+      },
+      "registration": "none",
+      "summary": "Splash pad, a tot lot, a bigger playground and a short walking loop.",
+      "venues": [
+        "Filippello Park"
+      ],
+      "sources": [],
+      "note": "The splash pad runs in warm weather only."
+    },
+    {
+      "id": "saltonstall-park",
+      "name": "Saltonstall Park",
+      "kind": "Park near Watertown Square",
+      "group": "sports",
+      "town": "Watertown",
+      "address": "149 Main Street, Watertown, MA 02472",
+      "url": "https://www.watertown-ma.gov/recreational-facilities",
+      "ages": null,
+      "price": {
+        "kind": "free"
+      },
+      "registration": "none",
+      "summary": "Tot lot by City Hall, with a farmers' market and free concerts in summer.",
+      "venues": [
+        "Saltonstall Park"
+      ],
+      "sources": [],
+      "note": "The market and concerts are in summer only."
+    },
+    {
+      "id": "casey-park",
+      "name": "Casey Park",
+      "kind": "Playground",
+      "group": "sports",
+      "town": "Watertown",
+      "address": "124 Watertown Street, Watertown, MA 02472",
+      "url": "https://www.watertown-ma.gov/recreational-facilities",
+      "ages": null,
+      "price": {
+        "kind": "free"
+      },
+      "registration": "none",
+      "summary": "Playground, tot lot, street hockey rink and ball courts.",
+      "venues": [
+        "Casey Park"
+      ],
+      "sources": []
+    },
+    {
+      "id": "watertown-arena",
+      "name": "John A. Ryan Arena",
+      "kind": "Ice rink",
+      "group": "sports",
+      "town": "Watertown",
+      "address": "1 Paramount Place, Watertown, MA 02472",
+      "url": "https://www.watertown-ma.gov/public-skating",
+      "ages": null,
+      "price": {
+        "kind": "free",
+        "note": "Skate rental $5"
+      },
+      "registration": "none",
+      "summary": "Free public skating on Tuesdays, Thursdays and Sunday afternoons.",
+      "venues": [
+        "John A. Ryan Arena"
+      ],
+      "sources": [],
+      "note": "Check the city's page for times before you go."
+    },
+    {
+      "id": "watertown-library",
+      "name": "Watertown Free Public Library",
+      "kind": "Public library",
+      "group": "stories",
+      "town": "Watertown",
+      "address": "123 Main Street, Watertown, MA 02472",
+      "url": "https://watertownlib.org/for-kids",
+      "ages": null,
+      "price": {
+        "kind": "free"
+      },
+      "registration": "unknown",
+      "summary": "Sing-alongs, crafts and storytimes near Watertown Square.",
+      "venues": [
+        "Watertown Free Public Library"
+      ],
+      "sources": [
+        "Watertown Free Public Library"
+      ]
+    },
+    {
+      "id": "hatch-makerspace",
+      "name": "Hatch Makerspace",
+      "kind": "Library makerspace",
+      "group": "crafts",
+      "town": "Watertown",
+      "address": "20 Summer Street, Watertown, MA 02472",
+      "url": "https://watertownlib.org/hatch-makerspace",
+      "ages": null,
+      "price": {
+        "kind": "free"
+      },
+      "registration": "unknown",
+      "summary": "The library's workshop, with take-home craft kits each month.",
+      "venues": [
+        "Hatch Makerspace"
+      ],
+      "sources": [],
+      "note": "Check age rules for the tools before you go."
+    },
+    {
+      "id": "mosesian-arts",
+      "name": "Mosesian Center for the Arts",
+      "kind": "Theater with kids' classes",
+      "group": "shows",
+      "town": "Watertown",
+      "address": "321 Arsenal Street, Watertown, MA 02472",
+      "url": "https://www.mosesianarts.org/",
+      "ages": null,
+      "price": {
+        "kind": "mixed",
+        "note": "Shows and classes cost extra"
+      },
+      "registration": "unknown",
+      "summary": "Home of Watertown Children's Theatre, with student shows, classes and art exhibits.",
+      "venues": [
+        "Mosesian Center for the Arts"
+      ],
+      "sources": [],
+      "note": "Children's theater is for grades K to 12."
+    },
+    {
+      "id": "majestic-7",
+      "name": "Majestic 7",
+      "kind": "Movie theater",
+      "group": "shows",
+      "town": "Watertown",
+      "address": "81 Arsenal Yards Boulevard, Watertown, MA 02472",
+      "url": "https://www.cwtheaters.com/watertown/home",
+      "ages": null,
+      "price": {
+        "kind": "paid"
+      },
+      "registration": "unknown",
+      "summary": "Seven-screen movie theater with reclining seats at Arsenal Yards.",
+      "venues": [
+        "Majestic 7",
+        "The Majestic 7"
+      ],
+      "sources": []
+    },
+    {
+      "id": "armenian-museum",
+      "name": "Armenian Museum of America",
+      "kind": "Museum",
+      "group": "culture",
+      "town": "Watertown",
+      "address": "65 Main Street, Watertown, MA 02472",
+      "url": "https://www.armenianmuseum.org/",
+      "ages": null,
+      "price": {
+        "kind": "mixed",
+        "note": "Under 18 free; adults $15"
+      },
+      "registration": "none",
+      "summary": "Armenian art, textiles and history near Watertown Square.",
+      "venues": [
+        "Armenian Museum of America"
+      ],
+      "sources": [],
+      "note": "Open Thursday to Sunday, noon to 6 PM."
+    },
+    {
+      "id": "the-diner-watertown",
+      "name": "The Diner at 11 North Beacon",
+      "kind": "Diner",
+      "group": "food",
+      "town": "Watertown",
+      "address": "11 North Beacon Street, Watertown, MA 02472",
+      "url": "https://www.the-diner.com/",
+      "ages": null,
+      "price": {
+        "kind": "paid"
+      },
+      "registration": "none",
+      "summary": "Family-owned diner near Watertown Square for breakfast, brunch and lunch.",
+      "venues": [
+        "The Diner at 11 North Beacon"
+      ],
+      "sources": [],
+      "note": "Open daily, 7 AM to 2 PM."
+    },
+    {
+      "id": "deluxe-town-diner",
+      "name": "Deluxe Town Diner",
+      "kind": "Diner",
+      "group": "food",
+      "town": "Watertown",
+      "address": "627 Mount Auburn Street, Watertown, MA 02472",
+      "url": "https://towndinerwatertown.com/",
+      "ages": null,
+      "price": {
+        "kind": "paid"
+      },
+      "registration": "none",
+      "summary": "Classic diner for breakfast and lunch on Mount Auburn Street.",
+      "venues": [
+        "Deluxe Town Diner"
+      ],
+      "sources": [],
+      "note": "Check opening hours before you go."
+    },
+    {
+      "id": "school-of-rock-watertown",
+      "name": "School of Rock Watertown",
+      "kind": "Music school",
+      "group": "music",
+      "town": "Watertown",
+      "address": "120 Elm Street, Watertown, MA 02472",
+      "url": "https://www.schoolofrock.com/locations/watertown",
+      "ages": {
+        "min": 4,
+        "max": null
+      },
+      "price": {
+        "kind": "paid"
+      },
+      "registration": "required",
+      "summary": "Music lessons and kids' bands, with classes from age 4.",
+      "venues": [
+        "School of Rock Watertown"
+      ],
+      "sources": []
+    }
+  ]
 }
