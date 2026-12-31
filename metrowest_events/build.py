@@ -132,6 +132,8 @@ def is_same(a: Event, b: Event) -> bool:
             return True
         place = _title_words(a.venue) | _title_words(b.venue)  # "at Hummingbird Books" says nothing new there
         return _overlap(one, two) >= 0.6 or _overlap(one - place, two - place) >= 0.6
+    if a.address and b.address and a.start != b.start:
+        return False  # two "Kids Night Out" evenings at two addresses
     return len(one & two) / len(one | two) >= 0.75
 
 

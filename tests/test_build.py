@@ -107,3 +107,11 @@ def test_newton_is_always_at_least_forty_percent():
     assert sum(e.town == "Newton" for e in chosen) == 5
     assert len(chosen) == 12  # 5 in Newton and 7 nearby, or 42%
     assert {e.town for e in chosen} == {"Newton", "Waltham", "Wellesley"}
+
+
+def test_like_names_at_two_addresses_and_times_stay_apart():
+    events = build([
+        (source("one", audience="kids"), [raw("Kids Night Out", location="Gym, 276 Church Street, Newton, MA", start="2027-01-08T18:00", end="2027-01-08T21:00")]),
+        (source("two", audience="kids"), [raw("Parents Night Out - Kids Night In", location="Church, 1326 Washington Street, Newton, MA", start="2027-01-08T17:30", end="2027-01-08T20:30")]),
+    ], date(2027, 1, 5))
+    assert len(events) == 2
