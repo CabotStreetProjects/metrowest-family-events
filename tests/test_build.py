@@ -120,3 +120,17 @@ def test_like_names_at_two_addresses_and_times_stay_apart():
 def test_two_evening_shows_in_one_entry_are_not_a_day_long_event():
     event = make_event(source(audience="kids"), raw("The Musical", start="2027-01-08T19:00", end="2027-01-09T19:00"), weekends(date(2027, 1, 5)))
     assert not event.all_day and event.start.hour == 19 and event.end is None
+
+
+def test_watertown_is_a_town_but_watertown_street_is_in_newton():
+    everywhere = source(wide_area=True, audience="kids")
+    places = ["Hall, 10 Arsenal St, Watertown, MA", "Hall, 1000 Watertown Street, Newton, MA", "Hall, 1 Main St, Belmont, MA"]
+    events = build([(everywhere, [raw(f"Fun number {i}", location=p) for i, p in enumerate(places)])], date(2027, 1, 5))
+    assert sorted(e.town for e in events) == ["Newton", "Watertown"]
+
+
+def test_a_library_room_lent_to_a_club_is_not_shown():
+    library = source(town="Watertown", library=True, venue="Library", skip_tags="community events")
+    events = [raw("Family Gathering", tags=["Community Events"], location="Library, 123 Main St, Watertown, MA"),
+              raw("Family Concert", tags=["Community Events", "Children"], location="Library, 123 Main St, Watertown, MA")]
+    assert [e.title for e in build([(library, events)], date(2027, 1, 5))] == ["Family Concert"]

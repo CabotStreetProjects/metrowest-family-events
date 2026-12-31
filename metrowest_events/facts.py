@@ -150,6 +150,8 @@ def suitability(source: Source, event: RawEvent, ages: tuple[int, int | None] | 
         return None
     if ages and ages[0] > 12:
         return None
+    if source.skip_tags and event.tags and all(re.search(source.skip_tags, tag, re.I) for tag in event.tags):
+        return None
     if source.only:
         return "kids" if source.audience == "kids" else "general"
 

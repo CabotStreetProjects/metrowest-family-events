@@ -14,7 +14,7 @@ NEWTON_VILLAGES = (
 OTHER_TOWNS = (
     "Allston", "Arlington", "Belmont", "Boston", "Brighton", "Cambridge", "Concord", "Dedham", "Dover",
     "Framingham", "Jamaica Plain", "Lexington", "Lincoln", "Natick", "Norwood", "Roslindale", "Roxbury",
-    "Somerville", "Sudbury", "Watertown", "Wayland", "Westwood",
+    "Somerville", "Sudbury", "Wayland", "Westwood",
 )
 NEWTON_ZIPS = {"02456", "02458", "02459", "02460", "02461", "02462", "02464", "02465", "02466", "02468", "02495"}
 
@@ -36,6 +36,7 @@ KNOWN_PLACES = [
     (r"hills branch", None, "210 Washington St, Wellesley, MA 02481", "Wellesley"),
     (r"fells branch", None, "308 Weston Rd, Wellesley, MA 02482", "Wellesley"),
     (r"weston public library", None, "87 School St, Weston, MA 02493", "Weston"),
+    (r"watertown free public library", None, "123 Main St, Watertown, MA 02472", "Watertown"),
     (r"wellesley free library|main library", None, "530 Washington St, Wellesley, MA 02482", "Wellesley"),
 ]
 _STREET = re.compile(
