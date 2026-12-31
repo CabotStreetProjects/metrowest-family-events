@@ -4,6 +4,8 @@
 
 Every event credits and links to the calendar that published it. Check the original listing before you go, because times and places can change.
 
+`places.json` lists places that are good for children any week, such as libraries, farms and craft studios. It is kept by hand from facts on each place's own website. `venues` and `sources` say which events in `events.json` happen there. `tests/test_places.py` checks it.
+
 ## How the list is made
 
 `metrowest_events/` reads the public calendars in `metrowest_events/sources.toml`, removes repeats and anything not meant for families, and keeps at least 40% of each weekend in Newton. It stores facts only, never a calendar's own description.
