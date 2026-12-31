@@ -836,7 +836,9 @@
    },
    "registration": "unknown",
    "summary": "Swimming, youth sports and family events. Ask about a day pass.",
-   "venues": [],
+   "venues": [
+    "Charles River YMCA"
+   ],
    "sources": []
   },
   {
