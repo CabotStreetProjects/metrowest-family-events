@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import re
+from dataclasses import replace
 from datetime import date, datetime, time, timedelta
 
 from . import facts
@@ -23,6 +24,10 @@ def weekends(today: date, count: int = WEEKENDS_PUBLISHED) -> list[tuple[date, d
 
 def make_event(source: Source, raw: RawEvent, spans: list[tuple[date, date]]) -> Event | None:
     """Apply every check. None means the event is not shown."""
+    if source.only:
+        if not facts.is_performance(source, raw):
+            return None
+        raw = replace(raw, title=_programme_title(raw), url=raw.url or source.home)
     title = _clean_title(raw.title)
     if not (title and raw.uid and raw.url) or facts.is_cancelled(raw):
         return None
@@ -32,6 +37,8 @@ def make_event(source: Source, raw: RawEvent, spans: list[tuple[date, date]]) ->
     if fit is None or (source.families_only and fit != "kids"):
         return None
     place = locate(source, source.venue if source.one_place else raw.location, raw.title)
+    if place is None and source.only:
+        place = locate(source, source.venue, raw.title)  # "Auditorium" is a room at the school
     if place is None:
         return None
     timing = _timing(raw, spans)
@@ -70,6 +77,13 @@ def _clean_title(title: str) -> str:
     title = re.sub(r"[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F]", "", title)
     title = re.sub(r",\s*Register$", "", title.strip())
     return title.strip(" -–—:")[:140]
+
+
+def _programme_title(raw: RawEvent) -> str:
+    """Tidy a school calendar's shorthand, such as "Theatre Ink-Lost and Found" or last year's date."""
+    title = re.sub(r"^(Theatre Ink(?: Musical)?)\s*-\s*", r"\1: ", raw.title)
+    title = re.sub(r"\s*[-/]?\s*\b(?:Music Concert|Music Dept)\b\s*-?\s*$", "", title)
+    return re.sub(rf"\s*\b(?!{raw.start.year}\b)20\d\d\b", "", title)
 
 
 def _without_host(title: str, venue: str) -> str:

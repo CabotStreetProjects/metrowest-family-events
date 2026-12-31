@@ -31,6 +31,7 @@ class Source:
     paused: bool = False
     families_only: bool = False
     one_place: bool = False
+    only: str | None = None
 
 
 @dataclass

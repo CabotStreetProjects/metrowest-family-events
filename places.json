@@ -1154,6 +1154,353 @@
    "venues": [],
    "sources": [],
    "note": "Closed until April 1"
+  },
+  {
+   "id": "newtonville-books",
+   "name": "Newtonville Books",
+   "kind": "Bookstore",
+   "group": "stories",
+   "town": "Newton",
+   "address": "10 Langley Road, Newton, MA 02459",
+   "url": "https://newtonvillebooks.com/",
+   "ages": null,
+   "price": {
+    "kind": "mixed",
+    "note": "Free to browse"
+   },
+   "registration": "none",
+   "summary": "Independent bookstore in Newton Centre with a kids' section and author events.",
+   "venues": [
+    "Newtonville Books"
+   ],
+   "sources": []
+  },
+  {
+   "id": "brookline-booksmith",
+   "name": "Brookline Booksmith",
+   "kind": "Bookstore with storytimes",
+   "group": "stories",
+   "town": "Brookline",
+   "address": "279 Harvard Street, Brookline, MA 02446",
+   "url": "https://brooklinebooksmith.com/",
+   "ages": null,
+   "price": {
+    "kind": "mixed",
+    "note": "Free to browse"
+   },
+   "registration": "unknown",
+   "summary": "Big Coolidge Corner bookstore with story time on some Sunday mornings.",
+   "venues": [
+    "Brookline Booksmith"
+   ],
+   "sources": [],
+   "note": "Story time is for ages 4 to 8. Check the store's calendar for dates."
+  },
+  {
+   "id": "book-shop-of-needham",
+   "name": "The Book Shop of Needham",
+   "kind": "Bookstore with storytimes",
+   "group": "stories",
+   "town": "Needham",
+   "address": "283 Chestnut Street, Needham, MA 02492",
+   "url": "https://www.thebookshopofneedham.com/",
+   "ages": null,
+   "price": {
+    "kind": "mixed",
+    "note": "Free to browse"
+   },
+   "registration": "unknown",
+   "summary": "Neighborhood bookstore with a children's den and Sunday storytime at 11 AM.",
+   "venues": [
+    "The Book Shop of Needham"
+   ],
+   "sources": []
+  },
+  {
+   "id": "wellesley-books",
+   "name": "Wellesley Books",
+   "kind": "Bookstore",
+   "group": "stories",
+   "town": "Wellesley",
+   "address": "82 Central Street, Wellesley, MA 02482",
+   "url": "https://www.wellesleybooks.com/",
+   "ages": null,
+   "price": {
+    "kind": "mixed",
+    "note": "Free to browse"
+   },
+   "registration": "none",
+   "summary": "Independent bookstore with children's books and visits from kids' authors.",
+   "venues": [
+    "Wellesley Books"
+   ],
+   "sources": []
+  },
+  {
+   "id": "more-than-words",
+   "name": "More Than Words",
+   "kind": "Youth-run bookstore",
+   "group": "stories",
+   "town": "Waltham",
+   "address": "56 Felton Street, Waltham, MA 02453",
+   "url": "https://mtwyouth.org/",
+   "ages": null,
+   "price": {
+    "kind": "mixed",
+    "note": "Free to browse"
+   },
+   "registration": "none",
+   "summary": "Used bookstore run by local young people as job training.",
+   "venues": [
+    "More Than Words"
+   ],
+   "sources": [],
+   "note": "Check opening hours before you go."
+  },
+  {
+   "id": "weston-library",
+   "name": "Weston Public Library",
+   "kind": "Public library",
+   "group": "stories",
+   "town": "Weston",
+   "address": "87 School Street, Weston, MA 02493",
+   "url": "https://westonlibrary.assabetinteractive.com/calendar/",
+   "ages": null,
+   "price": {
+    "kind": "free"
+   },
+   "registration": "unknown",
+   "summary": "Storytimes for toddlers and preschoolers, plus programs for older kids.",
+   "venues": [
+    "Weston Public Library"
+   ],
+   "sources": [
+    "Weston Public Library"
+   ],
+   "note": "Some storytimes need sign-up."
+  },
+  {
+   "id": "chabad-newton",
+   "name": "Beth Menachem Chabad of Newton",
+   "kind": "Synagogue with family programs",
+   "group": "culture",
+   "town": "Newton",
+   "address": "349 Dedham Street, Newton, MA 02459",
+   "url": "https://www.jewishnewton.com/",
+   "ages": null,
+   "price": {
+    "kind": "mixed",
+    "note": "Friday tot program is free"
+   },
+   "registration": "unknown",
+   "summary": "Free Friday music and challah baking for little ones, and Shabbat kids' programs.",
+   "venues": [
+    "Beth Menachem Chabad of Newton",
+    "Jewish Creative Preschool"
+   ],
+   "sources": [],
+   "note": "Sign up online for the Friday program."
+  },
+  {
+   "id": "chabad-newton-centre",
+   "name": "Chabad of Newton Centre",
+   "kind": "Synagogue with kids' club",
+   "group": "culture",
+   "town": "Newton",
+   "address": "32 Loring Street, Newton, MA 02459",
+   "url": "https://www.chabadnewton.com/",
+   "ages": {
+    "min": 3,
+    "max": 10
+   },
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "unknown",
+   "summary": "Saturday morning kids' club and a Jewish children's library.",
+   "venues": [
+    "Chabad of Newton Centre"
+   ],
+   "sources": [],
+   "note": "The library is by appointment."
+  },
+  {
+   "id": "temple-emanuel",
+   "name": "Temple Emanuel",
+   "kind": "Synagogue with family programs",
+   "group": "culture",
+   "town": "Newton",
+   "address": "385 Ward Street, Newton, MA 02459",
+   "url": "https://www.templeemanuel.com/",
+   "ages": null,
+   "price": {
+    "kind": "mixed",
+    "note": "Some dinners have a fee"
+   },
+   "registration": "unknown",
+   "summary": "Programs for families with children 5 and under, plus family Shabbat dinners.",
+   "venues": [
+    "Temple Emanuel"
+   ],
+   "sources": []
+  },
+  {
+   "id": "temple-beth-elohim",
+   "name": "Temple Beth Elohim",
+   "kind": "Synagogue with family programs",
+   "group": "culture",
+   "town": "Wellesley",
+   "address": "10 Bethel Road, Wellesley, MA 02481",
+   "url": "https://tbewellesley.org/",
+   "ages": null,
+   "price": {
+    "kind": "mixed",
+    "note": "Tot Friday services free; dinners and classes cost"
+   },
+   "registration": "unknown",
+   "summary": "Tot Shabbat services, family dinners and music classes for young children.",
+   "venues": [
+    "Temple Beth Elohim"
+   ],
+   "sources": []
+  },
+  {
+   "id": "temple-ohabei-shalom",
+   "name": "Temple Ohabei Shalom",
+   "kind": "Synagogue with family programs",
+   "group": "culture",
+   "town": "Brookline",
+   "address": "1187 Beacon Street, Brookline, MA 02446",
+   "url": "https://www.ohabei.org/",
+   "ages": null,
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "unknown",
+   "summary": "Open play, music and family programs for young children.",
+   "venues": [
+    "Temple Ohabei Shalom"
+   ],
+   "sources": []
+  },
+  {
+   "id": "first-baptist-newton",
+   "name": "First Baptist Church in Newton",
+   "kind": "Church in Newton Centre",
+   "group": "culture",
+   "town": "Newton",
+   "address": "848 Beacon Street, Newton, MA 02459",
+   "url": "https://fbcnewton.org/",
+   "ages": null,
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "unknown",
+   "summary": "All-ages Sunday worship, community lunches and concerts in Newton Centre.",
+   "venues": [
+    "First Baptist Church in Newton"
+   ],
+   "sources": []
+  },
+  {
+   "id": "trinity-newton-centre",
+   "name": "Trinity Parish of Newton Centre",
+   "kind": "Church with kids' programs",
+   "group": "culture",
+   "town": "Newton",
+   "address": "11 Homer Street, Newton, MA 02459",
+   "url": "https://www.trinitynewton.org/",
+   "ages": null,
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "unknown",
+   "summary": "Episcopal church with Sunday school and a choir program for young singers.",
+   "venues": [
+    "Trinity Parish of Newton Centre"
+   ],
+   "sources": []
+  },
+  {
+   "id": "eliot-church",
+   "name": "Eliot Church of Newton",
+   "kind": "Church with kids' programs",
+   "group": "culture",
+   "town": "Newton",
+   "address": "474 Centre Street, Newton, MA 02458",
+   "url": "https://www.eliotchurch.org/",
+   "ages": null,
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "unknown",
+   "summary": "Sunday worship with a play space for children, near Newton Corner.",
+   "venues": [
+    "Eliot Church of Newton"
+   ],
+   "sources": []
+  },
+  {
+   "id": "lands-sake-farm",
+   "name": "Land's Sake Farm",
+   "kind": "Farm with kids' programs",
+   "group": "sports",
+   "town": "Weston",
+   "address": "90 Wellesley Street, Weston, MA 02493",
+   "url": "https://landssake.org/",
+   "ages": null,
+   "price": {
+    "kind": "mixed",
+    "note": "Classes cost extra"
+   },
+   "registration": "unknown",
+   "summary": "Community farm with hands-on classes where toddlers and preschoolers help out.",
+   "venues": [
+    "Land's Sake Farm"
+   ],
+   "sources": [],
+   "note": "Programs are seasonal."
+  },
+  {
+   "id": "weston-ski-track",
+   "name": "Weston Ski Track",
+   "kind": "Cross-country skiing",
+   "group": "sports",
+   "town": "Weston",
+   "address": "190 Park Road, Weston, MA 02493",
+   "url": "https://www.skiboston.com/",
+   "ages": null,
+   "price": {
+    "kind": "paid"
+   },
+   "registration": "required",
+   "summary": "Cross-country ski and snowshoe trails with lessons and rentals.",
+   "venues": [
+    "Weston Ski Track",
+    "Leo J. Martin Ski Track"
+   ],
+   "sources": [],
+   "note": "Book ahead. Usually open mid-December to March, weather permitting."
+  },
+  {
+   "id": "weston-aic",
+   "name": "Weston Art & Innovation Center",
+   "kind": "Art studio and makerspace",
+   "group": "crafts",
+   "town": "Weston",
+   "address": "356 Boston Post Road, Weston, MA 02493",
+   "url": "https://westonaic.org/",
+   "ages": null,
+   "price": {
+    "kind": "unknown"
+   },
+   "registration": "unknown",
+   "summary": "Art classes, family drop-ins and a makerspace for all ages.",
+   "venues": [
+    "Weston Art & Innovation Center",
+    "Weston AIC"
+   ],
+   "sources": []
   }
  ]
 }

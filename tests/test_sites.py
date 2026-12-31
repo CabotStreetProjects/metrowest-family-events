@@ -207,3 +207,20 @@ def test_a_calendar_full_of_other_things_gives_only_its_family_events():
     room = "FUUSN-1-Hall (180) [Projector]"
     events = build([(church, [raw("Worship Service", location=room), raw("Community Breakfast", "Kids eat free", location=room)])], date(2027, 1, 5))
     assert [(e.title, e.venue, e.town) for e in events] == [("Community Breakfast", "FUUSN", "Newton")]
+
+
+def test_a_school_calendar_gives_only_its_shows_and_concerts():
+    school = next(s for s in load_sources() if s.id == "newton-north")
+    entries = [
+        raw("Theatre Ink-Lost and Found", "Written by our seniors", location="Little Theatre", start="2027-01-15T19:30", end="2027-01-15T22:00", url=None),
+        raw("Student Improv 2026", location="", start="2027-01-16T19:30", end="2027-01-16T21:30", url=None),
+        raw("Second Thursday Concert", location="The Cooper Center for Active Living, 345 Walnut Street", start="2027-01-17T16:30", end="2027-01-17T17:30"),
+        raw("Talent Show Rehearsals", location="Auditorium", start="2027-01-16T16:00", end="2027-01-16T17:30"),
+        raw("Jazz Concert", location="Auditorium", start="2027-01-15T10:20", end="2027-01-15T11:10"),
+        raw("11th Grade Night", location="Auditorium", start="2027-01-15T18:30", end="2027-01-15T20:00"),
+    ]
+    found = build([(school, entries)], date(2027, 1, 12))
+    assert [(e.title, e.venue) for e in found] == [
+        ("Theatre Ink: Lost and Found", "Newton North High School"), ("Student Improv", "Newton North High School"),
+        ("Second Thursday Concert", "Cooper Center for Active Living")]
+    assert found[0].url == school.home and found[0].ages is None and found[0].address

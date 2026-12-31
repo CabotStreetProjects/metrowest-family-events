@@ -126,6 +126,9 @@ _ADULT = re.compile(
     r"|(?<!school )\bseniors?\b(?! (?:high|center))|\bsenior citizens?\b|\bthis adult (?:workshop|class|program)\b|\bolder adults?\b|\bburlesque\b|\bwine tasting\b|\bbeer tasting\b|\bspeed dating\b",
     re.I,
 )
+_SCHOOL_ONLY = re.compile(
+    r"rehears|audition|\btrips?\b|awards?\b|banquet|\bsales?\b|meeting|in-school|\bparents?\b|\bgrade\b|snow date|\btech\b|\bstrike\b|tentative", re.I
+)
 _ADULT_TAGS = re.compile(r"\badults?\b|\bseniors?\b|\bbookmobile\b", re.I)
 _TEEN = re.compile(r"\bteens?\b|\byoung adult\b|\bhigh school(?:ers)?\b", re.I)
 _KIDS = re.compile(
@@ -147,6 +150,8 @@ def suitability(source: Source, event: RawEvent, ages: tuple[int, int | None] | 
         return None
     if ages and ages[0] > 12:
         return None
+    if source.only:
+        return "general"
 
     states_child_age = ages is not None and ages != (0, None)
     kids_tag = re.search(r"child|kids|famil", tags, re.I)
@@ -159,6 +164,16 @@ def suitability(source: Source, event: RawEvent, ages: tuple[int, int | None] | 
     if source.audience == "kids" or kids_tag or states_child_age or _KIDS.search(f"{event.title}\n{event.text}"):
         return "kids"
     return "general" if source.town == "Newton" else None
+
+
+def is_performance(source: Source, event: RawEvent) -> bool:
+    """For a school calendar: an evening or weekend performance, not something for its own students.
+
+    An all-day entry beside the single nights only says that a run is on.
+    """
+    if not isinstance(event.start, datetime) or not re.search(source.only, event.title, re.I):
+        return False
+    return not _SCHOOL_ONLY.search(event.title) and (event.start.weekday() >= 5 or event.start.hour >= 16)
 
 
 def _ends_late(event: RawEvent) -> bool:
