@@ -20,6 +20,7 @@ from datetime import date, datetime, timedelta
 from bs4 import BeautifulSoup
 
 from .model import ZONE, RawEvent, Source
+from .places import town_of
 from .read import MAX_BYTES, USER_AGENT
 
 
@@ -280,7 +281,106 @@ def little_gym(source: Source, _pages: dict, first: date, last: date, visit):
     return found, {}
 
 
+def jcc(source: Source, _pages: dict, first: date, last: date, visit):
+    """The calendar's first page, then the building's own page, which looks further ahead."""
+    found = {}
+    for address in (source.url, urllib.parse.urljoin(source.url, "/venue/leventhal-sidman-jcc/")):
+        page = BeautifulSoup(visit(address), "html.parser")
+        streets = {}
+        for script in page.select('script[type="application/ld+json"]'):
+            data = json.loads(script.string or "null")
+            for item in data if isinstance(data, list) else []:
+                streets[item.get("url")] = ((item.get("location") or {}).get("address") or {}).get("streetAddress", "")
+        cards = page.select("article.event-card")
+        if not cards or not streets:
+            raise ValueError("no events on the page")
+        for card in cards:
+            link, title = card.select_one("a.event-card__title-link"), _words(card.select_one(".event-card__title"))
+            times = re.fullmatch(r"(\w+ \d{1,2}, \d{4}) (\d{1,2}:\d{2}[ap]m) - (\d{1,2}:\d{2}[ap]m)", f"{_words(card.select_one('.event-card__day'))} {_words(card.select_one('.event-card__time'))}")
+            if not link or not title or not times:
+                raise ValueError("an event looks different")
+            url = link["href"]
+            # Teams, after-school places and other season-long sign-ups are not outings. Teams run "12:00am" to "11:59pm".
+            if not streets.get(url, "").startswith("333 Nahanton") or times[2] == "12:00am" or re.search(r"\bdeposit\b|after school", _words(card), re.I):
+                continue
+            start, end = (datetime.strptime(f"{times[1]} {t}", "%B %d, %Y %I:%M%p") for t in (times[2], times[3]))
+            ages, kind, words = _words(card.select_one(".event-card__age")), _words(card.select_one(".event-card__category")), _words(card.select_one(".event-card__excerpt"))
+            text = f"{re.sub('[–—]', '-', ages)}. {kind}. {words}"
+            if "adult" in kind.lower() or (end <= start):
+                continue
+            title = re.sub(rf" (?:{'|'.join(_MONTHS)}) \d{{1,2}}$", "", title, flags=re.I)
+            found[url] = _facts(url, title, text, source.venue, url, start, end)
+    return list(found.values()), {}
+
+
+def puppet_showplace(source: Source, _pages: dict, first: date, last: date, visit):
+    """This month's public shows. One entry a day, with every show time in its name."""
+    page = BeautifulSoup(visit(source.url), "html.parser")
+    # The list for browsers without JavaScript is the complete one.
+    shows = [item for item in page.select("main noscript li") if item.select_one("h1 a[href]")]
+    if not shows:
+        raise ValueError("no shows on the page")
+    found = []
+    for show in shows:
+        link, words = show.select_one("h1 a[href]"), _words(show)
+        day = re.search(r"\b(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day, (\w+ \d{1,2}, \d{4}), \d{1,2}:\d{2} [AP]M – (\d{1,2}:\d{2} [AP]M)", words)
+        if not day:
+            raise ValueError("a show looks different")
+        title, about = _words(link), words[day.end():]
+        times = re.search(r"\b20\d\d: ?((?:\d{1,2}:\d{2} ?[ap]m(?: ?\| ?)?)+)", about)
+        # School bookings have no show time, and some shows are at theaters elsewhere.
+        if not times or "field trip" in title.lower() or "other" in (town_of(title), town_of(about.split("United States", 1)[-1])):
+            continue
+        date_of = datetime.strptime(day[1], "%B %d, %Y").date()
+        starts = [clock(t) for t in re.findall(r"\d{1,2}:\d{2} ?[ap]m", times[1])]
+        if not first <= date_of <= last or None in starts:
+            continue
+        if len(starts) > 1:
+            title += f" ({', '.join(_spoken(t) for t in starts[:-1])} and {_spoken(starts[-1])})"
+        start, end = _at(date_of, starts[0]), _at(date_of, clock(day[2]))
+        url = urllib.parse.urljoin(source.url, link["href"])
+        found.append(_facts(f"{url}@{start:%Y%m%d}", title.replace("! | ", ": ").replace(" | ", ": "), f"A puppet show. {about}", source.venue, url, start, end if end > start else None))
+    return found, {}
+
+
+def _spoken(time_of_day: tuple[int, int]) -> str:
+    hour, minute = time_of_day
+    return f"{hour % 12 or 12}{f':{minute:02d}' if minute else ''} {'PM' if hour >= 12 else 'AM'}"
+
+
+def charles_river_museum(source: Source, pages: dict, first: date, last: date, visit):
+    """The front page lists what is coming. Each event's own page says who it is for."""
+    front = BeautifulSoup(visit(source.url), "html.parser")
+    items = front.select(".summary-item-record-type-event")
+    if not items:
+        raise ValueError("no events on the page")
+    found, kept = [], {}
+    for item in items:
+        link, day, hours = item.select_one("a.summary-title-link"), _words(item.select_one(".summary-metadata-item--date")), _words(item.select_one(".event-time-12hr"))
+        times = re.fullmatch(r"(\d{1,2}:\d{2} [AP]M) – (\d{1,2}:\d{2} [AP]M)", hours)
+        if not link or not re.fullmatch(r"\w+ \d{1,2}, \d{4}", day):
+            raise ValueError("an event looks different")
+        if not times:
+            continue
+        start, end = (datetime.strptime(f"{day} {t}", "%B %d, %Y %I:%M %p") for t in times.groups())
+        # Evening talks are for adults.
+        if not first <= start.date() <= last or start.hour >= 17 or end <= start:
+            continue
+        url = urllib.parse.urljoin(source.url, link["href"])
+        if url not in pages:
+            about = BeautifulSoup(visit(url), "html.parser").select_one("article.eventitem, .eventitem")
+            if not about:
+                raise ValueError("an event page looks different")
+            pages[url] = _words(about)[:4000]
+        kept[url] = pages[url]
+        found.append(_facts(url, _words(link), kept[url], source.venue, url, start, end))
+    return found, kept
+
+
 READERS = {
+    "jcc": jcc,
+    "puppet-showplace": puppet_showplace,
+    "charles-river-museum": charles_river_museum,
     "coolidge": coolidge,
     "scandinavian": scandinavian,
     "my-gym": my_gym,

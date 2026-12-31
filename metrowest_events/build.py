@@ -29,9 +29,9 @@ def make_event(source: Source, raw: RawEvent, spans: list[tuple[date, date]]) ->
     words = f"{raw.title}\n{raw.text}"
     ages = facts.ages_of(raw.title) or facts.ages_of(raw.text)
     fit = facts.suitability(source, raw, ages)
-    if fit is None:
+    if fit is None or (source.families_only and fit != "kids"):
         return None
-    place = locate(source, raw.location, raw.title)
+    place = locate(source, source.venue if source.one_place else raw.location, raw.title)
     if place is None:
         return None
     timing = _timing(raw, spans)

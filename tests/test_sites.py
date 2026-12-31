@@ -8,7 +8,7 @@ from metrowest_events.build import build
 from metrowest_events.cli import run
 from metrowest_events.model import load_sources
 
-from .helpers import at
+from .helpers import at, raw
 
 FIRST, LAST = date(2027, 1, 1), date(2027, 1, 17)
 SOURCES = {s.format: s for s in load_sources()}
@@ -149,3 +149,61 @@ def test_a_site_rests_between_visits_and_keeps_its_events(tmp_path):
 
     assert go(at("2026-12-28T08:00")) == go(at("2026-12-28T12:00")) == go(at("2026-12-28T20:00")) == ["Glow Party"]
     assert len(visits) == 2
+
+
+def jcc_page(*events):
+    cards = "".join(
+        f'<article class="event-card"><a class="event-card__category">{kind}</a><a class="event-card__title-link" href="{url}"><h3 class="event-card__title">{title}</h3></a>'
+        f'<div class="event-card__day">{day}</div><div class="event-card__time">{hours}</div><div class="event-card__age">{ages}</div></article>'
+        for url, title, day, hours, ages, kind, _ in events)
+    places = [{"url": e[0], "location": {"address": {"streetAddress": e[6]}}} for e in events]
+    return f'<script type="application/ld+json">{json.dumps(places)}</script>{cards}'
+
+
+def test_jcc_keeps_outings_in_the_building():
+    home = SOURCES["jcc"].url
+    ours, elsewhere = "333 Nahanton St", "1 Main St"
+    swim = ("https://j/swim", "Sensory Swim January 9", "January 9, 2027", "3:00pm - 4:00pm", "", "Swim", ours)
+    found, asked, _ = reading("jcc", {
+        home: jcc_page(
+            swim,
+            ("https://j/team", "Swim Team", "January 9, 2027", "12:00am - 11:59pm", "For Ages 6–18", "Swim Team", ours),
+            ("https://j/games", "Mah Jongg", "January 9, 2027", "1:00pm - 2:00pm", "For Ages 18–99", "Classes for Adults", ours),
+            ("https://j/away", "Hike", "January 9, 2027", "1:00pm - 2:00pm", "", "Families", elsewhere)),
+        "https://www.bostonjcc.org/venue/leventhal-sidman-jcc/": jcc_page(
+            swim, ("https://j/club", "Club Deposit - 5 Days", "January 10, 2027", "3:00pm - 6:00pm", "For Ages 5–13", "After School", ours),
+            ("https://j/art", "Art Day", "January 10, 2027", "1:00pm - 2:00pm", "For Ages 5–8", "Families", ours)),
+    })
+    assert [(e.title, e.start) for e in found] == [("Sensory Swim", at("2027-01-09T15:00")), ("Art Day", at("2027-01-10T13:00"))]
+    assert "Ages 5-8" in found[1].text and len(asked) == 2
+
+
+def test_puppet_showplace_names_every_show_time():
+    show = ('<li><h1><a href="/calendar/{0}">{1}</a></h1> Saturday, January 9, 2027, {2} Puppet Showplace Theater 32 Station Street Brookline, MA, 02445 United States {3}</li>')
+    page = "<main><noscript><ul>" + "".join([
+        show.format("bear", "Bear Week! | The Bear", "10:30 AM – 3:45 PM", "Jan 9 (Sat) 2027: 10:30 am | 1:00 pm | 3:00pm Recommended for ages 3 - 6"),
+        show.format("trip", "Field Trips Available: The Bear", "9:30 AM – 11:30 AM", "You choose the time."),
+        show.format("away", "The Fox", "2:00 PM – 3:00 PM", "Jan 9 (Sat) 2027: 2:00 pm At a theater in Cambridge"),
+    ]) + "</ul></noscript></main>"
+    found, _, _ = reading("puppet-showplace", {SOURCES["puppet-showplace"].url: page})
+    assert [(e.title, e.start, e.end) for e in found] == [
+        ("Bear Week: The Bear (10:30 AM, 1 PM and 3 PM)", at("2027-01-09T10:30"), at("2027-01-09T15:45"))]
+    assert "ages 3 - 6" in found[0].text
+
+
+def test_charles_river_museum_skips_evenings_and_reads_a_page_once():
+    home = SOURCES["charles-river-museum"].url
+    item = ('<div class="summary-item-record-type-event"><a class="summary-title-link" href="/events-list/{0}">{0}</a>'
+            '<time class="summary-metadata-item--date">January 9, 2027</time><span class="event-time-12hr">{1}</span></div>')
+    pages = {home: item.format("robots", "10:30 AM – 1:00 PM") + item.format("talk", "7:00 PM – 8:00 PM"),
+             "https://www.charlesrivermuseum.org/events-list/robots": '<nav>Families</nav><article class="eventitem">Fun for kids</article>'}
+    found, _, body = reading("charles-river-museum", pages)
+    assert [(e.title, e.text) for e in found] == [("robots", "Fun for kids")]
+    assert reading("charles-river-museum", pages, body)[1] == [home]
+
+
+def test_a_calendar_full_of_other_things_gives_only_its_family_events():
+    church = next(s for s in load_sources() if s.id == "fuusn")
+    room = "FUUSN-1-Hall (180) [Projector]"
+    events = build([(church, [raw("Worship Service", location=room), raw("Community Breakfast", "Kids eat free", location=room)])], date(2027, 1, 5))
+    assert [(e.title, e.venue, e.town) for e in events] == [("Community Breakfast", "FUUSN", "Newton")]

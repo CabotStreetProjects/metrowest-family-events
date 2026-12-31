@@ -216,7 +216,9 @@
    "venues": [
     "Leventhal-Sidman JCC"
    ],
-   "sources": []
+   "sources": [
+    "JCC Greater Boston"
+   ]
   },
   {
    "id": "west-suburban-ymca",
@@ -451,7 +453,9 @@
    "registration": "unknown",
    "summary": "Sunday children's programs, childcare and community events in West Newton.",
    "venues": [],
-   "sources": []
+   "sources": [
+    "FUUSN"
+   ]
   },
   {
    "id": "cabots",
@@ -488,7 +492,9 @@
    "venues": [
     "Puppet Showplace Theater"
    ],
-   "sources": []
+   "sources": [
+    "Puppet Showplace Theater"
+   ]
   },
   {
    "id": "coolidge-corner-theatre",
@@ -952,7 +958,9 @@
    "registration": "none",
    "summary": "Old machines, inventions and robot events in a riverside mill. Open Wednesday to Saturday.",
    "venues": [],
-   "sources": []
+   "sources": [
+    "Charles River Museum"
+   ]
   },
   {
    "id": "waltham-rink",

@@ -13,6 +13,8 @@
 #   library   true if children's programs count as free unless a fee is mentioned
 #   town      used when an event gives no town of its own
 #   wide_area true if the calendar covers many towns, so an event must name one of the five
+#   families_only  true to keep only what names children or families, for a calendar full of other things
+#   one_place true if everything is at `venue`, whatever room an event names
 #   delay     seconds between requests to the same site. Follow its robots.txt
 
 [[source]]
@@ -290,6 +292,63 @@ audience = "kids"
 category = "sports"
 town = "Newton"
 venue = "The Little Gym, 1261 Centre Street, Newton, MA"
+
+# Its robots.txt closes the calendar's own iCal link and further pages, so only two open pages are read.
+[[source]]
+id = "jcc"
+name = "JCC Greater Boston"
+home = "https://www.bostonjcc.org/calendar/"
+url = "https://www.bostonjcc.org/calendar/"
+format = "jcc"
+every = 6
+delay = 10
+priority = 15
+audience = "mixed"
+town = "Newton"
+venue = "Leventhal-Sidman JCC, 333 Nahanton Street, Newton, MA 02459"
+
+# Shows this month only. Community Kangaroo fills in the start of the next one.
+[[source]]
+id = "puppet-showplace"
+name = "Puppet Showplace Theater"
+home = "https://www.puppetshowplace.org/calendar"
+url = "https://www.puppetshowplace.org/calendar"
+format = "puppet-showplace"
+every = 6
+delay = 10
+priority = 15
+audience = "kids"
+category = "arts"
+town = "Brookline"
+venue = "Puppet Showplace Theater, 32 Station Street, Brookline, MA 02445"
+
+[[source]]
+id = "charles-river-museum"
+name = "Charles River Museum"
+home = "https://www.charlesrivermuseum.org/"
+url = "https://www.charlesrivermuseum.org/"
+format = "charles-river-museum"
+every = 12
+delay = 10
+priority = 15
+audience = "mixed"
+town = "Waltham"
+venue = "Charles River Museum, 154 Moody Street, Waltham, MA 02453"
+
+# The public calendar shown at fuusn.org/events. Most of it is worship and meetings.
+[[source]]
+id = "fuusn"
+name = "FUUSN"
+home = "https://www.fuusn.org/events"
+url = "https://calendar.google.com/calendar/ical/c_51831f96b52775e8a3639e6d8758d47cd1e3d61bc0d9743b6bc539aee0911217%40group.calendar.google.com/public/basic.ics"
+format = "ics"
+every = 6
+priority = 46
+audience = "mixed"
+families_only = true
+one_place = true
+town = "Newton"
+venue = "FUUSN, 1326 Washington Street, Newton, MA 02465"
 
 # WinterFest, January 22 to 24. Spark Newton's terms allow non-commercial reuse that names it as the source.
 [[source]]

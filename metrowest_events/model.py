@@ -29,6 +29,8 @@ class Source:
     delay: float = 20
     every: float = 0
     paused: bool = False
+    families_only: bool = False
+    one_place: bool = False
 
 
 @dataclass
