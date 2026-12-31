@@ -377,7 +377,40 @@ def charles_river_museum(source: Source, pages: dict, first: date, last: date, v
     return found, kept
 
 
+def book_shop_of_needham(source: Source, pages: dict, first: date, last: date, visit):
+    """The sitemap lists one page per event, with the day it last changed. Only new or changed pages are opened."""
+    listed = re.findall(r"<loc>([^<]+)</loc>\s*<lastmod>(\d{4}-\d\d-\d\d)", visit(source.url))
+    if not listed:
+        raise ValueError("no events in the sitemap")
+    since = (first - timedelta(days=120)).isoformat()
+    found, kept = [], {}
+    for url, changed in listed:
+        if changed < since or url.endswith("/form") or not re.search(r"story-?time|kids|child|famil", url):
+            continue
+        old = pages.get(url)
+        if not old or old["changed"] != changed:
+            old = {"changed": changed, "event": _schema_event(visit(url), url)}
+        kept[url] = old
+        if old["event"]:
+            found.append(old["event"])
+    return found, kept
+
+
+def _schema_event(page: str, url: str) -> dict | None:
+    for script in BeautifulSoup(page, "html.parser").select('script[type="application/ld+json"]'):
+        data = json.loads(script.string or "null")
+        if isinstance(data, dict) and data.get("@type") == "Event":
+            if str(data.get("eventStatus", "")).endswith(("Cancelled", "Postponed")):  # also said of events that are over
+                return None
+            start, end = (datetime.fromisoformat(data[k]).astimezone(ZONE).replace(tzinfo=None) if data.get(k) else None
+                          for k in ("startDate", "endDate"))
+            place = data.get("location") or {}
+            return _facts(url, data["name"], data.get("description", ""), f"{place.get('name')}, {place.get('address')}", url, start, end)
+    raise ValueError("no event on the page")
+
+
 READERS = {
+    "book-shop-of-needham": book_shop_of_needham,
     "jcc": jcc,
     "puppet-showplace": puppet_showplace,
     "charles-river-museum": charles_river_museum,

@@ -151,7 +151,7 @@ def suitability(source: Source, event: RawEvent, ages: tuple[int, int | None] | 
     if ages and ages[0] > 12:
         return None
     if source.only:
-        return "general"
+        return "kids" if source.audience == "kids" else "general"
 
     states_child_age = ages is not None and ages != (0, None)
     kids_tag = re.search(r"child|kids|famil", tags, re.I)
@@ -166,8 +166,8 @@ def suitability(source: Source, event: RawEvent, ages: tuple[int, int | None] | 
     return "general" if source.town == "Newton" else None
 
 
-def is_performance(source: Source, event: RawEvent) -> bool:
-    """For a school calendar: an evening or weekend performance, not something for its own students.
+def is_wanted(source: Source, event: RawEvent) -> bool:
+    """For a calendar mostly for its own members: a title we look for, after school hours or on a weekend.
 
     An all-day entry beside the single nights only says that a run is on.
     """

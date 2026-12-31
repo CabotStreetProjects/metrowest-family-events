@@ -14,7 +14,7 @@
 #   town      used when an event gives no town of its own
 #   wide_area true if the calendar covers many towns, so an event must name one of ours
 #   families_only  true to keep only what names children or families, for a calendar full of other things
-#   only      words an event's title must have, for a school calendar that is mostly for its own students
+#   only      words an event's title must have, for a calendar that is mostly for its own students or members
 #   one_place true if everything is at `venue`, whatever room an event names
 #   delay     seconds between requests to the same site. Follow its robots.txt
 
@@ -414,6 +414,37 @@ category = "arts"
 only = "theat(?:re|er) ink|south stage|unified theat|lab theater|concert|\\bjazz\\b|strings night|choral night|\\bpops\\b|springfest|winterfest|talent show|rock night|choreography project|improv|sketch comedy|asian night|culture night"
 town = "Newton"
 venue = "Newton South High School, 140 Brandeis Road, Newton, MA 02459"
+
+# Read since 2026-12-31. Its classes, preschool and parents' groups are left out.
+[[source]]
+id = "temple-beth-elohim"
+name = "Temple Beth Elohim"
+home = "https://tbewellesley.org/events/category/toddler-to-teen/"
+url = "https://tbewellesley.org/events/category/toddler-to-teen/list/?ical=1"
+format = "ics"
+every = 6
+priority = 47
+audience = "kids"
+category = "festivals"
+only = "\\btot\\b|morning of mitzvot|\\btgis\\b|\\bfamil(?:y|ies)\\b"
+one_place = true
+town = "Wellesley"
+venue = "Temple Beth Elohim, 10 Bethel Road, Wellesley, MA 02481"
+
+# Only what its title says is for children. Wellesley Books refused our reader the same day (403).
+[[source]]
+id = "book-shop-of-needham"
+name = "The Book Shop of Needham"
+home = "https://www.thebookshopofneedham.com/events"
+url = "https://www.thebookshopofneedham.com/event-pages-sitemap.xml"
+format = "book-shop-of-needham"
+every = 12
+delay = 5
+priority = 15
+audience = "kids"
+category = "stories"
+town = "Needham"
+venue = "The Book Shop of Needham, 283 Chestnut Street, Needham, MA 02492"
 
 # WinterFest, January 22 to 24. Spark Newton's terms allow non-commercial reuse that names it as the source.
 [[source]]

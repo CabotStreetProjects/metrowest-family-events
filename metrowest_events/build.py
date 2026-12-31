@@ -25,7 +25,7 @@ def weekends(today: date, count: int = WEEKENDS_PUBLISHED) -> list[tuple[date, d
 def make_event(source: Source, raw: RawEvent, spans: list[tuple[date, date]]) -> Event | None:
     """Apply every check. None means the event is not shown."""
     if source.only:
-        if not facts.is_performance(source, raw):
+        if not facts.is_wanted(source, raw):
             return None
         raw = replace(raw, title=_programme_title(raw), url=raw.url or source.home)
     title = _clean_title(raw.title)
@@ -33,6 +33,8 @@ def make_event(source: Source, raw: RawEvent, spans: list[tuple[date, date]]) ->
         return None
     words = f"{raw.title}\n{raw.text}"
     ages = facts.ages_of(raw.title) or facts.ages_of(raw.text)
+    if source.only and ages is None and "grade" not in ", ".join(raw.tags).lower():
+        ages = facts.ages_of(", ".join(raw.tags))
     fit = facts.suitability(source, raw, ages)
     if fit is None or (source.families_only and fit != "kids"):
         return None
@@ -80,8 +82,9 @@ def _clean_title(title: str) -> str:
 
 
 def _programme_title(raw: RawEvent) -> str:
-    """Tidy a school calendar's shorthand, such as "Theatre Ink-Lost and Found" or last year's date."""
-    title = re.sub(r"^(Theatre Ink(?: Musical)?)\s*-\s*", r"\1: ", raw.title)
+    """Tidy a calendar's shorthand, such as "Theatre Ink-Lost and Found" or last year's date."""
+    title = re.sub(r"\s*\(In Person\)", "", raw.title, flags=re.I)
+    title = re.sub(r"^(Theatre Ink(?: Musical)?)\s*-\s*", r"\1: ", title)
     title = re.sub(r"\s*[-/]?\s*\b(?:Music Concert|Music Dept)\b\s*-?\s*$", "", title)
     return re.sub(rf"\s*\b(?!{raw.start.year}\b)20\d\d\b", "", title)
 

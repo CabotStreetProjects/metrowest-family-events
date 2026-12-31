@@ -224,3 +224,23 @@ def test_a_school_calendar_gives_only_its_shows_and_concerts():
         ("Theatre Ink: Lost and Found", "Newton North High School"), ("Student Improv", "Newton North High School"),
         ("Second Thursday Concert", "Cooper Center for Active Living")]
     assert found[0].url == school.home and found[0].ages is None and found[0].address
+
+
+def test_book_shop_of_needham():
+    def page(name, start, status):
+        return ('<script type="application/ld+json">{"@type":"Event","name":"%s","description":"Stories.","startDate":"%s","endDate":null,'
+                '"eventStatus":"https://schema.org/%s","location":{"name":"The Book Shop of Needham","address":"283 Chestnut St, Needham, MA 02492, USA"}}</script>'
+                % (name, start, status))
+
+    base = "https://www.thebookshopofneedham.com/events-1/"
+    entry = "<url><loc>" + base + "{}</loc><lastmod>{}</lastmod></url>"
+    pages = {
+        SOURCES["book-shop-of-needham"].url: entry.format("storytime-sundays", "2026-12-28") + entry.format("kids-signing", "2026-12-20")
+        + entry.format("storytime-sundays/form", "2026-12-28") + entry.format("an-evening-with-an-author", "2026-12-28") + entry.format("storytime-old", "2026-05-01"),
+        base + "storytime-sundays": page("Storytime Sundays", "2027-01-10T16:00:00Z", "EventScheduled"),
+        base + "kids-signing": page("Kids signing", "2026-12-19T10:00:00-05:00", "EventCancelled"),
+    }
+    found, visited, body = reading("book-shop-of-needham", pages)
+    assert [(e.title, e.start.hour) for e in found] == [("Storytime Sundays", 11)]
+    assert len(visited) == 3
+    assert len(reading("book-shop-of-needham", pages, body)[1]) == 1
