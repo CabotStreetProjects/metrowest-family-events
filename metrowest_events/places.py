@@ -14,7 +14,7 @@ NEWTON_VILLAGES = (
 OTHER_TOWNS = (
     "Allston", "Arlington", "Belmont", "Boston", "Brighton", "Cambridge", "Concord", "Dedham", "Dover",
     "Framingham", "Jamaica Plain", "Lexington", "Lincoln", "Natick", "Norwood", "Roslindale", "Roxbury",
-    "Somerville", "Sudbury", "Watertown", "Wayland", "Weston", "Westwood",
+    "Somerville", "Sudbury", "Watertown", "Wayland", "Westwood",
 )
 NEWTON_ZIPS = {"02456", "02458", "02459", "02460", "02461", "02462", "02464", "02465", "02466", "02468", "02495"}
 
@@ -61,7 +61,7 @@ def town_of(text: str) -> str | None:
 
 
 def locate(source: Source, location: str, title: str) -> tuple[str, str, str | None] | None:
-    """Return (town, venue, address), or None when the place is unknown or outside the five towns."""
+    """Return (town, venue, address), or None when the place is unknown or outside the towns covered."""
     location = re.sub(r"\s+", " ", location.replace("\n", ", ")).strip(" ,")
     own_library = source.library and source.venue
 
@@ -84,7 +84,7 @@ def locate(source: Source, location: str, title: str) -> tuple[str, str, str | N
     if not location:
         return None
     if source.wide_area:
-        # The last part is the town. An unfamiliar one means the event is outside the five towns.
+        # The last part is the town. An unfamiliar one means the event is outside the towns covered.
         parts = [part.strip() for part in location.split(",")]
         parts = [part for part in parts if part and not re.fullmatch(r"(?:MA|Mass\.?|Massachusetts|United States)?\s*(?:\d{5}(?:-\d{4})?)?", part, re.I)]
         town = town_of(parts[-1]) if parts else None

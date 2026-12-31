@@ -1,6 +1,6 @@
 # MetroWest family events
 
-`events.json` lists family events for the coming weekends in Newton, Needham, Waltham, Wellesley and Brookline, Massachusetts. It is refreshed about every hour, and the MetroWest Family Activities app reads it.
+`events.json` lists family events for the coming weekends in Newton, Needham, Waltham, Wellesley, Brookline and Weston, Massachusetts. It is refreshed about every hour, and the MetroWest Family Activities app reads it.
 
 Every event credits and links to the calendar that published it. Check the original listing before you go, because times and places can change.
 

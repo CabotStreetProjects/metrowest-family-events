@@ -9,7 +9,7 @@ from importlib import resources
 from zoneinfo import ZoneInfo
 
 ZONE = ZoneInfo("America/New_York")
-TOWNS = ("Newton", "Needham", "Waltham", "Wellesley", "Brookline")
+TOWNS = ("Newton", "Needham", "Waltham", "Wellesley", "Brookline", "Weston")
 
 
 @dataclass(frozen=True)

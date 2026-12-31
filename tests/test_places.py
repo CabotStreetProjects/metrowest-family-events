@@ -7,9 +7,10 @@ from urllib.parse import urlparse
 
 import pytest
 
+from metrowest_events.model import TOWNS
+
 FILE = Path(__file__).parent.parent / "places.json"
 LIST = json.loads(FILE.read_text("utf-8")) if FILE.exists() else {"version": 1, "checkedAt": "2026-12-31", "places": []}
-TOWNS = {"Newton", "Brookline", "Needham", "Waltham", "Wellesley"}
 GROUPS = {"crafts", "music", "shows", "sports", "stories", "play", "culture", "food"}
 FIELDS = {"id", "name", "kind", "group", "town", "address", "ages", "price", "registration", "summary", "url", "venues", "sources"}
 

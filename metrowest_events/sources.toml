@@ -12,7 +12,7 @@
 #             "mixed"  outside Newton, an event must say it is for children or families
 #   library   true if children's programs count as free unless a fee is mentioned
 #   town      used when an event gives no town of its own
-#   wide_area true if the calendar covers many towns, so an event must name one of the five
+#   wide_area true if the calendar covers many towns, so an event must name one of ours
 #   families_only  true to keep only what names children or families, for a calendar full of other things
 #   one_place true if everything is at `venue`, whatever room an event names
 #   delay     seconds between requests to the same site. Follow its robots.txt
