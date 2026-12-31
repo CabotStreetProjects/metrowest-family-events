@@ -179,3 +179,9 @@ def test_library_lessons_and_full_classes_are_left_out(title):
 )
 def test_group(category, title, summary, expected):
     assert group_of(category, title, summary) == expected
+
+
+def test_two_grades_and_high_school_seniors():
+    assert ages_of("BookClub: 4th & 5th Grades") == (9, 11)
+    run = raw("New Year's Day 5K", "All ages welcome. Proceeds fund scholarships for high school seniors.")
+    assert suitability(source(town="Needham"), run, (0, None)) == "kids"

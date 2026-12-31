@@ -115,3 +115,8 @@ def test_like_names_at_two_addresses_and_times_stay_apart():
         (source("two", audience="kids"), [raw("Parents Night Out - Kids Night In", location="Church, 1326 Washington Street, Newton, MA", start="2027-01-08T17:30", end="2027-01-08T20:30")]),
     ], date(2027, 1, 5))
     assert len(events) == 2
+
+
+def test_two_evening_shows_in_one_entry_are_not_a_day_long_event():
+    event = make_event(source(audience="kids"), raw("The Musical", start="2027-01-08T19:00", end="2027-01-09T19:00"), weekends(date(2027, 1, 5)))
+    assert not event.all_day and event.start.hour == 19 and event.end is None

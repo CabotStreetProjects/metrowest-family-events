@@ -35,6 +35,7 @@ KNOWN_PLACES = [
     (r"brookline village", None, "361 Washington St, Brookline, MA 02445", "Brookline"),
     (r"hills branch", None, "210 Washington St, Wellesley, MA 02481", "Wellesley"),
     (r"fells branch", None, "308 Weston Rd, Wellesley, MA 02482", "Wellesley"),
+    (r"weston public library", None, "87 School St, Weston, MA 02493", "Weston"),
     (r"wellesley free library|main library", None, "530 Washington St, Wellesley, MA 02482", "Wellesley"),
 ]
 _STREET = re.compile(

@@ -76,7 +76,7 @@ def _grades(text: str) -> tuple[int, int | None] | None:
     one = r"(pre-?k|kindergarten|k|\d{1,2}(?:st|nd|rd|th)?)"
     match = re.search(rf"\bgrades?\s*{one}\s*(?:-|–|—|to|through)\s*{one}\b", text, re.I) or re.search(
         rf"\b{one}\s*(?:-|–|—|to|through)\s*(\d{{1,2}}(?:st|nd|rd|th))\b", text, re.I
-    )
+    ) or re.search(rf"\b{one}\s*(?:&|and)\s*(\d{{1,2}}(?:st|nd|rd|th))\s+grade", text, re.I)
     if match:
         low, high = _grade(match[1]), _grade(match[2])
         return (low + 5, high + 6) if low <= high <= 12 else None
@@ -123,7 +123,7 @@ _NOT_AN_EVENT = re.compile(
 )
 _ADULT = re.compile(
     r"\badults? only\b|(?<!\d )\bfor (?:older )?adults\b(?! and (?:kids|children|teens))|\b(?:18|21)\s*\+|\bages? (?:18|21)\b|\b(?:18|21) and (?:over|up|older)\b"
-    r"|\bseniors?\b(?! (?:high|center))|\bsenior citizens?\b|\bthis adult (?:workshop|class|program)\b|\bolder adults?\b|\bburlesque\b|\bwine tasting\b|\bbeer tasting\b|\bspeed dating\b",
+    r"|(?<!school )\bseniors?\b(?! (?:high|center))|\bsenior citizens?\b|\bthis adult (?:workshop|class|program)\b|\bolder adults?\b|\bburlesque\b|\bwine tasting\b|\bbeer tasting\b|\bspeed dating\b",
     re.I,
 )
 _ADULT_TAGS = re.compile(r"\badults?\b|\bseniors?\b|\bbookmobile\b", re.I)

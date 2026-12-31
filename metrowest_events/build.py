@@ -87,6 +87,8 @@ def _timing(raw: RawEvent, spans: list[tuple[date, date]]) -> tuple[datetime, da
     if end is not None and end <= start:
         end = None
 
+    if end and start.hour >= 12 and end - start >= timedelta(hours=23) and end.time() == start.time():
+        end = None  # "Friday 7 PM to Saturday 7 PM" means two evening shows, not a day-long one
     if end and end - start >= timedelta(hours=23):
         all_day = True
     if not all_day and start.hour < 7:
