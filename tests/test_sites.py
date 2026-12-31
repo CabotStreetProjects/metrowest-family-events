@@ -244,3 +244,29 @@ def test_book_shop_of_needham():
     assert [(e.title, e.start.hour) for e in found] == [("Storytime Sundays", 11)]
     assert len(visited) == 3
     assert len(reading("book-shop-of-needham", pages, body)[1]) == 1
+
+
+def test_mosesian():
+    home = SOURCES["mosesian"].url
+    def item(name, start, end):
+        return (f'<div class="sugar-calendar-event-list-block__gridview__event"><h4><a href="/events/{name}/">{name}</a></h4>'
+                f'<time datetime="{start}">x</time><time datetime="{end}">x</time></div>')
+    pages = {home: item("lights", "2027-01-16T17:00:00", "2027-01-16T18:30:00") + item("exhibit", "2027-01-08T12:00:00", "2027-02-08T18:00:00"),
+             "https://www.mosesianarts.org/events/lights/": '<nav>Children</nav><meta property="og:description" content="A lantern parade.">'}
+    found, _, body = reading("mosesian", pages)
+    assert [(e.title, e.text, e.start.hour) for e in found] == [("lights", "A lantern parade. For families.", 17)]
+    assert reading("mosesian", pages, body)[1] == [home]
+
+
+def test_watertown_news():
+    article = "https://watertownmanews.com/2027/01/07/weekend-fun/"
+    pages = {
+        SOURCES["watertown-news"].url: f"<rss><channel><item><title>T</title><link>{article}</link></item></channel></rss>",
+        article: '<p class="wp-block-paragraph">Happy weekend</p>'
+        '<p class="wp-block-paragraph">CONCERT FOR LITTLE ONES<br>Sunday, Jan. 10, 2-3 p.m.<br>Library, 123 Main St.</p><p class="wp-block-paragraph">For ages 3 to 8.</p>'
+        '<p class="wp-block-paragraph">WRONG DAY<br>Monday, Jan. 10, 2-3 p.m.<br>Library, 123 Main St.</p>'
+        '<p class="wp-block-paragraph">A FILM<br>Various times<br>Library, 123 Main St.</p>',
+    }
+    found, _, body = reading("watertown-news", pages)
+    assert [(e.title, e.text, e.start.isoformat()[:16], e.end.hour) for e in found] == [("Concert for Little Ones", "For ages 3 to 8.", "2027-01-10T14:00", 15)]
+    assert len(reading("watertown-news", pages, body)[1]) == 1

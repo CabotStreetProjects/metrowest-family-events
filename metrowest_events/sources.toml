@@ -214,6 +214,46 @@ library = true
 town = "Watertown"
 venue = "Watertown Free Public Library"
 
+# Shows for children and community celebrations. Its exhibits and evenings for adults are left out.
+[[source]]
+id = "mosesian"
+name = "Mosesian Center for the Arts"
+home = "https://www.mosesianarts.org/whats-on/"
+url = "https://www.mosesianarts.org/whats-on/"
+format = "mosesian"
+every = 6
+delay = 10
+priority = 44
+audience = "mixed"
+town = "Watertown"
+venue = "Mosesian Center for the Arts, 321 Arsenal Street, Watertown, MA 02472"
+
+# A weekly article. Facts only, and the library's own listing wins when both have an event.
+[[source]]
+id = "watertown-news"
+name = "Watertown News"
+home = "https://watertownmanews.com/tag/weekend-fun/"
+url = "https://watertownmanews.com/tag/weekend-fun/feed/"
+format = "watertown-news"
+every = 6
+delay = 10
+priority = 46
+audience = "mixed"
+town = "Watertown"
+
+# Mostly meetings, so only titles that name something to go to. Quiet in winter.
+[[source]]
+id = "watertown-city"
+name = "City of Watertown"
+home = "https://calendar.google.com/calendar/embed?src=c_7ts9agcrrqcvlblddvdi8t0pk8%40group.calendar.google.com&ctz=America%2FNew_York"
+url = "https://calendar.google.com/calendar/ical/c_7ts9agcrrqcvlblddvdi8t0pk8%40group.calendar.google.com/public/basic.ics"
+format = "ics"
+every = 12
+priority = 47
+audience = "mixed"
+only = "\\bconcert|\\bparade\\b|\\bfaire?\\b|festival|\\bmovies?\\b|egg hunt|tree lighting|touch a truck|family (?:day|night|fun)|river of light"
+town = "Watertown"
+
 [[source]]
 id = "weston-hub"
 name = "The Weston Hub"

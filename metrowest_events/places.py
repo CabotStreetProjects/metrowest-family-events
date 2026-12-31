@@ -36,6 +36,7 @@ KNOWN_PLACES = [
     (r"hills branch", None, "210 Washington St, Wellesley, MA 02481", "Wellesley"),
     (r"fells branch", None, "308 Weston Rd, Wellesley, MA 02482", "Wellesley"),
     (r"weston public library", None, "87 School St, Weston, MA 02493", "Weston"),
+    (r"saltonstall park", "Saltonstall Park", "149 Main St, Watertown, MA 02472", "Watertown"),
     (r"watertown free public library", None, "123 Main St, Watertown, MA 02472", "Watertown"),
     (r"wellesley free library|main library", None, "530 Washington St, Wellesley, MA 02482", "Wellesley"),
 ]

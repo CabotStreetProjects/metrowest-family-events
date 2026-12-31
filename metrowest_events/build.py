@@ -39,7 +39,7 @@ def make_event(source: Source, raw: RawEvent, spans: list[tuple[date, date]]) ->
     if fit is None or (source.families_only and fit != "kids"):
         return None
     place = locate(source, source.venue if source.one_place else raw.location, raw.title)
-    if place is None and source.only:
+    if place is None and source.only and source.venue:
         place = locate(source, source.venue, raw.title)  # "Auditorium" is a room at the school
     if place is None:
         return None

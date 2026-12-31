@@ -396,6 +396,88 @@ def book_shop_of_needham(source: Source, pages: dict, first: date, last: date, v
     return found, kept
 
 
+def mosesian(source: Source, pages: dict, first: date, last: date, visit):
+    """The page gives exact times. Each show's own page describes it in one line for search engines."""
+    items = BeautifulSoup(visit(source.url), "html.parser").select("div.sugar-calendar-event-list-block__gridview__event")
+    if not items:
+        raise ValueError("no events on the page")
+    found, kept = [], {}
+    for item in items:
+        link, times = item.select_one("h4 a"), [t["datetime"] for t in item.select("time[datetime]")]
+        if not link or not times:
+            raise ValueError("an event looks different")
+        start, end = datetime.fromisoformat(times[0]).replace(tzinfo=None), datetime.fromisoformat(times[-1]).replace(tzinfo=None)
+        # An exhibit runs for weeks.
+        if start.date() != end.date() or end <= start or not first <= start.date() <= last:
+            continue
+        url = urllib.parse.urljoin(source.url, link["href"])
+        if url not in pages:
+            about = BeautifulSoup(visit(url), "html.parser").select_one('meta[property="og:description"], meta[name="description"]')
+            pages[url] = about["content"][:2000] if about else ""
+        kept[url] = pages[url]
+        title = _words(link)
+        text = kept[url]
+        if re.search(r"\b(?:parade|lanterns?|community celebration)\b", f"{title} {text}", re.I):
+            text += " For families."
+        found.append(_facts(url, title, text, source.venue, url, start, end))
+    return found, kept
+
+
+def watertown_news(source: Source, pages: dict, first: date, last: date, visit):
+    """The paper's weekly "Weekend Fun" article: a title in capitals, then the date and time, then the place."""
+    items = [i for i in BeautifulSoup(visit(source.url), "html.parser").select("item")]
+    if not items:
+        raise ValueError("no articles")
+    # html.parser reads <link> as an empty tag, so its address is the text after it.
+    text = str(items[0])
+    link = re.search(r"https://watertownmanews\.com/(\d{4})/(\d\d)/(\d\d)/[^\s<\"]+", text)
+    if not link:
+        raise ValueError("no link to the article")
+    url, posted = link[0], date(int(link[1]), int(link[2]), int(link[3]))
+    if posted < first - timedelta(days=7):
+        return [], {}
+    if url not in pages:
+        lines = BeautifulSoup(re.sub(r"<br\s*/?>", "\n", visit(url)), "html.parser").select("p.wp-block-paragraph")
+        pages[url] = [[re.sub(r"\s+", " ", line).strip() for line in p.get_text().split("\n") if line.strip()] for p in lines]
+    found = []
+    paragraphs = pages[url]
+    for index, lines in enumerate(paragraphs):
+        if len(lines) < 3 or lines[0] != lines[0].upper():
+            continue
+        times = _paper_time(lines[1], posted)
+        if not times or not first <= times[0].date() <= last:
+            continue
+        about = paragraphs[index + 1] if index + 1 < len(paragraphs) else []
+        found.append(_facts(f"{url}#{lines[0]}", _sentence_case(lines[0]), " ".join(about)[:2000], ", ".join(lines[2:]), url, *times))
+    return found, {url: paragraphs}
+
+
+def _paper_time(text: str, posted: date) -> tuple[datetime, datetime | None] | None:
+    """"Sunday, Jan. 3, 2-3 p.m." The weekday must agree with the date."""
+    match = re.fullmatch(r"(\w+), (\w{3,9})\.? (\d{1,2}), ([\d:]+|noon)\s*([ap]\.?m\.?)?(?:\s*(?:-|–|to)\s*([\d:]+|noon)\s*([ap]\.?m\.?)?)?", text.strip())
+    if not match:
+        return None
+    month = next((i for i, name in enumerate(_MONTHS, 1) if name.startswith(match[2].lower())), None)
+    day = nearest(month, int(match[3]), posted - timedelta(days=60)) if month else None
+    if not day or match[1].lower() != _DAYS[day.weekday()]:
+        return None
+    begin_half, end_half = ((h or "").replace(".", "").lower() or None for h in (match[5], match[7]))
+    finish = clock(match[6], end_half) if match[6] else None
+    if match[6] and not finish:
+        return None
+    begin = clock(match[4], begin_half or end_half)
+    if not begin:
+        return None
+    start, end = _at(day, begin), _at(day, finish) if finish else None
+    return None if end and end <= start else (start, end)
+
+
+def _sentence_case(title: str) -> str:
+    small = {"a", "an", "and", "at", "for", "from", "in", "of", "on", "the", "to", "with"}
+    words = [w if i and w in small else w[:1].upper() + w[1:] for i, w in enumerate(title.lower().split())]
+    return " ".join(words)
+
+
 def _schema_event(page: str, url: str) -> dict | None:
     for script in BeautifulSoup(page, "html.parser").select('script[type="application/ld+json"]'):
         data = json.loads(script.string or "null")
@@ -410,6 +492,8 @@ def _schema_event(page: str, url: str) -> dict | None:
 
 
 READERS = {
+    "mosesian": mosesian,
+    "watertown-news": watertown_news,
     "book-shop-of-needham": book_shop_of_needham,
     "jcc": jcc,
     "puppet-showplace": puppet_showplace,
