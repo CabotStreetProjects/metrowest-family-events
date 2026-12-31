@@ -133,4 +133,5 @@ def test_a_library_room_lent_to_a_club_is_not_shown():
     library = source(town="Watertown", library=True, venue="Library", skip_tags="community events")
     events = [raw("Family Gathering", tags=["Community Events"], location="Library, 123 Main St, Watertown, MA"),
               raw("Family Concert", tags=["Community Events", "Children"], location="Library, 123 Main St, Watertown, MA")]
-    assert [e.title for e in build([(library, events)], date(2027, 1, 5))] == ["Family Concert"]
+    spans = weekends(date(2027, 1, 5))
+    assert [e.title for e in events if make_event(library, e, spans)] == ["Family Concert"]
