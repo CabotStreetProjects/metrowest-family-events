@@ -25,6 +25,13 @@ FORMAT_VERSION = 1
 KEEP_FAILED_SOURCE = timedelta(hours=24)
 
 
+def _ages(event: Event) -> dict | None:
+    if not event.ages:
+        return None
+    # "only" is there when the source turns other ages away, not when it suggests an age.
+    return {"min": event.ages[0], "max": event.ages[1]} | ({"only": True} if event.ages_only else {})
+
+
 def as_json(event: Event, checked: dict[str, str]) -> dict:
     return {
         "id": event.id,
@@ -39,7 +46,7 @@ def as_json(event: Event, checked: dict[str, str]) -> dict:
         "town": event.town,
         "venue": event.venue,
         "address": event.address,
-        "ages": {"min": event.ages[0], "max": event.ages[1]} if event.ages else None,
+        "ages": _ages(event),
         "price": event.price,
         "registration": event.registration,
         "url": event.url,

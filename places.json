@@ -127,7 +127,9 @@
       "url": "https://www.thelittlegym.com/massachusetts-newton-centre/",
       "ages": {
         "min": 0,
-        "max": 12
+        "minMonths": 4,
+        "max": 12,
+        "only": true
       },
       "price": {
         "kind": "paid"
@@ -137,7 +139,8 @@
       "venues": [],
       "sources": [
         "The Little Gym of Newton Centre"
-      ]
+      ],
+      "note": "Classes are split by age."
     },
     {
       "id": "my-gym-newton",
@@ -179,7 +182,8 @@
       "venues": [
         "Energy Gymnastics"
       ],
-      "sources": []
+      "sources": [],
+      "note": "Drop In Play-Time is only for crawlers to age 6."
     },
     {
       "id": "exxcel",
@@ -585,7 +589,9 @@
       "url": "https://www.vikingcamps.com/activity-center/open-play/",
       "ages": {
         "min": 0,
-        "max": 5
+        "minMonths": 6,
+        "max": 5,
+        "only": true
       },
       "price": {
         "kind": "paid",
@@ -654,7 +660,8 @@
       "venues": [
         "Goldfish Swim School"
       ],
-      "sources": []
+      "sources": [],
+      "note": "Lessons are for 4 months to 12 years."
     },
     {
       "id": "larz-anderson-auto-museum",
@@ -785,10 +792,7 @@
       "town": "Needham",
       "address": "16 Chestnut Street, Needham, MA 02492",
       "url": "https://needhambowl.com/",
-      "ages": {
-        "min": 4,
-        "max": null
-      },
+      "ages": null,
       "price": {
         "kind": "paid",
         "note": "$36 a lane per hour, shoes $3"
@@ -819,7 +823,8 @@
       "venues": [
         "Goldfish Swim School"
       ],
-      "sources": []
+      "sources": [],
+      "note": "Lessons are for 4 months to 12 years."
     },
     {
       "id": "charles-river-ymca",
@@ -1828,7 +1833,29 @@
       "venues": [
         "School of Rock Watertown"
       ],
-      "sources": []
+      "sources": [],
+      "note": "Programs are split by age, from 4 to 18."
+    },
+    {
+      "id": "lookout-farm",
+      "name": "Lookout Farm",
+      "kind": "Farm with a play area",
+      "group": "play",
+      "town": "Natick",
+      "address": "89 Pleasant Street South, Natick, MA 01760",
+      "url": "https://www.lookoutfarm.com/",
+      "ages": null,
+      "price": {
+        "kind": "unknown"
+      },
+      "registration": "unknown",
+      "summary": "Orchard with fruit picking, a corn maze and a tractor play area in season, plus a taproom for meals.",
+      "venues": [
+        "Lookout Farm",
+        "Belkin Family Lookout Farm"
+      ],
+      "sources": [],
+      "note": "In winter, the taproom is open Thursday to Sunday. Call about the play area."
     }
   ]
 }

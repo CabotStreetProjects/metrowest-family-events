@@ -9,6 +9,9 @@ import pytest
 
 from metrowest_events.model import TOWNS
 
+# A place asked for by name, outside the towns whose events are listed.
+ONE_OFFS = {"lookout-farm": "Natick"}
+
 FILE = Path(__file__).parent.parent / "places.json"
 LIST = json.loads(FILE.read_text("utf-8")) if FILE.exists() else {"version": 1, "checkedAt": "2026-12-31", "places": []}
 GROUPS = {"crafts", "music", "shows", "sports", "stories", "play", "culture", "food"}
@@ -26,11 +29,13 @@ def test_list():
 @pytest.mark.parametrize("place", LIST["places"], ids=lambda p: p["id"])
 def test_place(place):
     assert FIELDS <= set(place) <= FIELDS | {"note"}
-    assert place["town"] in TOWNS and place["group"] in GROUPS
+    assert (place["town"] in TOWNS or ONE_OFFS.get(place["id"]) == place["town"]) and place["group"] in GROUPS
     assert place["name"] and place["kind"] and len(place["kind"]) <= 40
     assert ", MA" in place["address"], "a street address, for directions"
     if place["ages"]:
+        assert set(place["ages"]) <= {"min", "minMonths", "max", "only"} and place["ages"].get("only") in (None, True)
         low, high = place["ages"]["min"], place["ages"]["max"]
+        assert "minMonths" not in place["ages"] or (low == 0 and 0 < place["ages"]["minMonths"] < 12)
         assert isinstance(low, int) and low >= 0 and (high is None or (isinstance(high, int) and high >= low))
     assert place["price"]["kind"] in {"free", "paid", "mixed", "unknown"} and len(place["price"].get("note") or "") <= 60
     assert place["registration"] in {"none", "required", "unknown"}

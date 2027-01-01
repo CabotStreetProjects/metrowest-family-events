@@ -69,6 +69,7 @@ class Event:
     url: str
     source: Source
     for_kids: bool
+    ages_only: bool = False
     aliases: list[str] = field(default_factory=list)
     also: list[Source] = field(default_factory=list)
 

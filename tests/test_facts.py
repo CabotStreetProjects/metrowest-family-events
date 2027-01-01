@@ -1,6 +1,6 @@
 import pytest
 
-from metrowest_events.facts import ages_of, category_of, group_of, is_cancelled, price_of, registration_of, suitability
+from metrowest_events.facts import ages_of, category_of, group_of, is_cancelled, price_of, registration_of, strict_ages, suitability
 from metrowest_events.places import locate
 
 from .helpers import raw, source
@@ -185,3 +185,37 @@ def test_two_grades_and_high_school_seniors():
     assert ages_of("BookClub: 4th & 5th Grades") == (9, 11)
     run = raw("New Year's Day 5K", "All ages welcome. Proceeds fund scholarships for high school seniors.")
     assert suitability(source(town="Needham"), run, (0, None)) == "kids"
+
+
+@pytest.mark.parametrize("text, expected", [
+    ("For kids in grade 2 only.", (7, 8)),
+    ("Crafts and games. For sixth graders only!", (11, 12)),
+    ("Ages 3-5 only", (3, 5)),
+    ("Ages 3 to 5 only, please.", (3, 5)),
+    ("This class is only for children under 2.", (0, 2)),
+    ("Open gym for children ages 2 and under only", (0, 2)),
+    ("Limited to ages 6-9.", (6, 9)),
+    ("Limited to 4 to 6 year olds", (4, 6)),
+    ("Ages 0-2. No older siblings, please.", (0, 2)),
+    ("Climbers must be at least 4 years old.", (4, None)),
+    ("Ages 4 and up. Children must be 4 or older to take part.", (4, None)),
+])
+def test_a_stated_limit_is_strict(text, expected):
+    assert strict_ages("", text, ages_of(text)) == (expected, True)
+
+
+@pytest.mark.parametrize("text", [
+    "Best for ages 3 to 6.",
+    "Recommended for kids ages 0-5 and their families.",
+    "Intended for ages 5-9 and accompanying siblings.",
+    "Ages 4 & up. Younger children are welcome ONLY when accompanied by an adult.",
+    "Ages 0-5. Only 10 spots available.",
+    "All ages. Children must be 9 or older to attend alone.",
+    "For ages 8 - 13. Space is limited to 12 kids.",
+    "Ages 1-3, older siblings are always welcome. Toddlers only on the mat.",
+    "Ages 5 to 8. You only need to register once.",
+    "Ages 5-12. Cash only.",
+    "Ages 5 to 12 only when accompanied by an adult.",
+])
+def test_a_suggested_age_is_not_strict(text):
+    assert strict_ages("", text, ages_of(text)) == (ages_of(text), False)

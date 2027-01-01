@@ -35,6 +35,7 @@ def make_event(source: Source, raw: RawEvent, spans: list[tuple[date, date]]) ->
     ages = facts.ages_of(raw.title) or facts.ages_of(raw.text)
     if source.only and ages is None and "grade" not in ", ".join(raw.tags).lower():
         ages = facts.ages_of(", ".join(raw.tags))
+    ages, ages_only = facts.strict_ages(raw.title, raw.text, ages)
     fit = facts.suitability(source, raw, ages)
     if fit is None or (source.families_only and fit != "kids"):
         return None
@@ -67,6 +68,7 @@ def make_event(source: Source, raw: RawEvent, spans: list[tuple[date, date]]) ->
         url=raw.url,
         source=source,
         for_kids=fit == "kids",
+        ages_only=ages_only,
     )
 
 
@@ -175,7 +177,8 @@ def merge(events: list[Event]) -> list[Event]:
             kept.append(event)
             continue
         match.aliases.append(event.id)
-        match.ages = match.ages or event.ages
+        if match.ages is None or match.ages == event.ages:
+            match.ages, match.ages_only = event.ages, match.ages_only or event.ages_only
         match.address = match.address or event.address
         if not match.all_day:
             match.end = match.end or event.end

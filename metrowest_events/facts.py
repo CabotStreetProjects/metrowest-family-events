@@ -36,6 +36,8 @@ def ages_of(text: str) -> tuple[int, int | None] | None:
     if match := re.search(rf"\b{_NUMBER}\s*(?:\+|and (?:up|older|over)\b)(?! (?:people|spots|years of))", text, re.I):
         if int(match[1]) <= 21 and re.search(r"\bages?\b|\byears?\b|\byrs?\b", text, re.I):
             return int(match[1]), None
+    if match := re.search(rf"\bages?\s*{_NUMBER}\s*(?:and|&)\s*(?:under|younger)\b", text, re.I):
+        return 0, int(match[1])
     if match := re.search(rf"\b(?:up to age|under(?: age)?|ages? (?:up to|under))\s*{_NUMBER}\b", text, re.I):
         return 0, int(match[1])
     if match := re.search(rf"\b(babies|infants?|toddlers?)\s+(?:up )?(?:through|to)\s+age\s*{_NUMBER}\b", text, re.I):
@@ -53,6 +55,46 @@ def ages_of(text: str) -> tuple[int, int | None] | None:
     if re.search(r"\bpre-?school(?:ers?)?\b", text, re.I):
         return 3, 5
     return None
+
+
+_ORDINALS = ("first", "second", "third", "fourth", "fifth", "sixth")
+# "Only" has to be about the age: "only 10 spots for ages 3 to 5" is not a limit.
+_AGE_WORDS = (r"(?:(?:children|kids|babies|infants|toddlers|preschoolers|pre-?walkers|tweens|ages?|aged|grades?|years?(?: |-)olds?|months?|graders?"
+              r"|under|and|to|through|or|older|younger|up|in|of|old|the|k|\d{1,2}(?:st|nd|rd|th)?|first|second|third|fourth|fifth|sixth)\s*[-–—+&,]*\s*)")
+_ONLY = re.compile(
+    rf"\b(?:ages?|aged|grades?|under|toddlers|babies|infants|preschoolers|pre-?walkers|(?:\d\w*|{'|'.join(_ORDINALS)}) grade(?:rs)?)\b\s*[-–—+]?\s*{_AGE_WORDS}{{0,8}}\(?only\b(?! (?:when|if|with))"
+    rf"|\b(?:only (?:for|open to)|(?:open|available) only to|(?:limited|restricted) to|exclusively for|strictly for)\s+(?=(?:\w+\s+){{0,2}}(?:ages?|aged|under|grades?|babies|infants|toddlers|preschoolers|pre-?walkers|\d{{1,2}}(?:\s*[-–]\s*\d| to \d| and (?:up|under|older|younger)|[ -]year)))"
+    r"|\bno (?:older |younger )?siblings\b|\bsiblings (?:are not|may not|cannot|can['’]t)\b",
+    re.I,
+)
+_AT_LEAST = re.compile(r"\b(?:must be|have to be)\s+(?:at least\s+)?(?:ages?\s+)?(\d{1,2})\b(?! ?(?:months|inches|pounds|feet|\"|'))", re.I)
+# The age at which a child may come alone is not an age limit.
+_ABOUT_ADULTS = re.compile(r"accompan|supervis|unattended|alone|without (?:a|an|their)|drop(?:ped)?[- ]off|caregiver must|adult must", re.I)
+_SIBLINGS_WELCOME = re.compile(r"siblings?\b[^.]{0,30}\bwelcome|(?:accompanying|along with|and(?: their)?) siblings|all (?:ages )?are welcome|recommended for|best for", re.I)
+
+
+def strict_ages(title: str, text: str, ages: tuple[int, int | None] | None) -> tuple[tuple[int, int | None] | None, bool]:
+    """The ages, and whether the source turns other ages away. A suggested age is never called strict."""
+    for part in (title, *re.split(r"(?<=[.!?])\s+|\n+", text)):
+        if _ABOUT_ADULTS.search(part):
+            continue
+        if match := _AT_LEAST.search(part):
+            least = int(match[1])
+            if least <= 12 and (ages is None or ages[0] == least):
+                return ages or (least, None), True
+        if _ONLY.search(part) and not _SIBLINGS_WELCOME.search(f"{title}\n{text}"):
+            stated = ages_of(part) or _one_grade(part) or ages
+            if stated and stated != (0, None):
+                return stated, True
+    return ages, False
+
+
+def _one_grade(text: str) -> tuple[int, int] | None:
+    match = re.search(rf"\bgrade (\d)\b|\b(\d)(?:st|nd|rd|th) grade|\b({'|'.join(_ORDINALS)}) grade", text, re.I)
+    if not match:
+        return None
+    grade = int(match[1] or match[2] or _ORDINALS.index(match[3].lower()) + 1)
+    return grade + 5, grade + 6
 
 
 def _months_up(months: int) -> int:
